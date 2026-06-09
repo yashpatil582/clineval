@@ -1,0 +1,178 @@
+{
+  "$defs": {
+    "Headline": {
+      "additionalProperties": false,
+      "properties": {
+        "contradiction_rate": {
+          "title": "Contradiction Rate",
+          "type": "number"
+        },
+        "mean_token_f1": {
+          "title": "Mean Token F1",
+          "type": "number"
+        },
+        "n_dialogues": {
+          "title": "N Dialogues",
+          "type": "integer"
+        },
+        "unsupported_claim_rate": {
+          "title": "Unsupported Claim Rate",
+          "type": "number"
+        }
+      },
+      "required": [
+        "n_dialogues",
+        "unsupported_claim_rate",
+        "contradiction_rate",
+        "mean_token_f1"
+      ],
+      "title": "Headline",
+      "type": "object"
+    },
+    "SliceMetric": {
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "title": "Dimension",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "token_f1": {
+          "title": "Token F1",
+          "type": "number"
+        },
+        "unsupported_claim_rate": {
+          "title": "Unsupported Claim Rate",
+          "type": "number"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "value",
+        "unsupported_claim_rate",
+        "token_f1",
+        "n"
+      ],
+      "title": "SliceMetric",
+      "type": "object"
+    },
+    "TaxonomyEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "share": {
+          "title": "Share",
+          "type": "number"
+        }
+      },
+      "required": [
+        "category",
+        "count",
+        "share"
+      ],
+      "title": "TaxonomyEntry",
+      "type": "object"
+    },
+    "WorstCase": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "claim": {
+          "title": "Claim",
+          "type": "string"
+        },
+        "dialogue_id": {
+          "title": "Dialogue Id",
+          "type": "string"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "transcript_excerpt": {
+          "title": "Transcript Excerpt",
+          "type": "string"
+        },
+        "verdict": {
+          "title": "Verdict",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dialogue_id",
+        "claim",
+        "verdict",
+        "category",
+        "transcript_excerpt",
+        "rationale"
+      ],
+      "title": "WorstCase",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "by_slice": {
+      "items": {
+        "$ref": "#/$defs/SliceMetric"
+      },
+      "title": "By Slice",
+      "type": "array"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "headline": {
+      "$ref": "#/$defs/Headline"
+    },
+    "models": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Models",
+      "type": "array"
+    },
+    "taxonomy": {
+      "items": {
+        "$ref": "#/$defs/TaxonomyEntry"
+      },
+      "title": "Taxonomy",
+      "type": "array"
+    },
+    "worst_cases": {
+      "items": {
+        "$ref": "#/$defs/WorstCase"
+      },
+      "title": "Worst Cases",
+      "type": "array"
+    }
+  },
+  "required": [
+    "generated_at",
+    "models",
+    "headline",
+    "by_slice",
+    "taxonomy",
+    "worst_cases"
+  ],
+  "title": "Results",
+  "type": "object"
+}
