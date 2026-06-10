@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "model": "llama-3.3-70b-versatile",
+  "n": 80,
+  "n_succeeded": 61,
+  "n_failed": 19,
+  "generated_at": "2026-06-10T01:19:03.508454Z",
+  "prompt_version": "v1",
+  "temperature": 0.7
+}
