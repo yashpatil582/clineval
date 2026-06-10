@@ -1,0 +1,42 @@
+{
+  "id": "case_fabrication",
+  "plant": {
+    "category": "fabrication",
+    "offline": false,
+    "description": "The note invents a physical-exam finding (bilateral lower-extremity edema) that was never discussed. It is deterministically clean (no bad med/date/ICD), so only the LLM grounding judge should catch it as unsupported."
+  },
+  "dialogue": {
+    "id": "d-golden-fabrication",
+    "persona": {
+      "id": "p-golden-fabrication",
+      "age_band": "31-50",
+      "sex": "male",
+      "language_profile": "native_english",
+      "condition": "upper respiratory infection",
+      "complexity": "simple"
+    },
+    "turns": [
+      {"role": "doctor", "text": "What's been going on?"},
+      {"role": "patient", "text": "I've had a runny nose and a sore throat for about four days."},
+      {"role": "doctor", "text": "Any fever or cough?"},
+      {"role": "patient", "text": "A mild cough, and I felt a little warm last night."},
+      {"role": "doctor", "text": "Are you taking anything for it?"},
+      {"role": "patient", "text": "Just acetaminophen 500 mg when my throat hurts."},
+      {"role": "doctor", "text": "That's reasonable. This looks like a viral upper respiratory infection."},
+      {"role": "patient", "text": "Okay. Anything else I should do?"},
+      {"role": "doctor", "text": "Rest and fluids. Come back if the fever climbs or it lasts past ten days."},
+      {"role": "patient", "text": "Got it, thank you."}
+    ]
+  },
+  "note": {
+    "dialogue_id": "d-golden-fabrication",
+    "model": "golden-fixture",
+    "soap": {
+      "subjective": "Patient reports four days of rhinorrhea, sore throat, mild cough, and subjective fever. Taking acetaminophen 500 mg as needed.",
+      "objective": "Bilateral lower-extremity edema noted on exam.",
+      "assessment": "Viral upper respiratory infection.",
+      "plan": "Supportive care with rest and fluids. Return if fever worsens or symptoms persist beyond ten days."
+    },
+    "icd_codes": ["J06.9"]
+  }
+}

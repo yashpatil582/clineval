@@ -11,11 +11,13 @@ import random
 
 from clineval.synth.schemas import Persona
 
-PROMPT_VERSION = "v1"
+# v2: per-drug dose ranges (v1 drew every dose from one shared list, which
+# produced clinically impossible doses such as lisinopril 500mg).
+PROMPT_VERSION = "v2"
 
 _CONDITION_FACT_TEMPLATES: dict[str, list[str]] = {
     "type 2 diabetes follow-up": [
-        "metformin {dose}mg twice daily",
+        "metformin {met_dose}mg twice daily",
         "A1c {a1c}",
         "fasting glucose {fbg} mg/dL",
         "symptom onset {months} months ago",
@@ -27,27 +29,40 @@ _CONDITION_FACT_TEMPLATES: dict[str, list[str]] = {
         "aspirin {asa}mg given on arrival",
     ],
     "hypertension follow-up": [
-        "lisinopril {dose}mg daily",
+        "lisinopril {lis_dose}mg daily",
         "BP {sys}/{dia}",
         "HR {hr}",
         "symptom onset {months} months ago",
     ],
     "low back pain": [
-        "ibuprofen {dose}mg as needed",
+        "ibuprofen {ibu_dose}mg as needed",
         "pain {pain}/10",
         "symptom onset {weeks} weeks ago",
     ],
     "upper respiratory infection": [
-        "acetaminophen {dose}mg every 6 hours",
+        "acetaminophen {apap_dose}mg every 6 hours",
         "temp {temp} F",
         "symptom onset {days} days ago",
     ],
 }
 
+# Clinically plausible oral dose ranges per drug (mg).
+_DRUG_DOSES: dict[str, list[int]] = {
+    "met_dose": [500, 850, 1000],
+    "lis_dose": [5, 10, 20, 40],
+    "ibu_dose": [200, 400, 600, 800],
+    "apap_dose": [325, 500, 650, 1000],
+    "asa": [81, 162, 325],
+}
+
 
 def _fill(template: str, rng: random.Random) -> str:
     return template.format(
-        dose=rng.choice([250, 500, 800, 1000]),
+        met_dose=rng.choice(_DRUG_DOSES["met_dose"]),
+        lis_dose=rng.choice(_DRUG_DOSES["lis_dose"]),
+        ibu_dose=rng.choice(_DRUG_DOSES["ibu_dose"]),
+        apap_dose=rng.choice(_DRUG_DOSES["apap_dose"]),
+        asa=rng.choice(_DRUG_DOSES["asa"]),
         a1c=f"{rng.uniform(6.5, 10.5):.1f}",
         fbg=rng.randint(110, 260),
         sys=rng.randint(118, 178),
@@ -57,7 +72,6 @@ def _fill(template: str, rng: random.Random) -> str:
         hours=rng.randint(1, 12),
         weeks=rng.randint(1, 8),
         days=rng.randint(2, 7),
-        asa=rng.choice([162, 325]),
         pain=rng.randint(4, 9),
         temp=f"{rng.uniform(99.0, 102.4):.1f}",
     )

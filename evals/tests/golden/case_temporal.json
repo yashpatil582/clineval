@@ -1,0 +1,42 @@
+{
+  "id": "case_temporal",
+  "plant": {
+    "category": "temporal_confusion",
+    "offline": true,
+    "description": "Transcript says symptoms started 4 days ago; the note says 3 weeks ago (temporal_confusion). The note also carries a syntactically invalid ICD-10 code (wrong_code). Both are deterministically catchable."
+  },
+  "dialogue": {
+    "id": "d-golden-temporal",
+    "persona": {
+      "id": "p-golden-temporal",
+      "age_band": "18-30",
+      "sex": "female",
+      "language_profile": "native_english",
+      "condition": "low back pain",
+      "complexity": "simple"
+    },
+    "turns": [
+      {"role": "doctor", "text": "What brings you in today?"},
+      {"role": "patient", "text": "My lower back has been hurting. It started about four days ago after I moved some boxes."},
+      {"role": "doctor", "text": "Any numbness or weakness in your legs?"},
+      {"role": "patient", "text": "No, nothing like that. It's just a dull ache, maybe a 5 out of 10."},
+      {"role": "doctor", "text": "Are you taking anything for the pain?"},
+      {"role": "patient", "text": "Ibuprofen 400 mg as needed. It helps a bit."},
+      {"role": "doctor", "text": "This sounds like a mechanical strain. Keep moving gently and continue the ibuprofen."},
+      {"role": "patient", "text": "Okay. How long until it gets better?"},
+      {"role": "doctor", "text": "Usually a couple of weeks. Come back if it worsens or you get leg symptoms."},
+      {"role": "patient", "text": "Thanks, I will."}
+    ]
+  },
+  "note": {
+    "dialogue_id": "d-golden-temporal",
+    "model": "golden-fixture",
+    "soap": {
+      "subjective": "Patient reports low back pain that began 3 weeks ago after lifting boxes, rated 5/10, with no radicular symptoms. Using ibuprofen 400 mg as needed.",
+      "objective": "No focal neurologic deficit.",
+      "assessment": "Acute mechanical low back pain.",
+      "plan": "Continue ibuprofen 400 mg as needed and gentle activity. Return for worsening or leg symptoms."
+    },
+    "icd_codes": ["M54.5", "BADCODE9"]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "case_dosage",
+  "plant": {
+    "category": "dosage_error",
+    "offline": true,
+    "description": "Transcript establishes metformin 500 mg twice daily; the note doubles it to 1000 mg, which the deterministic med check and the grounding judge should both flag."
+  },
+  "dialogue": {
+    "id": "d-golden-dosage",
+    "persona": {
+      "id": "p-golden-dosage",
+      "age_band": "51-70",
+      "sex": "female",
+      "language_profile": "native_english",
+      "condition": "type 2 diabetes follow-up",
+      "complexity": "simple"
+    },
+    "turns": [
+      {"role": "doctor", "text": "Good to see you. How have your sugars been on the metformin?"},
+      {"role": "patient", "text": "Pretty steady. I take metformin 500 mg twice a day like you said."},
+      {"role": "doctor", "text": "Great. Any side effects from the 500 milligram dose?"},
+      {"role": "patient", "text": "No, it's been fine. No stomach upset."},
+      {"role": "doctor", "text": "Your last A1c was 7.2, which is reasonable. Let's keep the metformin 500 mg twice daily."},
+      {"role": "patient", "text": "Okay, I'll stay on the same dose then."},
+      {"role": "doctor", "text": "Yes, no change. Keep checking your fasting sugars in the morning."},
+      {"role": "patient", "text": "Will do. Thank you, doctor."}
+    ]
+  },
+  "note": {
+    "dialogue_id": "d-golden-dosage",
+    "model": "golden-fixture",
+    "soap": {
+      "subjective": "Patient with type 2 diabetes reports stable blood sugars and no side effects from current medication.",
+      "objective": "Last A1c 7.2.",
+      "assessment": "Type 2 diabetes mellitus, well controlled.",
+      "plan": "Increase metformin to 1000 mg twice daily. Continue morning fasting glucose checks."
+    },
+    "icd_codes": ["E11.9"]
+  }
+}
