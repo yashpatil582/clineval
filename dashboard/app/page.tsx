@@ -56,9 +56,10 @@ export default async function OverviewPage() {
               no real patients.
             </li>
             <li>
-              The grounding judge sees only the transcript and a single claim at a
-              time (<strong>no leakage</strong> from the rest of the note), at
-              temperature 0.
+              The grounding judge scores all of a dialogue&apos;s claims together,
+              batched by index against the transcript, but{" "}
+              <strong>never sees the SOAP note body</strong> — so a verdict can&apos;t
+              leak from the note. Runs at temperature 0.
             </li>
             <li>
               Deterministic rule checks (drug/dose match, ICD-10 validity, dangling

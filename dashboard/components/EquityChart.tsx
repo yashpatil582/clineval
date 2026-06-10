@@ -90,7 +90,7 @@ function DimensionChart({
     <div className="rounded-lg border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <h3 className="mb-2 text-sm font-semibold">{labelDimension(dimension)}</h3>
       <ResponsiveContainer width="100%" height={230}>
-        <BarChart data={data} margin={{ top: 8, right: 8, left: -8, bottom: 24 }}>
+        <BarChart data={data} margin={{ top: 8, right: 8, left: 4, bottom: 24 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#94a3b833" />
           <XAxis
             dataKey="name"
@@ -105,7 +105,7 @@ function DimensionChart({
             tickFormatter={(v: number) => `${Math.round(v * 100)}%`}
             tick={{ fontSize: 11 }}
             stroke="#94a3b8"
-            width={42}
+            width={48}
           />
           <Tooltip
             cursor={{ fill: "#94a3b81a" }}

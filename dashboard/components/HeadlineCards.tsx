@@ -54,7 +54,7 @@ export function HeadlineCards({ h }: { h: Headline }) {
       <Card
         label="Planted-fact recall"
         value={pct(h.planted_fact_recall)}
-        sub="seeded facts recovered (lower bound)"
+        sub="hybrid deterministic + LLM entailment match"
         tone="good"
       />
       <Card
