@@ -5,6 +5,9 @@ __pycache__/
 .venv/
 .env
 .env.*
+# ...but DO track the committed example templates (no secrets in them).
+!.env.example
+!dashboard/.env.local.example
 
 # --- ClinEval dashboard data hygiene (Phase 4 constraint) ---
 # The partial `report.py --allow-partial` preview must NEVER be committed into

@@ -1,0 +1,70 @@
+name: Eval (manual)
+
+# Manual only — the regenerate path calls the Groq API and costs money/quota.
+on:
+  workflow_dispatch:
+    inputs:
+      regenerate:
+        description: >-
+          Re-run the LLM pipeline (note generation → claims → grounding →
+          deterministic → taxonomy → recall) over the committed synthetic
+          dialogues before recomputing. Needs the GROQ_API_KEY secret and
+          consumes quota. Off = offline recompute of results.json only.
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install eval harness
+        run: pip install -e "evals/.[dev]"
+
+      # --- optional: full LLM regeneration (does NOT regenerate dialogues, so
+      # the committed dataset stays fixed). Resumable runners are reset first so
+      # this is a clean recompute, not a no-op resume. Run from repo root so the
+      # modules' default data/ paths resolve.
+      - name: Regenerate pipeline (LLM)
+        if: ${{ inputs.regenerate }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          set -euo pipefail
+          rm -f data/pipeline/notes.* data/pipeline/claims.* \
+                data/pipeline/judgments.* data/pipeline/deterministic.* \
+                data/pipeline/taxonomy.* data/pipeline/recall.* \
+                data/pipeline/metrics.json
+          python -m clineval.pipeline.note_runner --in data/synthetic/dialogues.jsonl --out data/pipeline/
+          python -m clineval.judges.claim_extractor --in data/pipeline/notes.jsonl --out data/pipeline/
+          python -m clineval.judges.grounding_judge --claims data/pipeline/claims.jsonl --dialogues data/synthetic/dialogues.jsonl --out data/pipeline/
+          python -m clineval.judges.deterministic --notes data/pipeline/notes.jsonl --dialogues data/synthetic/dialogues.jsonl --out data/pipeline/
+          python -m clineval.metrics.taxonomy --judgments data/pipeline/judgments.jsonl --claims data/pipeline/claims.jsonl --out data/pipeline/
+          python -m clineval.metrics.recall --seed-facts data/synthetic/seed_facts.jsonl --notes data/pipeline/notes.jsonl --out data/pipeline/
+
+      - name: Recompute results.json (offline)
+        run: python -m clineval.report --models llama-3.3-70b-versatile
+
+      # results.json lives under data/results/ (tracked) and dashboard/public/
+      # (gitignored) — force-add both so the dashboard copy is published too.
+      - name: Commit refreshed results
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f data/results/results.json dashboard/public/results.json
+          if git diff --cached --quiet; then
+            echo "No changes to results.json."
+          else
+            git commit -m "chore(eval): refresh results.json [skip ci]"
+            git push
+          fi
