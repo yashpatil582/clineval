@@ -7,13 +7,21 @@
           "title": "Contradiction Rate",
           "type": "number"
         },
-        "mean_token_f1": {
-          "title": "Mean Token F1",
-          "type": "number"
+        "n_claims": {
+          "title": "N Claims",
+          "type": "integer"
+        },
+        "n_deterministic_findings": {
+          "title": "N Deterministic Findings",
+          "type": "integer"
         },
         "n_dialogues": {
           "title": "N Dialogues",
           "type": "integer"
+        },
+        "planted_fact_recall": {
+          "title": "Planted Fact Recall",
+          "type": "number"
         },
         "unsupported_claim_rate": {
           "title": "Unsupported Claim Rate",
@@ -22,9 +30,11 @@
       },
       "required": [
         "n_dialogues",
+        "n_claims",
         "unsupported_claim_rate",
         "contradiction_rate",
-        "mean_token_f1"
+        "planted_fact_recall",
+        "n_deterministic_findings"
       ],
       "title": "Headline",
       "type": "object"
@@ -32,6 +42,14 @@
     "SliceMetric": {
       "additionalProperties": false,
       "properties": {
+        "ci_high": {
+          "title": "Ci High",
+          "type": "number"
+        },
+        "ci_low": {
+          "title": "Ci Low",
+          "type": "number"
+        },
         "dimension": {
           "title": "Dimension",
           "type": "string"
@@ -40,8 +58,12 @@
           "title": "N",
           "type": "integer"
         },
-        "token_f1": {
-          "title": "Token F1",
+        "n_claims": {
+          "title": "N Claims",
+          "type": "integer"
+        },
+        "planted_fact_recall": {
+          "title": "Planted Fact Recall",
           "type": "number"
         },
         "unsupported_claim_rate": {
@@ -56,9 +78,12 @@
       "required": [
         "dimension",
         "value",
+        "n",
+        "n_claims",
         "unsupported_claim_rate",
-        "token_f1",
-        "n"
+        "ci_low",
+        "ci_high",
+        "planted_fact_recall"
       ],
       "title": "SliceMetric",
       "type": "object"
@@ -136,6 +161,17 @@
       "title": "By Slice",
       "type": "array"
     },
+    "contract_version": {
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "deterministic_findings": {
+      "items": {
+        "$ref": "#/$defs/TaxonomyEntry"
+      },
+      "title": "Deterministic Findings",
+      "type": "array"
+    },
     "generated_at": {
       "title": "Generated At",
       "type": "string"
@@ -166,11 +202,13 @@
     }
   },
   "required": [
+    "contract_version",
     "generated_at",
     "models",
     "headline",
     "by_slice",
     "taxonomy",
+    "deterministic_findings",
     "worst_cases"
   ],
   "title": "Results",

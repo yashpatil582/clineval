@@ -34,3 +34,19 @@ python -m clineval.metrics.hallucination   --out data/pipeline/
 ```
 
 Needs Groq quota beyond the 100k/day on-demand cap (Dev tier or multi-day resume).
+
+## Phase 3 — equity / taxonomy / report
+
+Run after grounding reaches the full N=80:
+
+```
+python -m clineval.metrics.equity   --out data/pipeline/                 # per-slice + bootstrap CIs (offline)
+python -m clineval.metrics.taxonomy --out data/pipeline/                 # classify flagged claims (LLM)
+python -m clineval.report --models llama-3.3-70b-versatile               # -> data/results/ + dashboard/public/
+```
+
+`report.py` enforces a **coverage gate**: while grounding is partial (26/80) it
+prints the coverage and **refuses** (exit 2) rather than emit equity slices from
+partial data. `--allow-partial` writes a marked preview to `data/results/` only
+(never `dashboard/public/`) for local dashboard work. Only `taxonomy` needs live
+tokens; `equity` and `report` are pure offline recomputes.

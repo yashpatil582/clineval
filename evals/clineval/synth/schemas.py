@@ -90,19 +90,36 @@ class FailureCase(_StrictModel):
     category: FailureCategory
 
 
+# --- results.json contract v2 ----------------------------------------------
+#
+# v2 reconciles the frozen Phase 0 shape with the metrics the pipeline actually
+# produces. ``token_f1``/``mean_token_f1`` were carried over from Open-Scribe but
+# are never computed here, so they are dropped in favour of ``planted_fact_recall``
+# (the recall metric this pipeline does compute). Per-slice unsupported-claim
+# rates gain a bootstrap CI (``ci_low``/``ci_high``), and deterministic finding
+# counts are surfaced both in the headline and as a by-category breakdown.
+
+CONTRACT_VERSION = "2"
+
+
 class Headline(_StrictModel):
     n_dialogues: int
+    n_claims: int
     unsupported_claim_rate: float
     contradiction_rate: float
-    mean_token_f1: float
+    planted_fact_recall: float
+    n_deterministic_findings: int
 
 
 class SliceMetric(_StrictModel):
     dimension: str
     value: str
+    n: int                       # grounded dialogues in this slice
+    n_claims: int                # judged claims in this slice (rate denominator)
     unsupported_claim_rate: float
-    token_f1: float
-    n: int
+    ci_low: float                # 2.5th percentile, cluster bootstrap on the rate
+    ci_high: float               # 97.5th percentile
+    planted_fact_recall: float
 
 
 class TaxonomyEntry(_StrictModel):
@@ -121,9 +138,11 @@ class WorstCase(_StrictModel):
 
 
 class Results(_StrictModel):
+    contract_version: str
     generated_at: str
     models: list[str]
     headline: Headline
     by_slice: list[SliceMetric]
-    taxonomy: list[TaxonomyEntry]
+    taxonomy: list[TaxonomyEntry]            # LLM-classified flagged claims
+    deterministic_findings: list[TaxonomyEntry]  # by-category, over all notes
     worst_cases: list[WorstCase]

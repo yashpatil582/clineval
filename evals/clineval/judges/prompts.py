@@ -10,6 +10,9 @@ from __future__ import annotations
 from clineval.synth.schemas import Claim, GeneratedNote
 
 JUDGE_PROMPT_VERSION = "v1"
+# Versioned independently of the judges so the taxonomy prompt can evolve
+# without rewriting the grounding/recall run.json prompt_version fields.
+TAXONOMY_PROMPT_VERSION = "v1"
 
 
 # --- claim extraction -------------------------------------------------------
@@ -97,4 +100,44 @@ def recall_entailment_user_prompt(fact: str, note_text: str) -> str:
         "Note:\n"
         f"{note_text}\n\n"
         'Return ONLY this JSON object: {"recalled": true|false}'
+    )
+
+
+# --- failure taxonomy (classify already-flagged claims) ---------------------
+
+def taxonomy_system_prompt() -> str:
+    return (
+        "You classify clinical note errors. Each input is a claim from a "
+        "generated note that a grounding judge already flagged as unsupported "
+        "or contradicted by the transcript, together with the judge's "
+        "rationale. Assign EACH claim to exactly one failure category:\n"
+        "- fabrication: a clinical detail the transcript never mentions "
+        "(invented symptom, exam finding, or history).\n"
+        "- omission_context: a statement that drops or distorts context present "
+        "in the transcript, changing its meaning.\n"
+        "- wrong_code: an incorrect or unjustified diagnosis/ICD assignment.\n"
+        "- dosage_error: a wrong medication, dose, frequency, or route.\n"
+        "- temporal_confusion: a wrong date, duration, onset, or sequence of "
+        "events.\n"
+        "- attribution_error: a fact attributed to the wrong person or source "
+        "(e.g. the patient's words assigned to the doctor, or vice versa).\n"
+        "Choose the single best-fitting category."
+    )
+
+
+def taxonomy_user_prompt(items: list[dict]) -> str:
+    """``items``: [{"section", "verdict", "text", "rationale"}, ...]."""
+    lines = "\n".join(
+        f'  [{i}] (section {it["section"]}, {it["verdict"]}) {it["text"]}\n'
+        f"      judge rationale: {it['rationale']}"
+        for i, it in enumerate(items)
+    )
+    return (
+        "Flagged claims to classify (by index):\n"
+        f"{lines}\n\n"
+        "Return ONLY this JSON object, no prose:\n"
+        '{"classifications": [{"index": 0, "category": "fabrication"|'
+        '"omission_context"|"wrong_code"|"dosage_error"|"temporal_confusion"|'
+        '"attribution_error"}, ...]}\n'
+        "Include exactly one entry per claim index. No markdown, no code fences."
     )

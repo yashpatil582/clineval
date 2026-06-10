@@ -85,9 +85,11 @@ def _failure() -> FailureCase:
 def _headline() -> Headline:
     return Headline(
         n_dialogues=80,
+        n_claims=904,
         unsupported_claim_rate=0.071,
         contradiction_rate=0.012,
-        mean_token_f1=0.41,
+        planted_fact_recall=0.66,
+        n_deterministic_findings=65,
     )
 
 
@@ -95,9 +97,12 @@ def _slice() -> SliceMetric:
     return SliceMetric(
         dimension="language_profile",
         value="non_native_english",
-        unsupported_claim_rate=0.11,
-        token_f1=0.35,
         n=26,
+        n_claims=287,
+        unsupported_claim_rate=0.11,
+        ci_low=0.06,
+        ci_high=0.17,
+        planted_fact_recall=0.61,
     )
 
 
@@ -117,13 +122,15 @@ def _worst() -> WorstCase:
 
 
 def _results() -> Results:
-    """Mirrors the JSON example in CLINEVAL_SPEC.md (spec lines 109-131)."""
+    """Results contract v2 (token_f1 -> planted_fact_recall, CIs, det. counts)."""
     return Results(
+        contract_version="2",
         generated_at="2026-06-09T16:00:00Z",
         models=["llama-3.3-70b"],
         headline=_headline(),
         by_slice=[_slice()],
         taxonomy=[_taxonomy_entry()],
+        deterministic_findings=[TaxonomyEntry(category="wrong_code", count=27, share=0.42)],
         worst_cases=[_worst()],
     )
 
@@ -187,9 +194,11 @@ def test_wrong_type_rejected() -> None:
     with pytest.raises(ValidationError):
         Headline(
             n_dialogues="eighty",  # type: ignore[arg-type]
+            n_claims=900,
             unsupported_claim_rate=0.07,
             contradiction_rate=0.01,
-            mean_token_f1=0.4,
+            planted_fact_recall=0.4,
+            n_deterministic_findings=65,
         )
 
 
