@@ -59,3 +59,22 @@
 {"dialogue_id": "d-068", "facts": ["BP 156/84", "HR 88", "symptom onset 14 months ago", "lisinopril 250mg daily"]}
 {"dialogue_id": "d-346", "facts": ["symptom onset 11 months ago", "A1c 10.2"]}
 {"dialogue_id": "d-186", "facts": ["lisinopril 500mg daily", "BP 143/77"]}
+{"dialogue_id": "d-258", "facts": ["aspirin 325mg given on arrival", "HR 106"]}
+{"dialogue_id": "d-210", "facts": ["fasting glucose 219 mg/dL", "metformin 500mg twice daily"]}
+{"dialogue_id": "d-347", "facts": ["symptom onset 5 months ago", "fasting glucose 137 mg/dL", "metformin 1000mg twice daily", "A1c 9.8"]}
+{"dialogue_id": "d-336", "facts": ["BP 163/78", "HR 95"]}
+{"dialogue_id": "d-206", "facts": ["symptom onset 3 weeks ago", "ibuprofen 1000mg as needed", "pain 8/10"]}
+{"dialogue_id": "d-007", "facts": ["symptom onset 15 months ago", "lisinopril 1000mg daily", "BP 124/81", "HR 67"]}
+{"dialogue_id": "d-123", "facts": ["BP 130/75", "symptom onset 4 hours ago"]}
+{"dialogue_id": "d-352", "facts": ["BP 152/96", "symptom onset 9 months ago", "HR 70"]}
+{"dialogue_id": "d-008", "facts": ["BP 149/89", "symptom onset 12 months ago", "HR 67"]}
+{"dialogue_id": "d-234", "facts": ["symptom onset 7 weeks ago", "pain 7/10", "ibuprofen 800mg as needed"]}
+{"dialogue_id": "d-184", "facts": ["symptom onset 9 hours ago", "HR 78"]}
+{"dialogue_id": "d-217", "facts": ["HR 62", "lisinopril 1000mg daily"]}
+{"dialogue_id": "d-016", "facts": ["A1c 9.5", "metformin 500mg twice daily", "fasting glucose 180 mg/dL"]}
+{"dialogue_id": "d-238", "facts": ["acetaminophen 500mg every 6 hours", "symptom onset 3 days ago"]}
+{"dialogue_id": "d-145", "facts": ["ibuprofen 1000mg as needed", "symptom onset 3 weeks ago", "pain 7/10"]}
+{"dialogue_id": "d-167", "facts": ["A1c 9.6", "symptom onset 4 months ago", "metformin 1000mg twice daily", "fasting glucose 165 mg/dL"]}
+{"dialogue_id": "d-047", "facts": ["A1c 6.8", "fasting glucose 125 mg/dL", "symptom onset 7 months ago"]}
+{"dialogue_id": "d-171", "facts": ["BP 172/86", "lisinopril 800mg daily", "symptom onset 14 months ago", "HR 84"]}
+{"dialogue_id": "d-090", "facts": ["A1c 9.0", "fasting glucose 116 mg/dL"]}
