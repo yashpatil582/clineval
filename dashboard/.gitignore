@@ -5,6 +5,9 @@
 /.next/
 /out/
 
+# vercel
+/.vercel
+
 # production
 /build
 
@@ -23,3 +26,4 @@ npm-debug.log*
 # The --allow-partial preview (public/results.json + results.partial.json) is
 # ignored at the repo root .gitignore — kept there so data hygiene lives in one
 # place. See the root .gitignore "ClinEval dashboard data hygiene" block.
+.vercel

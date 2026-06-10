@@ -1,0 +1,13 @@
+# Authoritative upload filter for `vercel` CLI deploys (takes over from
+# .gitignore). public/results.json is intentionally NOT listed here so the
+# committed full results data is uploaded and the pages prerender with data —
+# even though it's gitignored at the repo root. Secrets (.env.local) are kept
+# out; set GROQ_API_KEY via the Vercel project env, not an uploaded file.
+node_modules
+.next
+out
+.vercel
+.DS_Store
+*.tsbuildinfo
+.env.local
+.env*.local
