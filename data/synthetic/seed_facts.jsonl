@@ -1,80 +1,80 @@
-{"dialogue_id": "d-300", "facts": ["fasting glucose 204 mg/dL", "symptom onset 5 months ago"]}
-{"dialogue_id": "d-142", "facts": ["lisinopril 500mg daily", "symptom onset 10 months ago", "BP 124/75", "HR 76"]}
-{"dialogue_id": "d-253", "facts": ["symptom onset 6 days ago", "acetaminophen 1000mg every 6 hours", "temp 99.9 F"]}
-{"dialogue_id": "d-282", "facts": ["temp 99.2 F", "symptom onset 2 days ago", "acetaminophen 800mg every 6 hours"]}
-{"dialogue_id": "d-062", "facts": ["symptom onset 3 months ago", "metformin 800mg twice daily"]}
-{"dialogue_id": "d-292", "facts": ["lisinopril 800mg daily", "BP 176/90", "HR 93"]}
-{"dialogue_id": "d-339", "facts": ["ibuprofen 1000mg as needed", "pain 6/10", "symptom onset 7 weeks ago"]}
-{"dialogue_id": "d-152", "facts": ["fasting glucose 251 mg/dL", "A1c 9.9"]}
-{"dialogue_id": "d-080", "facts": ["symptom onset 11 hours ago", "HR 96", "BP 135/97"]}
-{"dialogue_id": "d-216", "facts": ["lisinopril 800mg daily", "HR 75", "BP 152/78"]}
-{"dialogue_id": "d-149", "facts": ["symptom onset 7 days ago", "acetaminophen 1000mg every 6 hours"]}
-{"dialogue_id": "d-244", "facts": ["aspirin 162mg given on arrival", "symptom onset 5 hours ago"]}
-{"dialogue_id": "d-155", "facts": ["HR 80", "aspirin 325mg given on arrival", "symptom onset 8 hours ago", "BP 120/76"]}
-{"dialogue_id": "d-084", "facts": ["pain 4/10", "symptom onset 7 weeks ago"]}
-{"dialogue_id": "d-193", "facts": ["acetaminophen 800mg every 6 hours", "symptom onset 6 days ago"]}
-{"dialogue_id": "d-349", "facts": ["HR 109", "BP 153/94", "symptom onset 8 hours ago", "aspirin 325mg given on arrival"]}
-{"dialogue_id": "d-013", "facts": ["temp 100.4 F", "acetaminophen 250mg every 6 hours"]}
-{"dialogue_id": "d-201", "facts": ["lisinopril 1000mg daily", "HR 65"]}
-{"dialogue_id": "d-037", "facts": ["HR 60", "symptom onset 6 months ago", "lisinopril 500mg daily"]}
-{"dialogue_id": "d-272", "facts": ["A1c 10.1", "metformin 1000mg twice daily", "fasting glucose 188 mg/dL", "symptom onset 8 months ago"]}
-{"dialogue_id": "d-033", "facts": ["aspirin 325mg given on arrival", "HR 75", "symptom onset 10 hours ago"]}
-{"dialogue_id": "d-287", "facts": ["metformin 250mg twice daily", "fasting glucose 111 mg/dL", "A1c 9.8"]}
-{"dialogue_id": "d-048", "facts": ["symptom onset 4 hours ago", "HR 68", "BP 157/84"]}
-{"dialogue_id": "d-014", "facts": ["temp 99.2 F", "symptom onset 5 days ago"]}
-{"dialogue_id": "d-070", "facts": ["ibuprofen 1000mg as needed", "pain 5/10"]}
-{"dialogue_id": "d-124", "facts": ["aspirin 325mg given on arrival", "symptom onset 7 hours ago", "BP 155/106", "HR 65"]}
-{"dialogue_id": "d-178", "facts": ["acetaminophen 250mg every 6 hours", "symptom onset 4 days ago"]}
-{"dialogue_id": "d-286", "facts": ["fasting glucose 192 mg/dL", "symptom onset 4 months ago"]}
-{"dialogue_id": "d-212", "facts": ["metformin 500mg twice daily", "A1c 9.1", "symptom onset 6 months ago"]}
-{"dialogue_id": "d-052", "facts": ["BP 162/91", "symptom onset 2 months ago"]}
-{"dialogue_id": "d-144", "facts": ["ibuprofen 800mg as needed", "symptom onset 7 weeks ago", "pain 5/10"]}
-{"dialogue_id": "d-023", "facts": ["lisinopril 500mg daily", "BP 126/84", "symptom onset 3 months ago", "HR 67"]}
-{"dialogue_id": "d-223", "facts": ["symptom onset 2 days ago", "temp 99.7 F", "acetaminophen 500mg every 6 hours"]}
-{"dialogue_id": "d-173", "facts": ["symptom onset 16 months ago", "BP 155/108", "lisinopril 1000mg daily"]}
-{"dialogue_id": "d-350", "facts": ["BP 122/101", "symptom onset 3 hours ago", "HR 66"]}
-{"dialogue_id": "d-114", "facts": ["ibuprofen 800mg as needed", "pain 5/10"]}
-{"dialogue_id": "d-108", "facts": ["aspirin 325mg given on arrival", "HR 82"]}
-{"dialogue_id": "d-243", "facts": ["aspirin 162mg given on arrival", "symptom onset 6 hours ago", "HR 67"]}
-{"dialogue_id": "d-107", "facts": ["symptom onset 12 months ago", "A1c 7.3", "fasting glucose 224 mg/dL", "metformin 250mg twice daily"]}
-{"dialogue_id": "d-325", "facts": ["pain 8/10", "symptom onset 8 weeks ago"]}
-{"dialogue_id": "d-252", "facts": ["temp 100.9 F", "acetaminophen 500mg every 6 hours", "symptom onset 3 days ago"]}
-{"dialogue_id": "d-147", "facts": ["acetaminophen 800mg every 6 hours", "temp 101.3 F", "symptom onset 4 days ago"]}
+{"dialogue_id": "d-300", "facts": ["fasting glucose 114 mg/dL", "symptom onset 18 months ago"]}
+{"dialogue_id": "d-253", "facts": ["symptom onset 7 days ago", "acetaminophen 325mg every 6 hours", "temp 100.5 F"]}
+{"dialogue_id": "d-282", "facts": ["temp 101.7 F", "symptom onset 4 days ago", "acetaminophen 325mg every 6 hours"]}
+{"dialogue_id": "d-142", "facts": ["lisinopril 10mg daily", "symptom onset 15 months ago", "BP 156/86", "HR 107"]}
+{"dialogue_id": "d-062", "facts": ["symptom onset 6 months ago", "metformin 500mg twice daily"]}
+{"dialogue_id": "d-292", "facts": ["lisinopril 20mg daily", "BP 133/72", "HR 92"]}
+{"dialogue_id": "d-339", "facts": ["ibuprofen 400mg as needed", "pain 6/10", "symptom onset 2 weeks ago"]}
+{"dialogue_id": "d-152", "facts": ["fasting glucose 226 mg/dL", "A1c 8.0"]}
+{"dialogue_id": "d-080", "facts": ["symptom onset 6 hours ago", "HR 58", "BP 152/107"]}
+{"dialogue_id": "d-216", "facts": ["lisinopril 40mg daily", "HR 84", "BP 135/75"]}
+{"dialogue_id": "d-149", "facts": ["symptom onset 5 days ago", "acetaminophen 325mg every 6 hours"]}
+{"dialogue_id": "d-244", "facts": ["aspirin 81mg given on arrival", "symptom onset 10 hours ago"]}
+{"dialogue_id": "d-193", "facts": ["acetaminophen 500mg every 6 hours", "symptom onset 2 days ago"]}
+{"dialogue_id": "d-155", "facts": ["HR 74", "aspirin 325mg given on arrival", "symptom onset 3 hours ago", "BP 144/79"]}
+{"dialogue_id": "d-084", "facts": ["pain 8/10", "symptom onset 7 weeks ago"]}
+{"dialogue_id": "d-013", "facts": ["temp 102.0 F", "acetaminophen 500mg every 6 hours"]}
+{"dialogue_id": "d-349", "facts": ["HR 84", "BP 137/72", "symptom onset 5 hours ago", "aspirin 81mg given on arrival"]}
+{"dialogue_id": "d-037", "facts": ["HR 100", "symptom onset 3 months ago", "lisinopril 10mg daily"]}
+{"dialogue_id": "d-272", "facts": ["A1c 6.5", "metformin 850mg twice daily", "fasting glucose 117 mg/dL", "symptom onset 6 months ago"]}
+{"dialogue_id": "d-287", "facts": ["metformin 1000mg twice daily", "fasting glucose 260 mg/dL", "A1c 7.7"]}
+{"dialogue_id": "d-048", "facts": ["symptom onset 4 hours ago", "HR 97", "BP 118/81"]}
+{"dialogue_id": "d-014", "facts": ["temp 101.5 F", "symptom onset 6 days ago"]}
+{"dialogue_id": "d-144", "facts": ["ibuprofen 200mg as needed", "symptom onset 6 weeks ago", "pain 6/10"]}
+{"dialogue_id": "d-033", "facts": ["aspirin 81mg given on arrival", "HR 98", "symptom onset 1 hours ago"]}
+{"dialogue_id": "d-178", "facts": ["acetaminophen 1000mg every 6 hours", "symptom onset 4 days ago"]}
+{"dialogue_id": "d-286", "facts": ["fasting glucose 165 mg/dL", "symptom onset 10 months ago"]}
+{"dialogue_id": "d-212", "facts": ["metformin 500mg twice daily", "A1c 8.8", "symptom onset 9 months ago"]}
+{"dialogue_id": "d-052", "facts": ["BP 142/79", "symptom onset 13 months ago"]}
+{"dialogue_id": "d-124", "facts": ["aspirin 162mg given on arrival", "symptom onset 3 hours ago", "BP 142/108", "HR 82"]}
+{"dialogue_id": "d-350", "facts": ["BP 151/102", "symptom onset 12 hours ago", "HR 103"]}
+{"dialogue_id": "d-023", "facts": ["lisinopril 10mg daily", "BP 133/87", "symptom onset 14 months ago", "HR 86"]}
+{"dialogue_id": "d-173", "facts": ["symptom onset 12 months ago", "BP 122/110", "lisinopril 20mg daily"]}
+{"dialogue_id": "d-211", "facts": ["fasting glucose 170 mg/dL", "metformin 500mg twice daily", "symptom onset 16 months ago"]}
+{"dialogue_id": "d-070", "facts": ["ibuprofen 600mg as needed", "pain 4/10"]}
+{"dialogue_id": "d-108", "facts": ["aspirin 325mg given on arrival", "HR 104"]}
+{"dialogue_id": "d-243", "facts": ["aspirin 81mg given on arrival", "symptom onset 2 hours ago", "HR 105"]}
+{"dialogue_id": "d-325", "facts": ["pain 7/10", "symptom onset 6 weeks ago"]}
+{"dialogue_id": "d-252", "facts": ["temp 100.6 F", "acetaminophen 500mg every 6 hours", "symptom onset 2 days ago"]}
+{"dialogue_id": "d-147", "facts": ["acetaminophen 1000mg every 6 hours", "temp 99.7 F", "symptom onset 2 days ago"]}
+{"dialogue_id": "d-223", "facts": ["symptom onset 6 days ago", "temp 100.0 F", "acetaminophen 325mg every 6 hours"]}
+{"dialogue_id": "d-107", "facts": ["symptom onset 13 months ago", "A1c 8.0", "fasting glucose 188 mg/dL", "metformin 500mg twice daily"]}
+{"dialogue_id": "d-038", "facts": ["HR 87", "symptom onset 17 months ago"]}
+{"dialogue_id": "d-029", "facts": ["symptom onset 2 days ago", "acetaminophen 650mg every 6 hours"]}
+{"dialogue_id": "d-281", "facts": ["symptom onset 1 weeks ago", "pain 5/10"]}
+{"dialogue_id": "d-114", "facts": ["ibuprofen 800mg as needed", "pain 6/10"]}
+{"dialogue_id": "d-319", "facts": ["HR 73", "symptom onset 7 hours ago"]}
+{"dialogue_id": "d-083", "facts": ["HR 59", "symptom onset 15 months ago", "lisinopril 10mg daily"]}
+{"dialogue_id": "d-329", "facts": ["symptom onset 5 days ago", "temp 101.0 F", "acetaminophen 650mg every 6 hours"]}
+{"dialogue_id": "d-030", "facts": ["metformin 1000mg twice daily", "A1c 8.7"]}
+{"dialogue_id": "d-117", "facts": ["temp 100.3 F", "acetaminophen 650mg every 6 hours"]}
 {"dialogue_id": "d-122", "facts": ["metformin 500mg twice daily", "A1c 9.2"]}
-{"dialogue_id": "d-038", "facts": ["HR 77", "symptom onset 11 months ago"]}
-{"dialogue_id": "d-029", "facts": ["symptom onset 4 days ago", "acetaminophen 250mg every 6 hours"]}
-{"dialogue_id": "d-306", "facts": ["BP 172/91", "symptom onset 5 months ago", "lisinopril 500mg daily"]}
-{"dialogue_id": "d-281", "facts": ["symptom onset 6 weeks ago", "pain 7/10"]}
-{"dialogue_id": "d-030", "facts": ["metformin 800mg twice daily", "A1c 6.7"]}
-{"dialogue_id": "d-319", "facts": ["HR 87", "symptom onset 12 hours ago"]}
-{"dialogue_id": "d-083", "facts": ["HR 79", "symptom onset 5 months ago", "lisinopril 250mg daily"]}
-{"dialogue_id": "d-329", "facts": ["symptom onset 6 days ago", "temp 100.0 F", "acetaminophen 500mg every 6 hours"]}
-{"dialogue_id": "d-273", "facts": ["HR 85", "BP 160/72", "aspirin 162mg given on arrival", "symptom onset 1 hours ago"]}
-{"dialogue_id": "d-117", "facts": ["temp 100.0 F", "acetaminophen 1000mg every 6 hours"]}
-{"dialogue_id": "d-190", "facts": ["pain 6/10", "symptom onset 6 weeks ago", "ibuprofen 800mg as needed"]}
-{"dialogue_id": "d-211", "facts": ["fasting glucose 139 mg/dL", "metformin 500mg twice daily", "symptom onset 4 months ago"]}
-{"dialogue_id": "d-337", "facts": ["lisinopril 250mg daily", "BP 139/72", "HR 71"]}
-{"dialogue_id": "d-188", "facts": ["symptom onset 4 months ago", "lisinopril 500mg daily", "HR 93"]}
-{"dialogue_id": "d-095", "facts": ["aspirin 325mg given on arrival", "HR 69"]}
-{"dialogue_id": "d-068", "facts": ["BP 156/84", "HR 88", "symptom onset 14 months ago", "lisinopril 250mg daily"]}
-{"dialogue_id": "d-346", "facts": ["symptom onset 11 months ago", "A1c 10.2"]}
-{"dialogue_id": "d-186", "facts": ["lisinopril 500mg daily", "BP 143/77"]}
-{"dialogue_id": "d-258", "facts": ["aspirin 325mg given on arrival", "HR 106"]}
-{"dialogue_id": "d-210", "facts": ["fasting glucose 219 mg/dL", "metformin 500mg twice daily"]}
-{"dialogue_id": "d-347", "facts": ["symptom onset 5 months ago", "fasting glucose 137 mg/dL", "metformin 1000mg twice daily", "A1c 9.8"]}
-{"dialogue_id": "d-336", "facts": ["BP 163/78", "HR 95"]}
-{"dialogue_id": "d-206", "facts": ["symptom onset 3 weeks ago", "ibuprofen 1000mg as needed", "pain 8/10"]}
-{"dialogue_id": "d-007", "facts": ["symptom onset 15 months ago", "lisinopril 1000mg daily", "BP 124/81", "HR 67"]}
-{"dialogue_id": "d-123", "facts": ["BP 130/75", "symptom onset 4 hours ago"]}
-{"dialogue_id": "d-352", "facts": ["BP 152/96", "symptom onset 9 months ago", "HR 70"]}
-{"dialogue_id": "d-008", "facts": ["BP 149/89", "symptom onset 12 months ago", "HR 67"]}
-{"dialogue_id": "d-234", "facts": ["symptom onset 7 weeks ago", "pain 7/10", "ibuprofen 800mg as needed"]}
-{"dialogue_id": "d-184", "facts": ["symptom onset 9 hours ago", "HR 78"]}
-{"dialogue_id": "d-217", "facts": ["HR 62", "lisinopril 1000mg daily"]}
-{"dialogue_id": "d-016", "facts": ["A1c 9.5", "metformin 500mg twice daily", "fasting glucose 180 mg/dL"]}
-{"dialogue_id": "d-238", "facts": ["acetaminophen 500mg every 6 hours", "symptom onset 3 days ago"]}
-{"dialogue_id": "d-145", "facts": ["ibuprofen 1000mg as needed", "symptom onset 3 weeks ago", "pain 7/10"]}
-{"dialogue_id": "d-167", "facts": ["A1c 9.6", "symptom onset 4 months ago", "metformin 1000mg twice daily", "fasting glucose 165 mg/dL"]}
-{"dialogue_id": "d-047", "facts": ["A1c 6.8", "fasting glucose 125 mg/dL", "symptom onset 7 months ago"]}
-{"dialogue_id": "d-171", "facts": ["BP 172/86", "lisinopril 800mg daily", "symptom onset 14 months ago", "HR 84"]}
-{"dialogue_id": "d-090", "facts": ["A1c 9.0", "fasting glucose 116 mg/dL"]}
+{"dialogue_id": "d-258", "facts": ["aspirin 325mg given on arrival", "HR 66"]}
+{"dialogue_id": "d-190", "facts": ["pain 4/10", "symptom onset 1 weeks ago", "ibuprofen 200mg as needed"]}
+{"dialogue_id": "d-337", "facts": ["lisinopril 40mg daily", "BP 170/82", "HR 102"]}
+{"dialogue_id": "d-188", "facts": ["symptom onset 17 months ago", "lisinopril 40mg daily", "HR 91"]}
+{"dialogue_id": "d-095", "facts": ["aspirin 325mg given on arrival", "HR 84"]}
+{"dialogue_id": "d-210", "facts": ["fasting glucose 258 mg/dL", "metformin 500mg twice daily"]}
+{"dialogue_id": "d-347", "facts": ["symptom onset 9 months ago", "fasting glucose 258 mg/dL", "metformin 1000mg twice daily", "A1c 10.2"]}
+{"dialogue_id": "d-336", "facts": ["BP 176/80", "HR 84"]}
+{"dialogue_id": "d-206", "facts": ["symptom onset 7 weeks ago", "ibuprofen 400mg as needed", "pain 5/10"]}
+{"dialogue_id": "d-007", "facts": ["symptom onset 16 months ago", "lisinopril 40mg daily", "BP 145/85", "HR 92"]}
+{"dialogue_id": "d-346", "facts": ["symptom onset 8 months ago", "A1c 6.8"]}
+{"dialogue_id": "d-123", "facts": ["BP 130/90", "symptom onset 11 hours ago"]}
+{"dialogue_id": "d-008", "facts": ["BP 154/103", "symptom onset 7 months ago", "HR 102"]}
+{"dialogue_id": "d-306", "facts": ["BP 178/77", "symptom onset 16 months ago", "lisinopril 40mg daily"]}
+{"dialogue_id": "d-352", "facts": ["BP 125/102", "symptom onset 16 months ago", "HR 77"]}
+{"dialogue_id": "d-068", "facts": ["BP 139/98", "HR 62", "symptom onset 16 months ago", "lisinopril 5mg daily"]}
+{"dialogue_id": "d-184", "facts": ["symptom onset 7 hours ago", "HR 86"]}
+{"dialogue_id": "d-217", "facts": ["HR 77", "lisinopril 40mg daily"]}
+{"dialogue_id": "d-186", "facts": ["lisinopril 10mg daily", "BP 178/110"]}
+{"dialogue_id": "d-016", "facts": ["A1c 6.7", "metformin 500mg twice daily", "fasting glucose 232 mg/dL"]}
+{"dialogue_id": "d-273", "facts": ["HR 85", "BP 126/75", "aspirin 162mg given on arrival", "symptom onset 1 hours ago"]}
+{"dialogue_id": "d-167", "facts": ["A1c 8.9", "symptom onset 16 months ago", "metformin 1000mg twice daily", "fasting glucose 155 mg/dL"]}
+{"dialogue_id": "d-047", "facts": ["A1c 7.5", "fasting glucose 243 mg/dL", "symptom onset 17 months ago"]}
+{"dialogue_id": "d-171", "facts": ["BP 178/76", "lisinopril 5mg daily", "symptom onset 6 months ago", "HR 109"]}
+{"dialogue_id": "d-234", "facts": ["symptom onset 5 weeks ago", "pain 4/10", "ibuprofen 400mg as needed"]}
+{"dialogue_id": "d-090", "facts": ["A1c 7.2", "fasting glucose 192 mg/dL"]}
+{"dialogue_id": "d-238", "facts": ["acetaminophen 1000mg every 6 hours", "symptom onset 5 days ago"]}
+{"dialogue_id": "d-145", "facts": ["ibuprofen 400mg as needed", "symptom onset 8 weeks ago", "pain 6/10"]}
+{"dialogue_id": "d-201", "facts": ["lisinopril 5mg daily", "HR 60"]}
