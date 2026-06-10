@@ -1,0 +1,904 @@
+{"id": "d-253-c00", "note_id": "d-253", "section": "S", "text": "Patient reports feeling unwell"}
+{"id": "d-253-c01", "note_id": "d-253", "section": "S", "text": "Patient has symptoms of cold"}
+{"id": "d-253-c02", "note_id": "d-253", "section": "S", "text": "Patient has body aches"}
+{"id": "d-253-c03", "note_id": "d-253", "section": "S", "text": "Patient has throat pain"}
+{"id": "d-253-c04", "note_id": "d-253", "section": "S", "text": "Patient has had symptoms for 7 days"}
+{"id": "d-253-c05", "note_id": "d-253", "section": "S", "text": "Patient is taking 325mg of acetaminophen every 6 hours"}
+{"id": "d-253-c06", "note_id": "d-253", "section": "O", "text": "Patient's temperature is 100.5\u00b0F"}
+{"id": "d-253-c07", "note_id": "d-253", "section": "A", "text": "No definitive diagnosis is provided"}
+{"id": "d-253-c08", "note_id": "d-253", "section": "P", "text": "Plan is to be determined after examination"}
+{"id": "d-300-c00", "note_id": "d-300", "section": "S", "text": "Patient reports feeling a little more tired than usual"}
+{"id": "d-300-c01", "note_id": "d-300", "section": "S", "text": "Patient has been experiencing symptoms related to diabetes for approximately 18 months"}
+{"id": "d-300-c02", "note_id": "d-300", "section": "S", "text": "Patient has been experiencing thirst"}
+{"id": "d-300-c03", "note_id": "d-300", "section": "S", "text": "Patient has been experiencing frequent urination"}
+{"id": "d-300-c04", "note_id": "d-300", "section": "O", "text": "Fasting glucose level of 114 mg/dL"}
+{"id": "d-300-c05", "note_id": "d-300", "section": "A", "text": "Elevated blood sugar level"}
+{"id": "d-300-c06", "note_id": "d-300", "section": "A", "text": "Need for continued monitoring"}
+{"id": "d-300-c07", "note_id": "d-300", "section": "A", "text": "Possible adjustment of treatment plan"}
+{"id": "d-300-c08", "note_id": "d-300", "section": "P", "text": "Continue to monitor blood sugar levels"}
+{"id": "d-300-c09", "note_id": "d-300", "section": "P", "text": "Adjust medication as needed"}
+{"id": "d-300-c10", "note_id": "d-300", "section": "P", "text": "Schedule a follow-up appointment in a few months to check on progress"}
+{"id": "d-282-c00", "note_id": "d-282", "section": "S", "text": "Patient reports a 4-day history of cough"}
+{"id": "d-282-c01", "note_id": "d-282", "section": "S", "text": "Patient reports a sore throat"}
+{"id": "d-282-c02", "note_id": "d-282", "section": "S", "text": "Patient's symptoms are worsening over time"}
+{"id": "d-282-c03", "note_id": "d-282", "section": "S", "text": "Patient reports a fever"}
+{"id": "d-282-c04", "note_id": "d-282", "section": "S", "text": "Patient's temperature was 101.7 this morning"}
+{"id": "d-282-c05", "note_id": "d-282", "section": "O", "text": "Patient's temperature is 101.7"}
+{"id": "d-282-c06", "note_id": "d-282", "section": "O", "text": "Patient is currently taking acetaminophen 325mg every 6 hours"}
+{"id": "d-282-c07", "note_id": "d-282", "section": "A", "text": "Patient has an upper respiratory infection"}
+{"id": "d-282-c08", "note_id": "d-282", "section": "P", "text": "Patient is to continue acetaminophen 325mg every 6 hours as directed"}
+{"id": "d-282-c09", "note_id": "d-282", "section": "P", "text": "Patient is to start a course of antibiotics"}
+{"id": "d-282-c10", "note_id": "d-282", "section": "P", "text": "Patient is to follow up in a few days for reassessment"}
+{"id": "d-142-c00", "note_id": "d-142", "section": "S", "text": "Patient reports concern about high blood pressure"}
+{"id": "d-142-c01", "note_id": "d-142", "section": "S", "text": "Patient's high blood pressure was first noted 15 months ago"}
+{"id": "d-142-c02", "note_id": "d-142", "section": "S", "text": "Patient has been taking lisinopril 10mg daily as prescribed"}
+{"id": "d-142-c03", "note_id": "d-142", "section": "O", "text": "Patient's blood pressure is 156/86"}
+{"id": "d-142-c04", "note_id": "d-142", "section": "O", "text": "Patient's heart rate is 107"}
+{"id": "d-142-c05", "note_id": "d-142", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-142-c06", "note_id": "d-142", "section": "A", "text": "Patient has an elevated heart rate"}
+{"id": "d-142-c07", "note_id": "d-142", "section": "P", "text": "Adjust medication to help manage blood pressure"}
+{"id": "d-142-c08", "note_id": "d-142", "section": "P", "text": "Add diet changes to help manage blood pressure"}
+{"id": "d-142-c09", "note_id": "d-142", "section": "P", "text": "Add exercise to help manage blood pressure"}
+{"id": "d-142-c10", "note_id": "d-142", "section": "P", "text": "Add stress management to help manage blood pressure"}
+{"id": "d-292-c00", "note_id": "d-292", "section": "S", "text": "The patient reports feeling okay."}
+{"id": "d-292-c01", "note_id": "d-292", "section": "S", "text": "The patient reports occasional dizziness."}
+{"id": "d-292-c02", "note_id": "d-292", "section": "S", "text": "The patient is currently taking lisinopril 20mg daily for blood pressure management."}
+{"id": "d-292-c03", "note_id": "d-292", "section": "O", "text": "The patient's blood pressure is 133/72."}
+{"id": "d-292-c04", "note_id": "d-292", "section": "O", "text": "The patient's heart rate is 92."}
+{"id": "d-292-c05", "note_id": "d-292", "section": "A", "text": "The patient has hypertension."}
+{"id": "d-292-c06", "note_id": "d-292", "section": "A", "text": "The patient's blood pressure is slightly elevated but under control with current medication."}
+{"id": "d-292-c07", "note_id": "d-292", "section": "P", "text": "The patient's medication regimen will be adjusted."}
+{"id": "d-292-c08", "note_id": "d-292", "section": "P", "text": "The dose of lisinopril may be changed."}
+{"id": "d-292-c09", "note_id": "d-292", "section": "P", "text": "Another medication may be added to the patient's regimen."}
+{"id": "d-292-c10", "note_id": "d-292", "section": "P", "text": "The patient will have a follow-up appointment in a few weeks."}
+{"id": "d-152-c00", "note_id": "d-152", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-152-c01", "note_id": "d-152", "section": "S", "text": "Patient has high blood sugar levels"}
+{"id": "d-152-c02", "note_id": "d-152", "section": "S", "text": "Patient's diet consists of rice"}
+{"id": "d-152-c03", "note_id": "d-152", "section": "S", "text": "Patient's diet consists of beans"}
+{"id": "d-152-c04", "note_id": "d-152", "section": "S", "text": "Patient's diet consists of occasional meat"}
+{"id": "d-152-c05", "note_id": "d-152", "section": "S", "text": "Patient has difficulty exercising due to unspecified challenges"}
+{"id": "d-152-c06", "note_id": "d-152", "section": "O", "text": "Fasting glucose is 226 mg/dL"}
+{"id": "d-152-c07", "note_id": "d-152", "section": "O", "text": "A1c is 8.0"}
+{"id": "d-152-c08", "note_id": "d-152", "section": "A", "text": "Patient has uncontrolled diabetes mellitus"}
+{"id": "d-152-c09", "note_id": "d-152", "section": "P", "text": "Discuss adjusting medication"}
+{"id": "d-152-c10", "note_id": "d-152", "section": "P", "text": "Discuss dietary changes"}
+{"id": "d-152-c11", "note_id": "d-152", "section": "P", "text": "Discuss exercise routine"}
+{"id": "d-152-c12", "note_id": "d-152", "section": "P", "text": "Consider having patient's husband join a future visit to discuss supporting patient's diabetes management through diet"}
+{"id": "d-062-c00", "note_id": "d-062", "section": "S", "text": "Patient reports symptoms of increased thirst"}
+{"id": "d-062-c01", "note_id": "d-062", "section": "S", "text": "Patient reports symptoms of increased hunger"}
+{"id": "d-062-c02", "note_id": "d-062", "section": "S", "text": "Patient reports symptoms of frequent urination for six months"}
+{"id": "d-062-c03", "note_id": "d-062", "section": "S", "text": "Patient was diagnosed with type 2 diabetes"}
+{"id": "d-062-c04", "note_id": "d-062", "section": "S", "text": "Patient admits to occasionally forgetting to take metformin 500mg twice daily"}
+{"id": "d-062-c05", "note_id": "d-062", "section": "S", "text": "Patient forgets to take metformin approximately 2-3 times a week"}
+{"id": "d-062-c06", "note_id": "d-062", "section": "O", "text": "Patient is taking metformin 500mg twice daily"}
+{"id": "d-062-c07", "note_id": "d-062", "section": "O", "text": "Patient has some adherence issues with metformin"}
+{"id": "d-062-c08", "note_id": "d-062", "section": "A", "text": "Patient has type 2 diabetes"}
+{"id": "d-062-c09", "note_id": "d-062", "section": "P", "text": "Schedule blood tests for the patient"}
+{"id": "d-062-c10", "note_id": "d-062", "section": "P", "text": "Review the patient's medication regimen"}
+{"id": "d-062-c11", "note_id": "d-062", "section": "P", "text": "Recommend lifestyle changes to manage the patient's diabetes"}
+{"id": "d-339-c00", "note_id": "d-339", "section": "S", "text": "The patient reports having back pain for two weeks"}
+{"id": "d-339-c01", "note_id": "d-339", "section": "S", "text": "The patient rates their back pain a 6 out of 10"}
+{"id": "d-339-c02", "note_id": "d-339", "section": "O", "text": "No objective findings were reported in the transcript"}
+{"id": "d-339-c03", "note_id": "d-339", "section": "A", "text": "The patient's symptoms suggest back pain of unknown etiology"}
+{"id": "d-339-c04", "note_id": "d-339", "section": "P", "text": "The patient is to take 400mg of ibuprofen as needed for pain"}
+{"id": "d-339-c05", "note_id": "d-339", "section": "P", "text": "The patient will have a follow-up in a few days"}
+{"id": "d-216-c00", "note_id": "d-216", "section": "S", "text": "Patient reports feeling fine"}
+{"id": "d-216-c01", "note_id": "d-216", "section": "S", "text": "Patient has concern about blood pressure"}
+{"id": "d-216-c02", "note_id": "d-216", "section": "S", "text": "Patient has occasional dry cough"}
+{"id": "d-216-c03", "note_id": "d-216", "section": "O", "text": "Patient's blood pressure is 135/75"}
+{"id": "d-216-c04", "note_id": "d-216", "section": "O", "text": "Patient's heart rate is 84"}
+{"id": "d-216-c05", "note_id": "d-216", "section": "O", "text": "Patient is currently taking lisinopril 40mg daily"}
+{"id": "d-216-c06", "note_id": "d-216", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-216-c07", "note_id": "d-216", "section": "A", "text": "Patient's hypertension is controlled with medication"}
+{"id": "d-216-c08", "note_id": "d-216", "section": "P", "text": "Patient will continue lisinopril 40mg daily"}
+{"id": "d-216-c09", "note_id": "d-216", "section": "P", "text": "Patient will schedule follow-up in a few months to check blood pressure"}
+{"id": "d-149-c00", "note_id": "d-149", "section": "S", "text": "Patient presents with a 5-day history of upper respiratory infection symptoms"}
+{"id": "d-149-c01", "note_id": "d-149", "section": "S", "text": "The patient has symptoms including fever"}
+{"id": "d-149-c02", "note_id": "d-149", "section": "S", "text": "The patient has symptoms including cough"}
+{"id": "d-149-c03", "note_id": "d-149", "section": "S", "text": "The patient has symptoms including difficulty breathing"}
+{"id": "d-149-c04", "note_id": "d-149", "section": "S", "text": "The patient's symptoms have been worsening"}
+{"id": "d-149-c05", "note_id": "d-149", "section": "S", "text": "The patient has been taking 325mg of acetaminophen every 6 hours"}
+{"id": "d-149-c06", "note_id": "d-149", "section": "S", "text": "The patient has only temporary relief from acetaminophen"}
+{"id": "d-149-c07", "note_id": "d-149", "section": "O", "text": "Patient's lungs will be examined"}
+{"id": "d-149-c08", "note_id": "d-149", "section": "O", "text": "Oxygen levels will be checked"}
+{"id": "d-149-c09", "note_id": "d-149", "section": "O", "text": "A chest X-ray is ordered"}
+{"id": "d-149-c10", "note_id": "d-149", "section": "O", "text": "Blood work is ordered"}
+{"id": "d-149-c11", "note_id": "d-149", "section": "O", "text": "The chest X-ray and blood work are to check for underlying conditions"}
+{"id": "d-149-c12", "note_id": "d-149", "section": "A", "text": "The patient has an upper respiratory infection"}
+{"id": "d-149-c13", "note_id": "d-149", "section": "A", "text": "The patient's upper respiratory infection may have a contagious origin"}
+{"id": "d-149-c14", "note_id": "d-149", "section": "A", "text": "The patient recently traveled"}
+{"id": "d-149-c15", "note_id": "d-149", "section": "A", "text": "The patient was exposed to a coworker with similar symptoms"}
+{"id": "d-149-c16", "note_id": "d-149", "section": "P", "text": "The patient will continue acetaminophen as needed"}
+{"id": "d-149-c17", "note_id": "d-149", "section": "P", "text": "The patient will be prescribed an antibiotic"}
+{"id": "d-149-c18", "note_id": "d-149", "section": "P", "text": "The patient will follow up in a few days"}
+{"id": "d-149-c19", "note_id": "d-149", "section": "P", "text": "The follow-up is to assess improvement"}
+{"id": "d-244-c00", "note_id": "d-244", "section": "S", "text": "The patient presents with chest pain"}
+{"id": "d-244-c01", "note_id": "d-244", "section": "S", "text": "The chest pain is described as being in the middle of the chest"}
+{"id": "d-244-c02", "note_id": "d-244", "section": "S", "text": "The chest pain started approximately 10 hours ago"}
+{"id": "d-244-c03", "note_id": "d-244", "section": "S", "text": "This is the patient's first experience with such pain"}
+{"id": "d-244-c04", "note_id": "d-244", "section": "S", "text": "The pain has slightly decreased after taking 81mg of aspirin"}
+{"id": "d-244-c05", "note_id": "d-244", "section": "O", "text": "The patient was given 81mg of aspirin upon arrival"}
+{"id": "d-244-c06", "note_id": "d-244", "section": "O", "text": "An ECG is planned"}
+{"id": "d-244-c07", "note_id": "d-244", "section": "O", "text": "Blood tests are planned"}
+{"id": "d-244-c08", "note_id": "d-244", "section": "A", "text": "The patient has chest pain of unknown etiology"}
+{"id": "d-244-c09", "note_id": "d-244", "section": "P", "text": "An ECG will be done to determine the cause of chest pain"}
+{"id": "d-244-c10", "note_id": "d-244", "section": "P", "text": "Blood tests will be done to determine the cause of chest pain"}
+{"id": "d-193-c00", "note_id": "d-193", "section": "S", "text": "Patient reports a 2-day history of sore throat"}
+{"id": "d-193-c01", "note_id": "d-193", "section": "S", "text": "Patient reports a cough"}
+{"id": "d-193-c02", "note_id": "d-193", "section": "S", "text": "Patient reports feeling run down"}
+{"id": "d-193-c03", "note_id": "d-193", "section": "S", "text": "Patient's symptoms have worsened over time"}
+{"id": "d-193-c04", "note_id": "d-193", "section": "S", "text": "Patient reports a subjective low-grade fever"}
+{"id": "d-193-c05", "note_id": "d-193", "section": "O", "text": "No objective findings are reported"}
+{"id": "d-193-c06", "note_id": "d-193", "section": "A", "text": "Patient has an acute upper respiratory infection"}
+{"id": "d-193-c07", "note_id": "d-193", "section": "A", "text": "Patient's infection is likely viral in nature"}
+{"id": "d-193-c08", "note_id": "d-193", "section": "P", "text": "Patient is to take acetaminophen 500mg every 6 hours as needed for fever"}
+{"id": "d-193-c09", "note_id": "d-193", "section": "P", "text": "Patient is to take acetaminophen 500mg every 6 hours as needed for discomfort"}
+{"id": "d-193-c10", "note_id": "d-193", "section": "P", "text": "Patient is advised to rest"}
+{"id": "d-193-c11", "note_id": "d-193", "section": "P", "text": "Patient is advised to hydrate"}
+{"id": "d-193-c12", "note_id": "d-193", "section": "P", "text": "Patient is to follow up if symptoms worsen"}
+{"id": "d-193-c13", "note_id": "d-193", "section": "P", "text": "Patient is to follow up if symptoms do not improve within 5-7 days"}
+{"id": "d-155-c00", "note_id": "d-155", "section": "S", "text": "Patient reports a squeezing feeling in the chest"}
+{"id": "d-155-c01", "note_id": "d-155", "section": "S", "text": "The squeezing feeling in the chest started 3 hours ago"}
+{"id": "d-155-c02", "note_id": "d-155", "section": "S", "text": "The squeezing feeling in the chest worsens with deep breathing"}
+{"id": "d-155-c03", "note_id": "d-155", "section": "S", "text": "The squeezing feeling in the chest is described as a dull ache"}
+{"id": "d-155-c04", "note_id": "d-155", "section": "S", "text": "The dull ache moves with breathing"}
+{"id": "d-155-c05", "note_id": "d-155", "section": "O", "text": "Blood pressure is 144/79"}
+{"id": "d-155-c06", "note_id": "d-155", "section": "O", "text": "Heart rate is 74"}
+{"id": "d-155-c07", "note_id": "d-155", "section": "O", "text": "Patient was given 325mg aspirin"}
+{"id": "d-155-c08", "note_id": "d-155", "section": "A", "text": "Chest pain is of uncertain etiology"}
+{"id": "d-155-c09", "note_id": "d-155", "section": "A", "text": "Chest pain may have a cardiac origin"}
+{"id": "d-155-c10", "note_id": "d-155", "section": "P", "text": "Order EKG to evaluate cardiac function"}
+{"id": "d-155-c11", "note_id": "d-155", "section": "P", "text": "Order blood work to evaluate cardiac function"}
+{"id": "d-155-c12", "note_id": "d-155", "section": "P", "text": "Order EKG to rule out myocardial infarction"}
+{"id": "d-155-c13", "note_id": "d-155", "section": "P", "text": "Order blood work to rule out myocardial infarction"}
+{"id": "d-155-c14", "note_id": "d-155", "section": "P", "text": "Order EKG to rule out other cardiac causes of chest pain"}
+{"id": "d-155-c15", "note_id": "d-155", "section": "P", "text": "Order blood work to rule out other cardiac causes of chest pain"}
+{"id": "d-084-c00", "note_id": "d-084", "section": "S", "text": "The patient reports low back pain for 7 weeks"}
+{"id": "d-084-c01", "note_id": "d-084", "section": "S", "text": "The patient describes the low back pain as sharp pain in the lower back"}
+{"id": "d-084-c02", "note_id": "d-084", "section": "S", "text": "The patient rates the low back pain 8/10 in severity"}
+{"id": "d-084-c03", "note_id": "d-084", "section": "S", "text": "The patient's low back pain is worsened by standing for long periods"}
+{"id": "d-084-c04", "note_id": "d-084", "section": "S", "text": "The patient's low back pain is worsened by walking for long periods"}
+{"id": "d-084-c05", "note_id": "d-084", "section": "S", "text": "The patient's low back pain is improved by sitting"}
+{"id": "d-084-c06", "note_id": "d-084", "section": "O", "text": "No objective findings are reported"}
+{"id": "d-084-c07", "note_id": "d-084", "section": "A", "text": "The patient has low back pain of unknown etiology"}
+{"id": "d-084-c08", "note_id": "d-084", "section": "P", "text": "A physical exam is planned for the patient"}
+{"id": "d-084-c09", "note_id": "d-084", "section": "P", "text": "Possible imaging tests are planned for the patient"}
+{"id": "d-084-c10", "note_id": "d-084", "section": "P", "text": "Over-the-counter pain relievers are planned for the patient's pain management"}
+{"id": "d-013-c00", "note_id": "d-013", "section": "S", "text": "Patient reports a bad cough"}
+{"id": "d-013-c01", "note_id": "d-013", "section": "S", "text": "Patient reports a sore throat"}
+{"id": "d-013-c02", "note_id": "d-013", "section": "S", "text": "Patient reports feeling rundown for 3 days"}
+{"id": "d-013-c03", "note_id": "d-013", "section": "S", "text": "Patient had a fever of 102 degrees Fahrenheit at home"}
+{"id": "d-013-c04", "note_id": "d-013", "section": "O", "text": "No objective findings reported in the transcript"}
+{"id": "d-013-c05", "note_id": "d-013", "section": "A", "text": "Upper respiratory infection"}
+{"id": "d-013-c06", "note_id": "d-013", "section": "P", "text": "Recommend acetaminophen 500 milligrams every 6 hours for fever and discomfort"}
+{"id": "d-013-c07", "note_id": "d-013", "section": "P", "text": "Encourage rest"}
+{"id": "d-013-c08", "note_id": "d-013", "section": "P", "text": "Encourage plenty of fluids"}
+{"id": "d-013-c09", "note_id": "d-013", "section": "P", "text": "Instruct to return if fever exceeds 103"}
+{"id": "d-013-c10", "note_id": "d-013", "section": "P", "text": "Instruct to return if difficulty breathing occurs"}
+{"id": "d-013-c11", "note_id": "d-013", "section": "P", "text": "Instruct to return if chest pain occurs"}
+{"id": "d-013-c12", "note_id": "d-013", "section": "P", "text": "Instruct to return if severe headache occurs"}
+{"id": "d-349-c00", "note_id": "d-349", "section": "S", "text": "Patient reports chest pain that started 5 hours ago"}
+{"id": "d-349-c01", "note_id": "d-349", "section": "S", "text": "The chest pain is described as a pressure in the center of the chest"}
+{"id": "d-349-c02", "note_id": "d-349", "section": "S", "text": "The chest pain sometimes radiates to the arm"}
+{"id": "d-349-c03", "note_id": "d-349", "section": "O", "text": "Patient's heart rate is 84"}
+{"id": "d-349-c04", "note_id": "d-349", "section": "O", "text": "Patient's blood pressure is 137/72"}
+{"id": "d-349-c05", "note_id": "d-349", "section": "O", "text": "Patient was given 81mg of aspirin"}
+{"id": "d-349-c06", "note_id": "d-349", "section": "A", "text": "The chest pain is of uncertain etiology"}
+{"id": "d-349-c07", "note_id": "d-349", "section": "P", "text": "An EKG will be performed"}
+{"id": "d-349-c08", "note_id": "d-349", "section": "P", "text": "Blood work will be done"}
+{"id": "d-349-c09", "note_id": "d-349", "section": "P", "text": "A possible chest X-ray will be taken"}
+{"id": "d-349-c10", "note_id": "d-349", "section": "P", "text": "The patient's medical history will be reviewed to determine the cause of chest pain"}
+{"id": "d-037-c00", "note_id": "d-037", "section": "S", "text": "Patient reports high blood pressure for three months"}
+{"id": "d-037-c01", "note_id": "d-037", "section": "S", "text": "Patient has no symptoms such as headaches or dizziness"}
+{"id": "d-037-c02", "note_id": "d-037", "section": "S", "text": "Patient is currently taking lisinopril 10mg daily as directed"}
+{"id": "d-037-c03", "note_id": "d-037", "section": "O", "text": "Heart rate is 100"}
+{"id": "d-037-c04", "note_id": "d-037", "section": "O", "text": "Heart rate is elevated"}
+{"id": "d-037-c05", "note_id": "d-037", "section": "O", "text": "Patient is taking lisinopril 10mg daily"}
+{"id": "d-037-c06", "note_id": "d-037", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-037-c07", "note_id": "d-037", "section": "P", "text": "Adjust medication"}
+{"id": "d-037-c08", "note_id": "d-037", "section": "P", "text": "Follow-up in a few weeks to check blood pressure"}
+{"id": "d-272-c00", "note_id": "d-272", "section": "S", "text": "Patient reports managing diabetes for 6 months"}
+{"id": "d-272-c01", "note_id": "d-272", "section": "S", "text": "Patient has some difficulty managing diabetes"}
+{"id": "d-272-c02", "note_id": "d-272", "section": "S", "text": "Patient experiences occasional stomach upset with metformin 850mg twice daily"}
+{"id": "d-272-c03", "note_id": "d-272", "section": "O", "text": "Patient's A1c is 6.5"}
+{"id": "d-272-c04", "note_id": "d-272", "section": "O", "text": "Patient's fasting glucose is 117 mg/dL"}
+{"id": "d-272-c05", "note_id": "d-272", "section": "A", "text": "Patient has diabetes, type 2"}
+{"id": "d-272-c06", "note_id": "d-272", "section": "A", "text": "Patient's diabetes is not well controlled"}
+{"id": "d-272-c07", "note_id": "d-272", "section": "P", "text": "Patient will adjust diet and exercise routine"}
+{"id": "d-272-c08", "note_id": "d-272", "section": "P", "text": "Patient's metformin dosage may be adjusted"}
+{"id": "d-272-c09", "note_id": "d-272", "section": "P", "text": "Another medication may be added for patient"}
+{"id": "d-272-c10", "note_id": "d-272", "section": "P", "text": "Patient has a follow-up appointment in 3 months"}
+{"id": "d-272-c11", "note_id": "d-272", "section": "P", "text": "Patient's A1c will be rechecked in 3 months"}
+{"id": "d-272-c12", "note_id": "d-272", "section": "P", "text": "Patient's fasting glucose will be rechecked in 3 months"}
+{"id": "d-287-c00", "note_id": "d-287", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-287-c01", "note_id": "d-287", "section": "S", "text": "Patient is concerned about high blood sugar levels"}
+{"id": "d-287-c02", "note_id": "d-287", "section": "O", "text": "Fasting glucose is 260 mg/dL"}
+{"id": "d-287-c03", "note_id": "d-287", "section": "O", "text": "A1c is 7.7"}
+{"id": "d-287-c04", "note_id": "d-287", "section": "O", "text": "Patient is currently taking metformin 1000mg twice daily"}
+{"id": "d-287-c05", "note_id": "d-287", "section": "A", "text": "Diabetes is not well managed"}
+{"id": "d-287-c06", "note_id": "d-287", "section": "P", "text": "Increase metformin dose"}
+{"id": "d-287-c07", "note_id": "d-287", "section": "P", "text": "Discuss changes to diet to help lower blood sugar levels"}
+{"id": "d-287-c08", "note_id": "d-287", "section": "P", "text": "Discuss changes to exercise routine to help lower blood sugar levels"}
+{"id": "d-048-c00", "note_id": "d-048", "section": "S", "text": "Patient reports chest pain that started 4 hours ago"}
+{"id": "d-048-c01", "note_id": "d-048", "section": "S", "text": "Patient describes the chest pain as a dull ache"}
+{"id": "d-048-c02", "note_id": "d-048", "section": "S", "text": "Patient reports the chest pain is constant"}
+{"id": "d-048-c03", "note_id": "d-048", "section": "S", "text": "Patient reports the chest pain worsens with deep breathing"}
+{"id": "d-048-c04", "note_id": "d-048", "section": "S", "text": "Patient reports feeling anxious"}
+{"id": "d-048-c05", "note_id": "d-048", "section": "O", "text": "Patient has an elevated heart rate at 97"}
+{"id": "d-048-c06", "note_id": "d-048", "section": "O", "text": "Patient's blood pressure is 118/81"}
+{"id": "d-048-c07", "note_id": "d-048", "section": "A", "text": "Chest pain is of uncertain etiology"}
+{"id": "d-048-c08", "note_id": "d-048", "section": "A", "text": "Anxiety may be contributing to the chest pain"}
+{"id": "d-048-c09", "note_id": "d-048", "section": "P", "text": "An ECG will be ordered to evaluate heart rhythm"}
+{"id": "d-048-c10", "note_id": "d-048", "section": "P", "text": "Additional tests will be considered based on ECG results"}
+{"id": "d-080-c00", "note_id": "d-080", "section": "S", "text": "Patient reports chest pain described as a tightness that started 6 hours ago"}
+{"id": "d-080-c01", "note_id": "d-080", "section": "S", "text": "The chest pain sometimes radiates to the arm"}
+{"id": "d-080-c02", "note_id": "d-080", "section": "S", "text": "The patient has no prior similar episodes"}
+{"id": "d-080-c03", "note_id": "d-080", "section": "O", "text": "Vitals show a heart rate of 58 beats per minute"}
+{"id": "d-080-c04", "note_id": "d-080", "section": "O", "text": "The patient has elevated blood pressure at 152/107"}
+{"id": "d-080-c05", "note_id": "d-080", "section": "A", "text": "The chest pain is of uncertain etiology"}
+{"id": "d-080-c06", "note_id": "d-080", "section": "A", "text": "The chest pain may have a cardiac cause"}
+{"id": "d-080-c07", "note_id": "d-080", "section": "A", "text": "The chest pain may have a pulmonary cause"}
+{"id": "d-080-c08", "note_id": "d-080", "section": "A", "text": "The chest pain may have a musculoskeletal cause"}
+{"id": "d-080-c09", "note_id": "d-080", "section": "P", "text": "An ECG will be ordered to determine the cause of chest pain"}
+{"id": "d-080-c10", "note_id": "d-080", "section": "P", "text": "Blood work will be ordered to determine the cause of chest pain"}
+{"id": "d-080-c11", "note_id": "d-080", "section": "P", "text": "A chest X-ray may be ordered to determine the cause of chest pain"}
+{"id": "d-080-c12", "note_id": "d-080", "section": "P", "text": "The patient's condition will be closely monitored"}
+{"id": "d-080-c13", "note_id": "d-080", "section": "P", "text": "The plan will be adjusted as needed based on test results"}
+{"id": "d-014-c00", "note_id": "d-014", "section": "S", "text": "Patient reports a 6-day history of cold symptoms"}
+{"id": "d-014-c01", "note_id": "d-014", "section": "S", "text": "Patient has fever"}
+{"id": "d-014-c02", "note_id": "d-014", "section": "S", "text": "Patient has difficulty breathing through the nose"}
+{"id": "d-014-c03", "note_id": "d-014", "section": "S", "text": "Patient has a sore throat"}
+{"id": "d-014-c04", "note_id": "d-014", "section": "S", "text": "Patient has a cough"}
+{"id": "d-014-c05", "note_id": "d-014", "section": "S", "text": "Patient has fatigue"}
+{"id": "d-014-c06", "note_id": "d-014", "section": "O", "text": "Temperature is 101.5 degrees Fahrenheit"}
+{"id": "d-014-c07", "note_id": "d-014", "section": "A", "text": "Patient has an acute respiratory infection"}
+{"id": "d-014-c08", "note_id": "d-014", "section": "A", "text": "The infection is likely viral in nature"}
+{"id": "d-014-c09", "note_id": "d-014", "section": "P", "text": "Prescribe medication for fever"}
+{"id": "d-014-c10", "note_id": "d-014", "section": "P", "text": "Prescribe medication for cough"}
+{"id": "d-014-c11", "note_id": "d-014", "section": "P", "text": "Order a chest X-ray for further evaluation"}
+{"id": "d-014-c12", "note_id": "d-014", "section": "P", "text": "Order blood work for further evaluation"}
+{"id": "d-033-c00", "note_id": "d-033", "section": "S", "text": "The patient presents with chest pain that started approximately one hour ago"}
+{"id": "d-033-c01", "note_id": "d-033", "section": "S", "text": "The patient has no prior similar episodes"}
+{"id": "d-033-c02", "note_id": "d-033", "section": "O", "text": "The patient's heart rate is elevated at 98 beats per minute"}
+{"id": "d-033-c03", "note_id": "d-033", "section": "A", "text": "The cause of the chest pain is undetermined at this time"}
+{"id": "d-033-c04", "note_id": "d-033", "section": "P", "text": "The patient was given 81 milligrams of aspirin as a precaution"}
+{"id": "d-033-c05", "note_id": "d-033", "section": "P", "text": "An ECG will be obtained to determine the cause of the chest pain"}
+{"id": "d-033-c06", "note_id": "d-033", "section": "P", "text": "Blood work will be obtained to determine the cause of the chest pain"}
+{"id": "d-033-c07", "note_id": "d-033", "section": "P", "text": "A detailed medical history will be obtained to determine the cause of the chest pain"}
+{"id": "d-286-c00", "note_id": "d-286", "section": "S", "text": "Patient reports feeling tired."}
+{"id": "d-286-c01", "note_id": "d-286", "section": "S", "text": "Patient reports feeling very thirsty."}
+{"id": "d-286-c02", "note_id": "d-286", "section": "S", "text": "Patient's symptoms started approximately 10 months ago."}
+{"id": "d-286-c03", "note_id": "d-286", "section": "O", "text": "Latest fasting glucose level is 165 mg/dL."}
+{"id": "d-286-c04", "note_id": "d-286", "section": "A", "text": "Patient has diabetes."}
+{"id": "d-286-c05", "note_id": "d-286", "section": "A", "text": "Patient has elevated blood sugar levels."}
+{"id": "d-286-c06", "note_id": "d-286", "section": "P", "text": "Adjust medication."}
+{"id": "d-286-c07", "note_id": "d-286", "section": "P", "text": "Consider changes to diet."}
+{"id": "d-286-c08", "note_id": "d-286", "section": "P", "text": "Consider changes to exercise routine."}
+{"id": "d-144-c00", "note_id": "d-144", "section": "S", "text": "The patient presents with constant lower back pain."}
+{"id": "d-144-c01", "note_id": "d-144", "section": "S", "text": "The patient's lower back pain is worsened by prolonged standing."}
+{"id": "d-144-c02", "note_id": "d-144", "section": "S", "text": "The patient's pain level is 6/10."}
+{"id": "d-144-c03", "note_id": "d-144", "section": "S", "text": "The patient's lower back pain has a duration of 6 weeks."}
+{"id": "d-144-c04", "note_id": "d-144", "section": "O", "text": "No objective findings are reported."}
+{"id": "d-144-c05", "note_id": "d-144", "section": "A", "text": "The patient has lower back pain of unknown etiology."}
+{"id": "d-144-c06", "note_id": "d-144", "section": "P", "text": "Ibuprofen 200mg is recommended as needed."}
+{"id": "d-144-c07", "note_id": "d-144", "section": "P", "text": "Ibuprofen can be taken up to every 4-6 hours."}
+{"id": "d-144-c08", "note_id": "d-144", "section": "P", "text": "A physical exam is planned."}
+{"id": "d-144-c09", "note_id": "d-144", "section": "P", "text": "An X-ray or MRI is planned to determine the underlying cause of the patient's lower back pain."}
+{"id": "d-052-c00", "note_id": "d-052", "section": "S", "text": "Patient reports high blood pressure issues for 13 months"}
+{"id": "d-052-c01", "note_id": "d-052", "section": "S", "text": "Patient manages high blood pressure with diet and exercise"}
+{"id": "d-052-c02", "note_id": "d-052", "section": "S", "text": "Patient experiences occasional headaches"}
+{"id": "d-052-c03", "note_id": "d-052", "section": "O", "text": "Patient's blood pressure is 142/79"}
+{"id": "d-052-c04", "note_id": "d-052", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-052-c05", "note_id": "d-052", "section": "P", "text": "Patient will make lifestyle changes including reducing sodium intake"}
+{"id": "d-052-c06", "note_id": "d-052", "section": "P", "text": "Patient will increase physical activity"}
+{"id": "d-052-c07", "note_id": "d-052", "section": "P", "text": "Patient will manage stress"}
+{"id": "d-052-c08", "note_id": "d-052", "section": "P", "text": "Patient will have a follow-up appointment in a few weeks"}
+{"id": "d-124-c00", "note_id": "d-124", "section": "S", "text": "Patient reports sudden onset of chest pain 3 hours ago"}
+{"id": "d-124-c01", "note_id": "d-124", "section": "S", "text": "Chest pain is worsening over time"}
+{"id": "d-124-c02", "note_id": "d-124", "section": "S", "text": "Patient has no prior similar episodes"}
+{"id": "d-124-c03", "note_id": "d-124", "section": "O", "text": "Blood pressure is 142/108"}
+{"id": "d-124-c04", "note_id": "d-124", "section": "O", "text": "Heart rate is 82"}
+{"id": "d-124-c05", "note_id": "d-124", "section": "O", "text": "Patient was given 162mg aspirin"}
+{"id": "d-124-c06", "note_id": "d-124", "section": "A", "text": "Chest pain is of uncertain etiology"}
+{"id": "d-124-c07", "note_id": "d-124", "section": "P", "text": "ECG is planned to evaluate chest pain"}
+{"id": "d-124-c08", "note_id": "d-124", "section": "P", "text": "Blood work is planned to evaluate chest pain"}
+{"id": "d-124-c09", "note_id": "d-124", "section": "P", "text": "Possible imaging test is planned to evaluate chest pain"}
+{"id": "d-124-c10", "note_id": "d-124", "section": "P", "text": "Continue monitoring blood pressure"}
+{"id": "d-124-c11", "note_id": "d-124", "section": "P", "text": "Continue monitoring heart rate"}
+{"id": "d-178-c00", "note_id": "d-178", "section": "S", "text": "The patient presents with a 4-day history of cough."}
+{"id": "d-178-c01", "note_id": "d-178", "section": "S", "text": "The patient presents with a 4-day history of sore throat."}
+{"id": "d-178-c02", "note_id": "d-178", "section": "S", "text": "The patient's sore throat started as a tickle in the throat."}
+{"id": "d-178-c03", "note_id": "d-178", "section": "S", "text": "The patient's symptoms progressed to include fever."}
+{"id": "d-178-c04", "note_id": "d-178", "section": "S", "text": "The patient's symptoms progressed to include body aches."}
+{"id": "d-178-c05", "note_id": "d-178", "section": "O", "text": "No objective findings were reported in the transcript."}
+{"id": "d-178-c06", "note_id": "d-178", "section": "A", "text": "The patient may have a viral infection."}
+{"id": "d-178-c07", "note_id": "d-178", "section": "A", "text": "The patient may have a bacterial infection."}
+{"id": "d-178-c08", "note_id": "d-178", "section": "P", "text": "The patient is recommended to take acetaminophen 1000mg every 6 hours for fever."}
+{"id": "d-178-c09", "note_id": "d-178", "section": "P", "text": "The patient is recommended to take acetaminophen 1000mg every 6 hours for body aches."}
+{"id": "d-178-c10", "note_id": "d-178", "section": "P", "text": "A throat swab is recommended for the patient."}
+{"id": "d-178-c11", "note_id": "d-178", "section": "P", "text": "A possible chest X-ray is recommended for the patient."}
+{"id": "d-178-c12", "note_id": "d-178", "section": "P", "text": "The patient may require antibiotics if a bacterial infection is confirmed."}
+{"id": "d-023-c00", "note_id": "d-023", "section": "S", "text": "Patient reports experiencing high blood pressure for approximately 14 months"}
+{"id": "d-023-c01", "note_id": "d-023", "section": "S", "text": "Patient is currently taking 10mg of lisinopril daily"}
+{"id": "d-023-c02", "note_id": "d-023", "section": "O", "text": "Blood pressure is currently 133/87"}
+{"id": "d-023-c03", "note_id": "d-023", "section": "O", "text": "Heart rate is 86"}
+{"id": "d-023-c04", "note_id": "d-023", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-023-c05", "note_id": "d-023", "section": "P", "text": "Adjust medication to manage blood pressure"}
+{"id": "d-023-c06", "note_id": "d-023", "section": "P", "text": "Add lifestyle changes such as exercise to manage blood pressure"}
+{"id": "d-023-c07", "note_id": "d-023", "section": "P", "text": "Add lifestyle changes such as diet to manage blood pressure"}
+{"id": "d-173-c00", "note_id": "d-173", "section": "S", "text": "Patient reports feeling anxious about high blood pressure"}
+{"id": "d-173-c01", "note_id": "d-173", "section": "S", "text": "Patient first noticed high blood pressure 12 months ago"}
+{"id": "d-173-c02", "note_id": "d-173", "section": "S", "text": "Patient experiences occasional headaches"}
+{"id": "d-173-c03", "note_id": "d-173", "section": "O", "text": "Patient's blood pressure is 122/110"}
+{"id": "d-173-c04", "note_id": "d-173", "section": "O", "text": "Patient is taking 20mg of lisinopril daily"}
+{"id": "d-173-c05", "note_id": "d-173", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-173-c06", "note_id": "d-173", "section": "P", "text": "Review patient's medical history"}
+{"id": "d-173-c07", "note_id": "d-173", "section": "P", "text": "Consider adjusting patient's lisinopril dosage"}
+{"id": "d-173-c08", "note_id": "d-173", "section": "P", "text": "Consider adding another medication for patient"}
+{"id": "d-211-c00", "note_id": "d-211", "section": "S", "text": "The patient reports feeling a bit tired"}
+{"id": "d-211-c01", "note_id": "d-211", "section": "S", "text": "The patient reports feeling otherwise okay"}
+{"id": "d-211-c02", "note_id": "d-211", "section": "S", "text": "The patient tries to eat healthy"}
+{"id": "d-211-c03", "note_id": "d-211", "section": "S", "text": "The patient enjoys sweets sometimes"}
+{"id": "d-211-c04", "note_id": "d-211", "section": "S", "text": "The patient walks for about 30 minutes, 3 times a week"}
+{"id": "d-211-c05", "note_id": "d-211", "section": "O", "text": "The patient's fasting glucose was 170 mg/dL"}
+{"id": "d-211-c06", "note_id": "d-211", "section": "O", "text": "The patient has been on metformin 500mg twice daily"}
+{"id": "d-211-c07", "note_id": "d-211", "section": "A", "text": "The patient has Type 2 diabetes"}
+{"id": "d-211-c08", "note_id": "d-211", "section": "A", "text": "The patient has an elevated fasting glucose level"}
+{"id": "d-211-c09", "note_id": "d-211", "section": "P", "text": "Schedule follow-up tests, including additional blood work"}
+{"id": "d-211-c10", "note_id": "d-211", "section": "P", "text": "Schedule follow-up tests, including possibly an A1c test"}
+{"id": "d-211-c11", "note_id": "d-211", "section": "P", "text": "Consider adjusting medication to help get blood sugar under control"}
+{"id": "d-211-c12", "note_id": "d-211", "section": "P", "text": "Consider adding a new medication to help get blood sugar under control"}
+{"id": "d-350-c00", "note_id": "d-350", "section": "S", "text": "Patient reports chest pressure"}
+{"id": "d-350-c01", "note_id": "d-350", "section": "S", "text": "Patient reports chest tightness"}
+{"id": "d-350-c02", "note_id": "d-350", "section": "S", "text": "Chest pressure and tightness started 12 hours ago"}
+{"id": "d-350-c03", "note_id": "d-350", "section": "S", "text": "Chest pressure and tightness have been constant since onset"}
+{"id": "d-350-c04", "note_id": "d-350", "section": "S", "text": "Patient has no shortness of breath"}
+{"id": "d-350-c05", "note_id": "d-350", "section": "S", "text": "Patient has no dizziness"}
+{"id": "d-350-c06", "note_id": "d-350", "section": "O", "text": "Elevated blood pressure at 151/102"}
+{"id": "d-350-c07", "note_id": "d-350", "section": "O", "text": "Elevated heart rate at 103"}
+{"id": "d-350-c08", "note_id": "d-350", "section": "A", "text": "Chest pain of uncertain etiology"}
+{"id": "d-350-c09", "note_id": "d-350", "section": "P", "text": "ECG is planned"}
+{"id": "d-350-c10", "note_id": "d-350", "section": "P", "text": "Blood work is planned"}
+{"id": "d-350-c11", "note_id": "d-350", "section": "P", "text": "Cardiology consultation is planned to determine cause of chest pain"}
+{"id": "d-108-c00", "note_id": "d-108", "section": "S", "text": "Patient reports chest pain in the middle of the chest"}
+{"id": "d-108-c01", "note_id": "d-108", "section": "S", "text": "Chest pain started approximately 2 hours ago"}
+{"id": "d-108-c02", "note_id": "d-108", "section": "S", "text": "Chest pain is exacerbated by lifting a heavy object"}
+{"id": "d-108-c03", "note_id": "d-108", "section": "O", "text": "Heart rate is 104"}
+{"id": "d-108-c04", "note_id": "d-108", "section": "O", "text": "Patient received 325mg of aspirin upon arrival"}
+{"id": "d-108-c05", "note_id": "d-108", "section": "A", "text": "Chest pain is of uncertain etiology"}
+{"id": "d-108-c06", "note_id": "d-108", "section": "P", "text": "Run tests to determine the cause of chest pain"}
+{"id": "d-243-c00", "note_id": "d-243", "section": "S", "text": "The patient presents with chest pain that started 2 hours ago"}
+{"id": "d-243-c01", "note_id": "d-243", "section": "S", "text": "The patient's chest pain is described as a squeezing sensation"}
+{"id": "d-243-c02", "note_id": "d-243", "section": "S", "text": "The patient's chest pain improved slightly with 81mg of aspirin"}
+{"id": "d-243-c03", "note_id": "d-243", "section": "O", "text": "The patient's heart rate is elevated at 105 beats per minute"}
+{"id": "d-243-c04", "note_id": "d-243", "section": "A", "text": "The patient has chest pain of uncertain etiology"}
+{"id": "d-243-c05", "note_id": "d-243", "section": "P", "text": "The patient will have an EKG to evaluate cardiac function"}
+{"id": "d-243-c06", "note_id": "d-243", "section": "P", "text": "The patient will have blood work to evaluate cardiac function"}
+{"id": "d-325-c00", "note_id": "d-325", "section": "S", "text": "Patient reports low back pain described as a dull ache."}
+{"id": "d-325-c01", "note_id": "d-325", "section": "S", "text": "Patient's low back pain sometimes radiates to hips."}
+{"id": "d-325-c02", "note_id": "d-325", "section": "S", "text": "Patient's low back pain started approximately six weeks ago."}
+{"id": "d-325-c03", "note_id": "d-325", "section": "S", "text": "Patient's low back pain has been progressively worsening."}
+{"id": "d-325-c04", "note_id": "d-325", "section": "S", "text": "Patient currently rates their low back pain as 7/10 in severity."}
+{"id": "d-325-c05", "note_id": "d-325", "section": "O", "text": "No objective findings were reported."}
+{"id": "d-325-c06", "note_id": "d-325", "section": "A", "text": "Patient has low back pain of uncertain etiology."}
+{"id": "d-325-c07", "note_id": "d-325", "section": "P", "text": "An MRI will be ordered to rule out underlying issues."}
+{"id": "d-325-c08", "note_id": "d-325", "section": "P", "text": "Treatment options including physical therapy will be discussed."}
+{"id": "d-325-c09", "note_id": "d-325", "section": "P", "text": "Medication for pain management will be discussed."}
+{"id": "d-325-c10", "note_id": "d-325", "section": "P", "text": "A follow-up appointment will be scheduled to review results and develop a plan."}
+{"id": "d-252-c00", "note_id": "d-252", "section": "S", "text": "Patient reports throat pain"}
+{"id": "d-252-c01", "note_id": "d-252", "section": "S", "text": "Patient reports headache"}
+{"id": "d-252-c02", "note_id": "d-252", "section": "S", "text": "Patient reports fever"}
+{"id": "d-252-c03", "note_id": "d-252", "section": "S", "text": "Patient has had symptoms for 2 days"}
+{"id": "d-252-c04", "note_id": "d-252", "section": "O", "text": "Temperature is 100.6 degrees Fahrenheit"}
+{"id": "d-252-c05", "note_id": "d-252", "section": "A", "text": "Patient has acute illness"}
+{"id": "d-252-c06", "note_id": "d-252", "section": "A", "text": "Patient has fever"}
+{"id": "d-252-c07", "note_id": "d-252", "section": "A", "text": "Patient has headache"}
+{"id": "d-252-c08", "note_id": "d-252", "section": "P", "text": "Prescribe acetaminophen 500mg every 6 hours"}
+{"id": "d-252-c09", "note_id": "d-252", "section": "P", "text": "Acetaminophen is for fever"}
+{"id": "d-252-c10", "note_id": "d-252", "section": "P", "text": "Acetaminophen is for headache"}
+{"id": "d-147-c00", "note_id": "d-147", "section": "S", "text": "The patient presents with a 2-day history of sore throat."}
+{"id": "d-147-c01", "note_id": "d-147", "section": "S", "text": "The patient presents with a 2-day history of congestion."}
+{"id": "d-147-c02", "note_id": "d-147", "section": "S", "text": "The patient presents with a 2-day history of feeling rundown."}
+{"id": "d-147-c03", "note_id": "d-147", "section": "S", "text": "The patient had a fever of 99.7 degrees this morning."}
+{"id": "d-147-c04", "note_id": "d-147", "section": "O", "text": "No objective findings were reported."}
+{"id": "d-147-c05", "note_id": "d-147", "section": "A", "text": "The patient has an upper respiratory infection."}
+{"id": "d-147-c06", "note_id": "d-147", "section": "P", "text": "The patient is recommended to take acetaminophen 1000mg every 6 hours for fever and discomfort."}
+{"id": "d-147-c07", "note_id": "d-147", "section": "P", "text": "The patient is recommended to stay hydrated."}
+{"id": "d-147-c08", "note_id": "d-147", "section": "P", "text": "The patient is recommended to rest as much as possible."}
+{"id": "d-147-c09", "note_id": "d-147", "section": "P", "text": "The patient is recommended to follow up if symptoms worsen or do not improve within a few days."}
+{"id": "d-070-c00", "note_id": "d-070", "section": "S", "text": "Patient reports back pain that worsens with movement"}
+{"id": "d-070-c01", "note_id": "d-070", "section": "S", "text": "Patient rates back pain 4 out of 10"}
+{"id": "d-070-c02", "note_id": "d-070", "section": "S", "text": "Patient experiences occasional increases in pain when bending"}
+{"id": "d-070-c03", "note_id": "d-070", "section": "O", "text": "No objective findings reported"}
+{"id": "d-070-c04", "note_id": "d-070", "section": "A", "text": "Patient has acute back pain"}
+{"id": "d-070-c05", "note_id": "d-070", "section": "P", "text": "Prescribe ibuprofen 600mg as needed"}
+{"id": "d-070-c06", "note_id": "d-070", "section": "P", "text": "Ibuprofen can be taken up to 3 times a day"}
+{"id": "d-070-c07", "note_id": "d-070", "section": "P", "text": "Ibuprofen should be taken every 8 hours"}
+{"id": "d-070-c08", "note_id": "d-070", "section": "P", "text": "Provide patient education on medication use"}
+{"id": "d-070-c09", "note_id": "d-070", "section": "P", "text": "Provide patient education on back pain management"}
+{"id": "d-107-c00", "note_id": "d-107", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-107-c01", "note_id": "d-107", "section": "S", "text": "Patient has high blood sugar levels for approximately 13 months"}
+{"id": "d-107-c02", "note_id": "d-107", "section": "O", "text": "Patient's A1c was 8.0 at last visit"}
+{"id": "d-107-c03", "note_id": "d-107", "section": "O", "text": "Patient's fasting glucose was 188 mg/dL at last visit"}
+{"id": "d-107-c04", "note_id": "d-107", "section": "O", "text": "Patient is currently taking metformin 500mg twice a day with meals"}
+{"id": "d-107-c05", "note_id": "d-107", "section": "A", "text": "Patient has uncontrolled type 2 diabetes mellitus"}
+{"id": "d-107-c06", "note_id": "d-107", "section": "P", "text": "Consider adjusting treatment plan"}
+{"id": "d-107-c07", "note_id": "d-107", "section": "P", "text": "Possibly adding another medication"}
+{"id": "d-107-c08", "note_id": "d-107", "section": "P", "text": "Possibly changing dosage"}
+{"id": "d-337-c00", "note_id": "d-337", "section": "S", "text": "Patient reports their blood pressure has been a little high"}
+{"id": "d-337-c01", "note_id": "d-337", "section": "S", "text": "Patient is currently taking Lisinopril 40mg daily"}
+{"id": "d-337-c02", "note_id": "d-337", "section": "S", "text": "Patient has been taking Lisinopril for approximately six months or more"}
+{"id": "d-337-c03", "note_id": "d-337", "section": "O", "text": "Blood pressure is 170/82"}
+{"id": "d-337-c04", "note_id": "d-337", "section": "O", "text": "Heart rate is 102"}
+{"id": "d-337-c05", "note_id": "d-337", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-337-c06", "note_id": "d-337", "section": "P", "text": "Run tests to consider adjusting current medication or adding another"}
+{"id": "d-337-c07", "note_id": "d-337", "section": "P", "text": "Review patient history to consider adjusting current medication or adding another"}
+{"id": "d-337-c08", "note_id": "d-337", "section": "P", "text": "Goal is to help lower blood pressure"}
+{"id": "d-184-c00", "note_id": "d-184", "section": "S", "text": "Patient reports a 7-hour history of dull chest ache"}
+{"id": "d-184-c01", "note_id": "d-184", "section": "S", "text": "The chest ache is centered in the middle of the chest"}
+{"id": "d-184-c02", "note_id": "d-184", "section": "S", "text": "The patient has no associated shortness of breath"}
+{"id": "d-184-c03", "note_id": "d-184", "section": "S", "text": "The patient has no associated dizziness"}
+{"id": "d-184-c04", "note_id": "d-184", "section": "O", "text": "Heart rate is 86"}
+{"id": "d-184-c05", "note_id": "d-184", "section": "O", "text": "The heart rate is within normal limits"}
+{"id": "d-184-c06", "note_id": "d-184", "section": "A", "text": "The chest pain is of uncertain etiology"}
+{"id": "d-184-c07", "note_id": "d-184", "section": "A", "text": "There is a possible cardiac issue"}
+{"id": "d-184-c08", "note_id": "d-184", "section": "P", "text": "An EKG will be ordered to evaluate for cardiac issues"}
+{"id": "d-184-c09", "note_id": "d-184", "section": "P", "text": "Blood work will be ordered to evaluate for cardiac issues"}
+{"id": "d-184-c10", "note_id": "d-184", "section": "P", "text": "Further testing will be determined based on results"}
+{"id": "d-184-c11", "note_id": "d-184", "section": "P", "text": "Medication will be determined based on results"}
+{"id": "d-184-c12", "note_id": "d-184", "section": "P", "text": "Interventions will be determined based on results"}
+{"id": "d-038-c00", "note_id": "d-038", "section": "S", "text": "Patient reports high blood pressure for 17 months"}
+{"id": "d-038-c01", "note_id": "d-038", "section": "S", "text": "Patient has occasional headaches"}
+{"id": "d-038-c02", "note_id": "d-038", "section": "S", "text": "Patient has been trying to manage stress"}
+{"id": "d-038-c03", "note_id": "d-038", "section": "S", "text": "Patient has been trying to exercise more"}
+{"id": "d-038-c04", "note_id": "d-038", "section": "O", "text": "Heart rate is 87"}
+{"id": "d-038-c05", "note_id": "d-038", "section": "O", "text": "Heart rate is within normal range"}
+{"id": "d-038-c06", "note_id": "d-038", "section": "O", "text": "Elevated blood pressure reading"}
+{"id": "d-038-c07", "note_id": "d-038", "section": "A", "text": "Hypertension"}
+{"id": "d-038-c08", "note_id": "d-038", "section": "P", "text": "Adjust medication"}
+{"id": "d-038-c09", "note_id": "d-038", "section": "P", "text": "Lifestyle changes"}
+{"id": "d-038-c10", "note_id": "d-038", "section": "P", "text": "Basic blood work"}
+{"id": "d-038-c11", "note_id": "d-038", "section": "P", "text": "Possibly an echocardiogram to evaluate heart function"}
+{"id": "d-212-c00", "note_id": "d-212", "section": "S", "text": "Patient reports feeling tired"}
+{"id": "d-212-c01", "note_id": "d-212", "section": "S", "text": "Patient enjoys sweets"}
+{"id": "d-212-c02", "note_id": "d-212", "section": "S", "text": "Patient has been walking for 30 minutes a day"}
+{"id": "d-212-c03", "note_id": "d-212", "section": "S", "text": "Patient has not been walking consistently"}
+{"id": "d-212-c04", "note_id": "d-212", "section": "S", "text": "Patient reports stomach issues while taking metformin"}
+{"id": "d-212-c05", "note_id": "d-212", "section": "S", "text": "Patient reports symptoms of thirst"}
+{"id": "d-212-c06", "note_id": "d-212", "section": "S", "text": "Patient reports symptoms of frequent urination"}
+{"id": "d-212-c07", "note_id": "d-212", "section": "S", "text": "Patient's symptoms of thirst and frequent urination started 9 months ago"}
+{"id": "d-212-c08", "note_id": "d-212", "section": "O", "text": "Patient's A1c level is 8.8"}
+{"id": "d-212-c09", "note_id": "d-212", "section": "O", "text": "Patient is taking metformin 500mg twice a day"}
+{"id": "d-212-c10", "note_id": "d-212", "section": "A", "text": "Patient has uncontrolled diabetes mellitus"}
+{"id": "d-212-c11", "note_id": "d-212", "section": "P", "text": "Schedule follow-up tests including routine blood work"}
+{"id": "d-212-c12", "note_id": "d-212", "section": "P", "text": "Possibly schedule a kidney function test"}
+{"id": "d-212-c13", "note_id": "d-212", "section": "P", "text": "Adjust treatment plan as needed"}
+{"id": "d-212-c14", "note_id": "d-212", "section": "P", "text": "Discuss lifestyle changes to manage diabetes"}
+{"id": "d-029-c00", "note_id": "d-029", "section": "S", "text": "Patient reports a 2-day history of a bad cold"}
+{"id": "d-029-c01", "note_id": "d-029", "section": "S", "text": "Patient reports a sore throat"}
+{"id": "d-029-c02", "note_id": "d-029", "section": "S", "text": "Patient reports a fever"}
+{"id": "d-029-c03", "note_id": "d-029", "section": "S", "text": "Patient has been taking 650mg of acetaminophen every 6 hours"}
+{"id": "d-029-c04", "note_id": "d-029", "section": "O", "text": "No objective findings reported"}
+{"id": "d-029-c05", "note_id": "d-029", "section": "A", "text": "Patient has an acute upper respiratory infection"}
+{"id": "d-029-c06", "note_id": "d-029", "section": "A", "text": "Patient likely has viral pharyngitis"}
+{"id": "d-029-c07", "note_id": "d-029", "section": "P", "text": "A thorough exam will be performed"}
+{"id": "d-029-c08", "note_id": "d-029", "section": "P", "text": "Medication will be prescribed for symptom relief"}
+{"id": "d-029-c09", "note_id": "d-029", "section": "P", "text": "Possible testing will be done to rule out other conditions"}
+{"id": "d-281-c00", "note_id": "d-281", "section": "S", "text": "Patient reports a week of low back pain"}
+{"id": "d-281-c01", "note_id": "d-281", "section": "S", "text": "The low back pain is described as a dull ache"}
+{"id": "d-281-c02", "note_id": "d-281", "section": "S", "text": "The low back pain sharpens with certain movements"}
+{"id": "d-281-c03", "note_id": "d-281", "section": "S", "text": "The patient rates the low back pain 5/10"}
+{"id": "d-281-c04", "note_id": "d-281", "section": "S", "text": "The patient experiences tingling in the left leg"}
+{"id": "d-281-c05", "note_id": "d-281", "section": "S", "text": "The tingling in the left leg is especially noticeable after sitting"}
+{"id": "d-281-c06", "note_id": "d-281", "section": "O", "text": "No objective findings are reported"}
+{"id": "d-281-c07", "note_id": "d-281", "section": "A", "text": "Possible nerve compression is causing low back pain"}
+{"id": "d-281-c08", "note_id": "d-281", "section": "A", "text": "Possible nerve compression is causing left leg tingling"}
+{"id": "d-281-c09", "note_id": "d-281", "section": "P", "text": "An MRI will be ordered for further evaluation"}
+{"id": "d-281-c10", "note_id": "d-281", "section": "P", "text": "Pain medication may be prescribed"}
+{"id": "d-281-c11", "note_id": "d-281", "section": "P", "text": "Physical therapy options will be discussed"}
+{"id": "d-114-c00", "note_id": "d-114", "section": "S", "text": "Patient reports low back pain for approximately one week"}
+{"id": "d-114-c01", "note_id": "d-114", "section": "S", "text": "Patient rates their low back pain 6/10"}
+{"id": "d-114-c02", "note_id": "d-114", "section": "S", "text": "Patient attributes their low back pain to lifting something"}
+{"id": "d-114-c03", "note_id": "d-114", "section": "S", "text": "Patient has been taking 800mg of ibuprofen as needed"}
+{"id": "d-114-c04", "note_id": "d-114", "section": "O", "text": "No objective findings reported"}
+{"id": "d-114-c05", "note_id": "d-114", "section": "A", "text": "Patient has acute low back pain"}
+{"id": "d-114-c06", "note_id": "d-114", "section": "P", "text": "Patient will continue ibuprofen 800mg as needed"}
+{"id": "d-114-c07", "note_id": "d-114", "section": "P", "text": "Patient will schedule follow-up to assess progress"}
+{"id": "d-114-c08", "note_id": "d-114", "section": "P", "text": "Patient will discuss other options if pain persists"}
+{"id": "d-319-c00", "note_id": "d-319", "section": "S", "text": "Patient reports chest pain"}
+{"id": "d-319-c01", "note_id": "d-319", "section": "S", "text": "The chest pain is described as a pressure sensation"}
+{"id": "d-319-c02", "note_id": "d-319", "section": "S", "text": "Patient reports shortness of breath with exertion"}
+{"id": "d-319-c03", "note_id": "d-319", "section": "S", "text": "The shortness of breath started 7 hours ago"}
+{"id": "d-319-c04", "note_id": "d-319", "section": "S", "text": "The chest pain started 7 hours ago"}
+{"id": "d-319-c05", "note_id": "d-319", "section": "O", "text": "Heart rate is 73"}
+{"id": "d-319-c06", "note_id": "d-319", "section": "O", "text": "The heart rate is within the normal range"}
+{"id": "d-319-c07", "note_id": "d-319", "section": "A", "text": "Chest pain of uncertain etiology"}
+{"id": "d-319-c08", "note_id": "d-319", "section": "P", "text": "ECG is planned"}
+{"id": "d-319-c09", "note_id": "d-319", "section": "P", "text": "Blood work is planned"}
+{"id": "d-319-c10", "note_id": "d-319", "section": "P", "text": "A chest X-ray is possible"}
+{"id": "d-319-c11", "note_id": "d-319", "section": "P", "text": "A stress test is possible"}
+{"id": "d-083-c00", "note_id": "d-083", "section": "S", "text": "Patient reports taking lisinopril 10mg daily as prescribed"}
+{"id": "d-083-c01", "note_id": "d-083", "section": "S", "text": "Patient experiences dizziness"}
+{"id": "d-083-c02", "note_id": "d-083", "section": "S", "text": "Patient experiences pounding headaches for 15 months"}
+{"id": "d-083-c03", "note_id": "d-083", "section": "S", "text": "Patient feels tired"}
+{"id": "d-083-c04", "note_id": "d-083", "section": "S", "text": "Patient feels tired especially after walking"}
+{"id": "d-083-c05", "note_id": "d-083", "section": "S", "text": "Patient feels tired especially after climbing stairs"}
+{"id": "d-083-c06", "note_id": "d-083", "section": "O", "text": "Patient's heart rate is 59"}
+{"id": "d-083-c07", "note_id": "d-083", "section": "O", "text": "Patient's heart rate is lower than average"}
+{"id": "d-083-c08", "note_id": "d-083", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-083-c09", "note_id": "d-083", "section": "P", "text": "Monitor patient's blood pressure"}
+{"id": "d-083-c10", "note_id": "d-083", "section": "P", "text": "Adjust patient's medication as needed"}
+{"id": "d-083-c11", "note_id": "d-083", "section": "P", "text": "Perform blood work to check patient's kidney function"}
+{"id": "d-083-c12", "note_id": "d-083", "section": "P", "text": "Perform blood work to check patient's electrolyte levels"}
+{"id": "d-329-c00", "note_id": "d-329", "section": "S", "text": "Patient reports a 5-day history of cough"}
+{"id": "d-329-c01", "note_id": "d-329", "section": "S", "text": "Patient reports a 5-day history of fever"}
+{"id": "d-329-c02", "note_id": "d-329", "section": "S", "text": "Patient had an initial sore throat"}
+{"id": "d-329-c03", "note_id": "d-329", "section": "S", "text": "Patient has been taking 650mg of acetaminophen every 6 hours to manage fever"}
+{"id": "d-329-c04", "note_id": "d-329", "section": "O", "text": "Temperature is 101.0 degrees Fahrenheit"}
+{"id": "d-329-c05", "note_id": "d-329", "section": "A", "text": "Possible upper respiratory infection"}
+{"id": "d-329-c06", "note_id": "d-329", "section": "A", "text": "Need for further testing to rule out underlying conditions"}
+{"id": "d-329-c07", "note_id": "d-329", "section": "P", "text": "Continue acetaminophen"}
+{"id": "d-329-c08", "note_id": "d-329", "section": "P", "text": "Consider additional medications for symptom management"}
+{"id": "d-329-c09", "note_id": "d-329", "section": "P", "text": "Order chest X-ray"}
+{"id": "d-329-c10", "note_id": "d-329", "section": "P", "text": "Order blood work"}
+{"id": "d-329-c11", "note_id": "d-329", "section": "P", "text": "Schedule follow-up appointment in 1 week"}
+{"id": "d-030-c00", "note_id": "d-030", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-030-c01", "note_id": "d-030", "section": "S", "text": "Patient reports sometimes feeling tired"}
+{"id": "d-030-c02", "note_id": "d-030", "section": "S", "text": "Patient admits to eating too much sugar"}
+{"id": "d-030-c03", "note_id": "d-030", "section": "S", "text": "Patient does not have time to exercise"}
+{"id": "d-030-c04", "note_id": "d-030", "section": "O", "text": "A1c is 8.7"}
+{"id": "d-030-c05", "note_id": "d-030", "section": "O", "text": "Patient is taking metformin 1000mg twice daily"}
+{"id": "d-030-c06", "note_id": "d-030", "section": "A", "text": "Patient has uncontrolled diabetes"}
+{"id": "d-030-c07", "note_id": "d-030", "section": "P", "text": "Adjust medication dosage"}
+{"id": "d-030-c08", "note_id": "d-030", "section": "P", "text": "Add another medication"}
+{"id": "d-030-c09", "note_id": "d-030", "section": "P", "text": "Schedule follow-up tests"}
+{"id": "d-030-c10", "note_id": "d-030", "section": "P", "text": "Increase physical activity"}
+{"id": "d-030-c11", "note_id": "d-030", "section": "P", "text": "Monitor carbohydrate intake"}
+{"id": "d-117-c00", "note_id": "d-117", "section": "S", "text": "Patient reports a 3-day history of cold symptoms"}
+{"id": "d-117-c01", "note_id": "d-117", "section": "S", "text": "Patient reports throat pain"}
+{"id": "d-117-c02", "note_id": "d-117", "section": "S", "text": "Patient reports fever"}
+{"id": "d-117-c03", "note_id": "d-117", "section": "S", "text": "Patient reports cough"}
+{"id": "d-117-c04", "note_id": "d-117", "section": "O", "text": "Temperature: 100.3 degrees Fahrenheit"}
+{"id": "d-117-c05", "note_id": "d-117", "section": "A", "text": "Upper respiratory infection"}
+{"id": "d-117-c06", "note_id": "d-117", "section": "P", "text": "Prescribed acetaminophen 650 milligrams every 6 hours"}
+{"id": "d-117-c07", "note_id": "d-117", "section": "P", "text": "Prescribed acetaminophen up to 4 times a day"}
+{"id": "d-117-c08", "note_id": "d-117", "section": "P", "text": "Acetaminophen is to help with fever"}
+{"id": "d-117-c09", "note_id": "d-117", "section": "P", "text": "Acetaminophen is to help with pain"}
+{"id": "d-223-c00", "note_id": "d-223", "section": "S", "text": "The patient reports feeling unwell for about a week"}
+{"id": "d-223-c01", "note_id": "d-223", "section": "S", "text": "The patient has symptoms of fever and cough"}
+{"id": "d-223-c02", "note_id": "d-223", "section": "S", "text": "The symptoms started 6 days ago with a scratchy throat"}
+{"id": "d-223-c03", "note_id": "d-223", "section": "S", "text": "The symptoms developed into a cough and fever"}
+{"id": "d-223-c04", "note_id": "d-223", "section": "S", "text": "The patient has been taking acetaminophen 325mg every 6 hours"}
+{"id": "d-223-c05", "note_id": "d-223", "section": "O", "text": "The patient's temperature has been around 100.0 F"}
+{"id": "d-223-c06", "note_id": "d-223", "section": "O", "text": "Oxygen levels will be checked"}
+{"id": "d-223-c07", "note_id": "d-223", "section": "O", "text": "Lung sounds will be checked"}
+{"id": "d-223-c08", "note_id": "d-223", "section": "A", "text": "The doctor suspects a viral upper respiratory infection"}
+{"id": "d-223-c09", "note_id": "d-223", "section": "A", "text": "The doctor will conduct tests to rule out bacterial causes"}
+{"id": "d-223-c10", "note_id": "d-223", "section": "P", "text": "The patient will undergo a chest X-ray"}
+{"id": "d-223-c11", "note_id": "d-223", "section": "P", "text": "The patient will undergo blood work"}
+{"id": "d-223-c12", "note_id": "d-223", "section": "P", "text": "The patient will undergo oxygen therapy"}
+{"id": "d-223-c13", "note_id": "d-223", "section": "P", "text": "Further evaluation will determine the cause of the infection"}
+{"id": "d-223-c14", "note_id": "d-223", "section": "P", "text": "Further evaluation will determine the best course of treatment"}
+{"id": "d-258-c00", "note_id": "d-258", "section": "S", "text": "The patient reports experiencing a squeezing feeling in the center of the chest"}
+{"id": "d-258-c01", "note_id": "d-258", "section": "S", "text": "The squeezing feeling in the center of the chest started about an hour ago"}
+{"id": "d-258-c02", "note_id": "d-258", "section": "S", "text": "The patient has no prior episodes of similar chest pain"}
+{"id": "d-258-c03", "note_id": "d-258", "section": "O", "text": "The patient's heart rate is 66 beats per minute"}
+{"id": "d-258-c04", "note_id": "d-258", "section": "O", "text": "The heart rate is within the normal range"}
+{"id": "d-258-c05", "note_id": "d-258", "section": "O", "text": "The patient was given 325 milligrams of aspirin"}
+{"id": "d-258-c06", "note_id": "d-258", "section": "A", "text": "The patient has acute chest pain of unknown etiology"}
+{"id": "d-258-c07", "note_id": "d-258", "section": "P", "text": "Run ECG to determine the cause of chest pain"}
+{"id": "d-258-c08", "note_id": "d-258", "section": "P", "text": "Run blood work to determine the cause of chest pain"}
+{"id": "d-258-c09", "note_id": "d-258", "section": "P", "text": "Continue to monitor the patient closely for any changes in condition"}
+{"id": "d-190-c00", "note_id": "d-190", "section": "S", "text": "Patient presents with a 1-week history of low back pain"}
+{"id": "d-190-c01", "note_id": "d-190", "section": "S", "text": "Patient's low back pain is described as a dull ache"}
+{"id": "d-190-c02", "note_id": "d-190", "section": "S", "text": "Patient's low back pain sometimes radiates to hips"}
+{"id": "d-190-c03", "note_id": "d-190", "section": "S", "text": "Patient's current pain level is 4/10"}
+{"id": "d-190-c04", "note_id": "d-190", "section": "O", "text": "Patient has been taking 200mg ibuprofen as needed"}
+{"id": "d-190-c05", "note_id": "d-190", "section": "O", "text": "Patient has experienced some relief from taking 200mg ibuprofen"}
+{"id": "d-190-c06", "note_id": "d-190", "section": "O", "text": "Patient's pain persists despite taking 200mg ibuprofen"}
+{"id": "d-190-c07", "note_id": "d-190", "section": "A", "text": "Patient has low back pain of uncertain etiology"}
+{"id": "d-190-c08", "note_id": "d-190", "section": "P", "text": "A physical exam will be performed to determine the cause of patient's pain"}
+{"id": "d-190-c09", "note_id": "d-190", "section": "P", "text": "Imaging tests may be performed to determine the cause of patient's pain"}
+{"id": "d-190-c10", "note_id": "d-190", "section": "P", "text": "Additional pain management options will be considered"}
+{"id": "d-190-c11", "note_id": "d-190", "section": "P", "text": "Lifestyle changes will be discussed to alleviate patient's pain"}
+{"id": "d-188-c00", "note_id": "d-188", "section": "S", "text": "Patient reports persistent headaches"}
+{"id": "d-188-c01", "note_id": "d-188", "section": "S", "text": "Patient reports elevated blood pressure"}
+{"id": "d-188-c02", "note_id": "d-188", "section": "S", "text": "Patient's symptoms started 17 months ago"}
+{"id": "d-188-c03", "note_id": "d-188", "section": "O", "text": "Heart rate is 91"}
+{"id": "d-188-c04", "note_id": "d-188", "section": "O", "text": "Patient is currently taking lisinopril 40mg daily"}
+{"id": "d-188-c05", "note_id": "d-188", "section": "A", "text": "Hypertension"}
+{"id": "d-188-c06", "note_id": "d-188", "section": "A", "text": "Possible need for medication adjustment"}
+{"id": "d-188-c07", "note_id": "d-188", "section": "P", "text": "Consider increasing lisinopril dose"}
+{"id": "d-188-c08", "note_id": "d-188", "section": "P", "text": "Consider adding a second medication"}
+{"id": "d-188-c09", "note_id": "d-188", "section": "P", "text": "Recommend lifestyle changes including diet"}
+{"id": "d-188-c10", "note_id": "d-188", "section": "P", "text": "Recommend lifestyle changes including exercise"}
+{"id": "d-188-c11", "note_id": "d-188", "section": "P", "text": "Recommend lifestyle changes including stress management"}
+{"id": "d-188-c12", "note_id": "d-188", "section": "P", "text": "Follow-up in a few weeks to monitor progress"}
+{"id": "d-122-c00", "note_id": "d-122", "section": "S", "text": "Patient reports feeling tired and thirsty all the time"}
+{"id": "d-122-c01", "note_id": "d-122", "section": "S", "text": "Patient has difficulty maintaining a healthy diet due to work schedule"}
+{"id": "d-122-c02", "note_id": "d-122", "section": "S", "text": "Patient has difficulty maintaining an exercise routine due to work schedule"}
+{"id": "d-122-c03", "note_id": "d-122", "section": "S", "text": "Patient reports occasional numbness in feet"}
+{"id": "d-122-c04", "note_id": "d-122", "section": "O", "text": "Patient has an A1c level of 9.2"}
+{"id": "d-122-c05", "note_id": "d-122", "section": "O", "text": "Patient is taking metformin 500mg twice a day as prescribed"}
+{"id": "d-122-c06", "note_id": "d-122", "section": "A", "text": "Patient has uncontrolled diabetes mellitus"}
+{"id": "d-122-c07", "note_id": "d-122", "section": "A", "text": "Patient has possible peripheral neuropathy"}
+{"id": "d-122-c08", "note_id": "d-122", "section": "P", "text": "Schedule additional tests to check for nerve damage"}
+{"id": "d-122-c09", "note_id": "d-122", "section": "P", "text": "Provide patient with information on a healthy diet and exercise plan"}
+{"id": "d-122-c10", "note_id": "d-122", "section": "P", "text": "Consider adjusting medication or adding new medication to improve blood sugar control"}
+{"id": "d-122-c11", "note_id": "d-122", "section": "P", "text": "Follow-up in a few months"}
+{"id": "d-210-c00", "note_id": "d-210", "section": "S", "text": "Patient reports feeling a bit tired"}
+{"id": "d-210-c01", "note_id": "d-210", "section": "S", "text": "Patient reports feeling otherwise okay"}
+{"id": "d-210-c02", "note_id": "d-210", "section": "S", "text": "Patient is taking metformin, 500mg twice a day, as prescribed"}
+{"id": "d-210-c03", "note_id": "d-210", "section": "S", "text": "Patient has been trying to eat healthier"}
+{"id": "d-210-c04", "note_id": "d-210", "section": "S", "text": "Patient has been trying to walk a bit more"}
+{"id": "d-210-c05", "note_id": "d-210", "section": "O", "text": "Fasting glucose was 258 mg/dL"}
+{"id": "d-210-c06", "note_id": "d-210", "section": "O", "text": "Fasting glucose is higher than desired"}
+{"id": "d-210-c07", "note_id": "d-210", "section": "A", "text": "Patient has diabetes"}
+{"id": "d-210-c08", "note_id": "d-210", "section": "A", "text": "Patient's diabetes is uncontrolled"}
+{"id": "d-210-c09", "note_id": "d-210", "section": "A", "text": "Patient has an elevated fasting glucose level"}
+{"id": "d-210-c10", "note_id": "d-210", "section": "P", "text": "Metformin dosage will be adjusted"}
+{"id": "d-210-c11", "note_id": "d-210", "section": "P", "text": "A new medication will be prescribed to help lower blood sugar levels"}
+{"id": "d-210-c12", "note_id": "d-210", "section": "P", "text": "A follow-up appointment will be scheduled to check on progress"}
+{"id": "d-210-c13", "note_id": "d-210", "section": "P", "text": "Patient will be encouraged to continue diet modifications"}
+{"id": "d-210-c14", "note_id": "d-210", "section": "P", "text": "Patient will be encouraged to continue exercise modifications"}
+{"id": "d-336-c00", "note_id": "d-336", "section": "S", "text": "The patient reports feeling okay."}
+{"id": "d-336-c01", "note_id": "d-336", "section": "S", "text": "The patient is concerned about blood pressure."}
+{"id": "d-336-c02", "note_id": "d-336", "section": "S", "text": "The patient takes medication twice a day."}
+{"id": "d-336-c03", "note_id": "d-336", "section": "O", "text": "The patient's blood pressure is 176/80 mmHg."}
+{"id": "d-336-c04", "note_id": "d-336", "section": "O", "text": "The patient's heart rate is 84 bpm."}
+{"id": "d-336-c05", "note_id": "d-336", "section": "A", "text": "The patient has hypertension."}
+{"id": "d-336-c06", "note_id": "d-336", "section": "P", "text": "The patient will continue current medication."}
+{"id": "d-336-c07", "note_id": "d-336", "section": "P", "text": "The patient will schedule a follow-up in a few weeks to re-check blood pressure."}
+{"id": "d-336-c08", "note_id": "d-336", "section": "P", "text": "The patient's medication may be adjusted if necessary at the follow-up."}
+{"id": "d-347-c00", "note_id": "d-347", "section": "S", "text": "The patient reports feeling tired all the time"}
+{"id": "d-347-c01", "note_id": "d-347", "section": "S", "text": "The patient reports feeling thirsty all the time"}
+{"id": "d-347-c02", "note_id": "d-347", "section": "S", "text": "The patient's symptoms started approximately 9 months ago"}
+{"id": "d-347-c03", "note_id": "d-347", "section": "S", "text": "The patient has been taking metformin 1000mg twice a day as directed"}
+{"id": "d-347-c04", "note_id": "d-347", "section": "O", "text": "The patient's fasting glucose is 258 mg/dL"}
+{"id": "d-347-c05", "note_id": "d-347", "section": "O", "text": "The patient's A1c is 10.2"}
+{"id": "d-347-c06", "note_id": "d-347", "section": "A", "text": "The patient has uncontrolled diabetes mellitus"}
+{"id": "d-347-c07", "note_id": "d-347", "section": "P", "text": "Consider adding another medication for the patient"}
+{"id": "d-347-c08", "note_id": "d-347", "section": "P", "text": "Adjusting diet and exercise routine is considered for the patient"}
+{"id": "d-347-c09", "note_id": "d-347", "section": "P", "text": "Follow-up tests are scheduled to monitor the patient's progress"}
+{"id": "d-347-c10", "note_id": "d-347", "section": "P", "text": "The patient is to keep track of their blood sugar levels"}
+{"id": "d-206-c00", "note_id": "d-206", "section": "S", "text": "The patient reports a 7-week history of low back pain."}
+{"id": "d-206-c01", "note_id": "d-206", "section": "S", "text": "The patient's low back pain started gradually."}
+{"id": "d-206-c02", "note_id": "d-206", "section": "S", "text": "The patient's low back pain possibly started after lifting something."}
+{"id": "d-206-c03", "note_id": "d-206", "section": "S", "text": "The patient's current pain level is 5 out of 10."}
+{"id": "d-206-c04", "note_id": "d-206", "section": "S", "text": "The patient's pain level varies."}
+{"id": "d-206-c05", "note_id": "d-206", "section": "S", "text": "The patient has been taking 400mg of ibuprofen as needed."}
+{"id": "d-206-c06", "note_id": "d-206", "section": "S", "text": "The patient has experienced some relief from taking ibuprofen."}
+{"id": "d-206-c07", "note_id": "d-206", "section": "O", "text": "No objective findings are reported."}
+{"id": "d-206-c08", "note_id": "d-206", "section": "A", "text": "The patient has low back pain of uncertain etiology."}
+{"id": "d-206-c09", "note_id": "d-206", "section": "P", "text": "Further evaluation will be done to determine the cause of the back pain."}
+{"id": "d-007-c00", "note_id": "d-007", "section": "S", "text": "Patient reports feeling anxious at times"}
+{"id": "d-007-c01", "note_id": "d-007", "section": "S", "text": "Patient questions the current dose of lisinopril"}
+{"id": "d-007-c02", "note_id": "d-007", "section": "S", "text": "Patient has been taking medication as directed since starting 16 months ago"}
+{"id": "d-007-c03", "note_id": "d-007", "section": "O", "text": "Blood pressure is 145/85"}
+{"id": "d-007-c04", "note_id": "d-007", "section": "O", "text": "Heart rate is 92"}
+{"id": "d-007-c05", "note_id": "d-007", "section": "O", "text": "Patient is currently on lisinopril 40mg daily"}
+{"id": "d-007-c06", "note_id": "d-007", "section": "A", "text": "Hypertension"}
+{"id": "d-007-c07", "note_id": "d-007", "section": "A", "text": "Current blood pressure is above the goal for the patient's age"}
+{"id": "d-007-c08", "note_id": "d-007", "section": "P", "text": "Consider adjusting medication"}
+{"id": "d-007-c09", "note_id": "d-007", "section": "P", "text": "Consider adding lifestyle modifications such as diet"}
+{"id": "d-007-c10", "note_id": "d-007", "section": "P", "text": "Consider adding lifestyle modifications such as exercise"}
+{"id": "d-007-c11", "note_id": "d-007", "section": "P", "text": "Consider adding lifestyle modifications such as stress management"}
+{"id": "d-007-c12", "note_id": "d-007", "section": "P", "text": "Patient to start regular aerobic exercise"}
+{"id": "d-007-c13", "note_id": "d-007", "section": "P", "text": "Patient to schedule a follow-up in a few weeks to assess progress"}
+{"id": "d-123-c00", "note_id": "d-123", "section": "S", "text": "The patient presents with chest pain"}
+{"id": "d-123-c01", "note_id": "d-123", "section": "S", "text": "The chest pain started 11 hours ago"}
+{"id": "d-123-c02", "note_id": "d-123", "section": "S", "text": "The chest pain is described as a constant pressure-like sensation"}
+{"id": "d-123-c03", "note_id": "d-123", "section": "O", "text": "The patient's blood pressure is 130/90"}
+{"id": "d-123-c04", "note_id": "d-123", "section": "O", "text": "No other symptoms are reported"}
+{"id": "d-123-c05", "note_id": "d-123", "section": "A", "text": "The chest pain is of uncertain etiology"}
+{"id": "d-123-c06", "note_id": "d-123", "section": "P", "text": "Run tests to determine the cause of chest pain"}
+{"id": "d-123-c07", "note_id": "d-123", "section": "P", "text": "Obtain an ECG"}
+{"id": "d-346-c00", "note_id": "d-346", "section": "S", "text": "Patient reports feeling a little tired"}
+{"id": "d-346-c01", "note_id": "d-346", "section": "S", "text": "Patient is managing"}
+{"id": "d-346-c02", "note_id": "d-346", "section": "S", "text": "Patient has been trying to eat healthier since diagnosis with type 2 diabetes 8 months ago"}
+{"id": "d-346-c03", "note_id": "d-346", "section": "S", "text": "Patient has been trying to walk a little bit every day since diagnosis with type 2 diabetes 8 months ago"}
+{"id": "d-346-c04", "note_id": "d-346", "section": "S", "text": "Patient experiences numbness in feet"}
+{"id": "d-346-c05", "note_id": "d-346", "section": "S", "text": "Patient experiences thirst"}
+{"id": "d-346-c06", "note_id": "d-346", "section": "O", "text": "Latest A1c is 6.8"}
+{"id": "d-346-c07", "note_id": "d-346", "section": "A", "text": "Patient has type 2 diabetes"}
+{"id": "d-346-c08", "note_id": "d-346", "section": "A", "text": "Patient has symptoms of numbness in feet"}
+{"id": "d-346-c09", "note_id": "d-346", "section": "A", "text": "Patient has symptoms of thirst"}
+{"id": "d-346-c10", "note_id": "d-346", "section": "P", "text": "Patient will continue current medication"}
+{"id": "d-346-c11", "note_id": "d-346", "section": "P", "text": "Patient will continue current lifestyle changes"}
+{"id": "d-346-c12", "note_id": "d-346", "section": "P", "text": "A tailored meal plan will be created for the patient"}
+{"id": "d-346-c13", "note_id": "d-346", "section": "P", "text": "Patient will increase physical activity to at least 30 minutes a day"}
+{"id": "d-346-c14", "note_id": "d-346", "section": "P", "text": "Patient will increase physical activity to 5 days a week"}
+{"id": "d-346-c15", "note_id": "d-346", "section": "P", "text": "A follow-up appointment will be scheduled in 3 months for the patient"}
+{"id": "d-306-c00", "note_id": "d-306", "section": "S", "text": "Patient reports feeling okay with no major issues since starting lisinopril 16 months ago"}
+{"id": "d-306-c01", "note_id": "d-306", "section": "S", "text": "Patient is concerned about high blood pressure"}
+{"id": "d-306-c02", "note_id": "d-306", "section": "O", "text": "Blood pressure is 178/77 mmHg"}
+{"id": "d-306-c03", "note_id": "d-306", "section": "O", "text": "Patient is currently taking lisinopril 40mg daily"}
+{"id": "d-306-c04", "note_id": "d-306", "section": "A", "text": "Hypertension is not adequately controlled with current medication"}
+{"id": "d-306-c05", "note_id": "d-306", "section": "P", "text": "Discuss possible adjustment of medication"}
+{"id": "d-306-c06", "note_id": "d-306", "section": "P", "text": "Consider increasing dose of lisinopril"}
+{"id": "d-306-c07", "note_id": "d-306", "section": "P", "text": "Consider adding another medication to lower blood pressure"}
+{"id": "d-352-c00", "note_id": "d-352", "section": "S", "text": "Patient reports feeling worried about blood pressure"}
+{"id": "d-352-c01", "note_id": "d-352", "section": "S", "text": "Patient's blood pressure has been high for 16 months"}
+{"id": "d-352-c02", "note_id": "d-352", "section": "S", "text": "Patient experiences occasional dizziness when standing up"}
+{"id": "d-352-c03", "note_id": "d-352", "section": "O", "text": "Patient's blood pressure is 125/102"}
+{"id": "d-352-c04", "note_id": "d-352", "section": "O", "text": "Patient's heart rate is 77"}
+{"id": "d-352-c05", "note_id": "d-352", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-352-c06", "note_id": "d-352", "section": "P", "text": "Patient will make lifestyle changes including reducing sodium intake"}
+{"id": "d-352-c07", "note_id": "d-352", "section": "P", "text": "Patient will make lifestyle changes including increasing physical activity"}
+{"id": "d-352-c08", "note_id": "d-352", "section": "P", "text": "Patient's medication will be adjusted"}
+{"id": "d-352-c09", "note_id": "d-352", "section": "P", "text": "Patient will have a follow-up in 3 months"}
+{"id": "d-068-c00", "note_id": "d-068", "section": "S", "text": "Patient reports high blood pressure"}
+{"id": "d-068-c01", "note_id": "d-068", "section": "S", "text": "Patient first noticed high blood pressure approximately 16 months ago"}
+{"id": "d-068-c02", "note_id": "d-068", "section": "S", "text": "Patient forgets to take prescribed medication 1-2 times a week"}
+{"id": "d-068-c03", "note_id": "d-068", "section": "S", "text": "Patient is prescribed lisinopril"}
+{"id": "d-068-c04", "note_id": "d-068", "section": "O", "text": "Patient's blood pressure is 139/98"}
+{"id": "d-068-c05", "note_id": "d-068", "section": "O", "text": "Patient's heart rate is 62"}
+{"id": "d-068-c06", "note_id": "d-068", "section": "O", "text": "Patient is taking lisinopril 5mg daily"}
+{"id": "d-068-c07", "note_id": "d-068", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-068-c08", "note_id": "d-068", "section": "P", "text": "Patient will continue lisinopril 5mg daily"}
+{"id": "d-068-c09", "note_id": "d-068", "section": "P", "text": "Patient will implement reminder strategies to improve medication adherence"}
+{"id": "d-068-c10", "note_id": "d-068", "section": "P", "text": "Patient will have a follow-up appointment in a few weeks to reassess blood pressure"}
+{"id": "d-008-c00", "note_id": "d-008", "section": "S", "text": "Patient reports high blood pressure for 7 months"}
+{"id": "d-008-c01", "note_id": "d-008", "section": "S", "text": "Patient reports associated headaches"}
+{"id": "d-008-c02", "note_id": "d-008", "section": "S", "text": "Headaches occur especially in the mornings"}
+{"id": "d-008-c03", "note_id": "d-008", "section": "S", "text": "Patient attributes headaches to work stress"}
+{"id": "d-008-c04", "note_id": "d-008", "section": "O", "text": "Blood pressure is 154/103 mmHg"}
+{"id": "d-008-c05", "note_id": "d-008", "section": "O", "text": "Heart rate is 102 bpm"}
+{"id": "d-008-c06", "note_id": "d-008", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-008-c07", "note_id": "d-008", "section": "A", "text": "Hypertension has symptoms"}
+{"id": "d-008-c08", "note_id": "d-008", "section": "P", "text": "Discuss possible changes to medication"}
+{"id": "d-008-c09", "note_id": "d-008", "section": "P", "text": "Discuss possible changes to lifestyle"}
+{"id": "d-008-c10", "note_id": "d-008", "section": "P", "text": "Discuss diet tweaks"}
+{"id": "d-008-c11", "note_id": "d-008", "section": "P", "text": "Discuss stress management techniques"}
+{"id": "d-186-c00", "note_id": "d-186", "section": "S", "text": "Patient reports feeling alright"}
+{"id": "d-186-c01", "note_id": "d-186", "section": "S", "text": "Patient is concerned about high blood pressure"}
+{"id": "d-186-c02", "note_id": "d-186", "section": "O", "text": "Blood pressure reading is 178/110"}
+{"id": "d-186-c03", "note_id": "d-186", "section": "O", "text": "Patient is taking lisinopril 10mg daily"}
+{"id": "d-186-c04", "note_id": "d-186", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-186-c05", "note_id": "d-186", "section": "A", "text": "Patient has elevated blood pressure"}
+{"id": "d-186-c06", "note_id": "d-186", "section": "P", "text": "Consider adjusting medication dosage"}
+{"id": "d-186-c07", "note_id": "d-186", "section": "P", "text": "Consider adding another medication"}
+{"id": "d-186-c08", "note_id": "d-186", "section": "P", "text": "Follow-up in 2 weeks"}
+{"id": "d-186-c09", "note_id": "d-186", "section": "P", "text": "Recommend lifestyle changes"}
+{"id": "d-186-c10", "note_id": "d-186", "section": "P", "text": "Recommend diet changes"}
+{"id": "d-186-c11", "note_id": "d-186", "section": "P", "text": "Recommend exercise"}
+{"id": "d-186-c12", "note_id": "d-186", "section": "P", "text": "Recommend stress management"}
+{"id": "d-016-c00", "note_id": "d-016", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-016-c01", "note_id": "d-016", "section": "S", "text": "Patient reports feeling a little tired"}
+{"id": "d-016-c02", "note_id": "d-016", "section": "S", "text": "Patient admits to not always eating well"}
+{"id": "d-016-c03", "note_id": "d-016", "section": "S", "text": "Patient has a fasting glucose level of 232"}
+{"id": "d-016-c04", "note_id": "d-016", "section": "O", "text": "Patient's A1c level is 6.7"}
+{"id": "d-016-c05", "note_id": "d-016", "section": "O", "text": "Patient's A1c level indicates elevated average blood sugar levels"}
+{"id": "d-016-c06", "note_id": "d-016", "section": "O", "text": "Patient is currently taking 500mg of metformin twice a day"}
+{"id": "d-016-c07", "note_id": "d-016", "section": "A", "text": "Patient has elevated blood sugar levels"}
+{"id": "d-016-c08", "note_id": "d-016", "section": "A", "text": "Patient has uncontrolled diabetes"}
+{"id": "d-016-c09", "note_id": "d-016", "section": "P", "text": "Adjust treatment plan to lower blood sugar levels"}
+{"id": "d-016-c10", "note_id": "d-016", "section": "P", "text": "Treatment plan may include increasing metformin dose"}
+{"id": "d-016-c11", "note_id": "d-016", "section": "P", "text": "Treatment plan may include adding another medication"}
+{"id": "d-016-c12", "note_id": "d-016", "section": "P", "text": "Follow-up appointment is scheduled to check on progress"}
+{"id": "d-273-c00", "note_id": "d-273", "section": "S", "text": "Patient reports chest pain for the past hour"}
+{"id": "d-273-c01", "note_id": "d-273", "section": "S", "text": "The chest pain is described as a pressure sensation in the center of the chest"}
+{"id": "d-273-c02", "note_id": "d-273", "section": "S", "text": "The chest pain radiates to the left arm"}
+{"id": "d-273-c03", "note_id": "d-273", "section": "O", "text": "Patient's heart rate is 85"}
+{"id": "d-273-c04", "note_id": "d-273", "section": "O", "text": "Patient's blood pressure is 126/75"}
+{"id": "d-273-c05", "note_id": "d-273", "section": "O", "text": "162mg of aspirin was administered to the patient"}
+{"id": "d-273-c06", "note_id": "d-273", "section": "A", "text": "Potential acute coronary syndrome"}
+{"id": "d-273-c07", "note_id": "d-273", "section": "P", "text": "ECG will be performed to determine cause of symptoms"}
+{"id": "d-273-c08", "note_id": "d-273", "section": "P", "text": "Blood work will be performed to determine cause of symptoms"}
+{"id": "d-273-c09", "note_id": "d-273", "section": "P", "text": "Possible imaging tests will be performed to determine cause of symptoms"}
+{"id": "d-273-c10", "note_id": "d-273", "section": "P", "text": "A chest X-ray is a possible imaging test"}
+{"id": "d-273-c11", "note_id": "d-273", "section": "P", "text": "A CT scan is a possible imaging test"}
+{"id": "d-167-c00", "note_id": "d-167", "section": "S", "text": "Patient reports following diet and exercise plan"}
+{"id": "d-167-c01", "note_id": "d-167", "section": "S", "text": "Patient has symptoms of thirst"}
+{"id": "d-167-c02", "note_id": "d-167", "section": "S", "text": "Patient has symptoms of tiredness"}
+{"id": "d-167-c03", "note_id": "d-167", "section": "S", "text": "Patient's symptoms started 16 months ago"}
+{"id": "d-167-c04", "note_id": "d-167", "section": "O", "text": "Patient's A1c is 8.9"}
+{"id": "d-167-c05", "note_id": "d-167", "section": "O", "text": "Patient's fasting glucose is 155 mg/dL"}
+{"id": "d-167-c06", "note_id": "d-167", "section": "O", "text": "Patient is currently on metformin 1000mg twice daily"}
+{"id": "d-167-c07", "note_id": "d-167", "section": "A", "text": "Patient has Type 2 diabetes"}
+{"id": "d-167-c08", "note_id": "d-167", "section": "A", "text": "Patient's diabetes is poorly controlled"}
+{"id": "d-167-c09", "note_id": "d-167", "section": "P", "text": "Consider adding another medication"}
+{"id": "d-167-c10", "note_id": "d-167", "section": "P", "text": "Consider adjusting current dose"}
+{"id": "d-167-c11", "note_id": "d-167", "section": "P", "text": "Patient should continue diet and exercise plan"}
+{"id": "d-047-c00", "note_id": "d-047", "section": "S", "text": "Patient reports feeling okay"}
+{"id": "d-047-c01", "note_id": "d-047", "section": "S", "text": "Patient has decreased energy levels"}
+{"id": "d-047-c02", "note_id": "d-047", "section": "S", "text": "Patient has not been strict with diet"}
+{"id": "d-047-c03", "note_id": "d-047", "section": "S", "text": "Patient has been taking medications as prescribed"}
+{"id": "d-047-c04", "note_id": "d-047", "section": "O", "text": "A1c is 7.5"}
+{"id": "d-047-c05", "note_id": "d-047", "section": "O", "text": "Fasting glucose is 243 mg/dL"}
+{"id": "d-047-c06", "note_id": "d-047", "section": "A", "text": "Patient has Type 2 diabetes"}
+{"id": "d-047-c07", "note_id": "d-047", "section": "A", "text": "Patient has elevated A1c levels"}
+{"id": "d-047-c08", "note_id": "d-047", "section": "A", "text": "Patient has elevated fasting glucose levels"}
+{"id": "d-047-c09", "note_id": "d-047", "section": "P", "text": "Add a new medication to the patient's regimen"}
+{"id": "d-047-c10", "note_id": "d-047", "section": "P", "text": "Refer patient to a dietitian for a personalized meal plan"}
+{"id": "d-047-c11", "note_id": "d-047", "section": "P", "text": "Schedule a follow-up appointment"}
+{"id": "d-171-c00", "note_id": "d-171", "section": "S", "text": "Patient reports high blood pressure for six months"}
+{"id": "d-171-c01", "note_id": "d-171", "section": "S", "text": "Patient reports symptoms of dizziness"}
+{"id": "d-171-c02", "note_id": "d-171", "section": "S", "text": "Patient reports symptoms of rapid heartbeat"}
+{"id": "d-171-c03", "note_id": "d-171", "section": "O", "text": "Blood pressure is 178/76"}
+{"id": "d-171-c04", "note_id": "d-171", "section": "O", "text": "Heart rate is 109"}
+{"id": "d-171-c05", "note_id": "d-171", "section": "O", "text": "Patient is currently taking lisinopril 5mg daily"}
+{"id": "d-171-c06", "note_id": "d-171", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-171-c07", "note_id": "d-171", "section": "P", "text": "Lisinopril will be increased to 10mg daily"}
+{"id": "d-171-c08", "note_id": "d-171", "section": "P", "text": "Follow-up will be in two weeks to monitor blood pressure"}
+{"id": "d-234-c00", "note_id": "d-234", "section": "S", "text": "Patient reports a 5-week history of lower back pain"}
+{"id": "d-234-c01", "note_id": "d-234", "section": "S", "text": "The lower back pain is described as a dull ache"}
+{"id": "d-234-c02", "note_id": "d-234", "section": "S", "text": "The lower back pain has variable severity"}
+{"id": "d-234-c03", "note_id": "d-234", "section": "S", "text": "The patient currently rates the lower back pain as 4/10"}
+{"id": "d-234-c04", "note_id": "d-234", "section": "O", "text": "No objective findings are reported"}
+{"id": "d-234-c05", "note_id": "d-234", "section": "A", "text": "The patient has lower back pain of unknown etiology"}
+{"id": "d-234-c06", "note_id": "d-234", "section": "P", "text": "A physical exam will be performed to evaluate lower back pain"}
+{"id": "d-234-c07", "note_id": "d-234", "section": "P", "text": "X-rays will be taken to evaluate lower back pain"}
+{"id": "d-090-c00", "note_id": "d-090", "section": "S", "text": "Patient reports feeling good"}
+{"id": "d-090-c01", "note_id": "d-090", "section": "S", "text": "Patient is trying to stay on top of diet and exercise as discussed previously"}
+{"id": "d-090-c02", "note_id": "d-090", "section": "O", "text": "Patient's A1c is 7.2"}
+{"id": "d-090-c03", "note_id": "d-090", "section": "O", "text": "Patient's fasting glucose is 192 mg/dL"}
+{"id": "d-090-c04", "note_id": "d-090", "section": "O", "text": "Patient is taking metformin as prescribed"}
+{"id": "d-090-c05", "note_id": "d-090", "section": "O", "text": "Patient is experiencing no side effects from metformin"}
+{"id": "d-090-c06", "note_id": "d-090", "section": "A", "text": "Patient's A1c is elevated"}
+{"id": "d-090-c07", "note_id": "d-090", "section": "A", "text": "Patient's fasting glucose levels are elevated"}
+{"id": "d-090-c08", "note_id": "d-090", "section": "A", "text": "Patient needs an adjustment in their treatment plan"}
+{"id": "d-090-c09", "note_id": "d-090", "section": "P", "text": "Consider increasing metformin dosage"}
+{"id": "d-090-c10", "note_id": "d-090", "section": "P", "text": "Possibly add another medication to patient's treatment"}
+{"id": "d-090-c11", "note_id": "d-090", "section": "P", "text": "Provide additional dietary advice for portion control to patient"}
+{"id": "d-090-c12", "note_id": "d-090", "section": "P", "text": "Provide additional dietary advice for fiber intake to patient"}
+{"id": "d-090-c13", "note_id": "d-090", "section": "P", "text": "Provide additional dietary advice for protein intake to patient"}
+{"id": "d-090-c14", "note_id": "d-090", "section": "P", "text": "Schedule follow-up in 3 months to recheck patient's A1c"}
+{"id": "d-090-c15", "note_id": "d-090", "section": "P", "text": "Schedule follow-up in 3 months to recheck patient's fasting glucose levels"}
+{"id": "d-238-c00", "note_id": "d-238", "section": "S", "text": "Patient reports feeling unwell with a cough for 5 days"}
+{"id": "d-238-c01", "note_id": "d-238", "section": "S", "text": "Patient reports a sore throat for 5 days"}
+{"id": "d-238-c02", "note_id": "d-238", "section": "S", "text": "Patient's throat initially presented as a scratchy throat"}
+{"id": "d-238-c03", "note_id": "d-238", "section": "S", "text": "Patient's throat has worsened over time"}
+{"id": "d-238-c04", "note_id": "d-238", "section": "S", "text": "Patient reports a low-grade fever"}
+{"id": "d-238-c05", "note_id": "d-238", "section": "S", "text": "Patient reports body aches"}
+{"id": "d-238-c06", "note_id": "d-238", "section": "O", "text": "No objective findings were reported in the transcript"}
+{"id": "d-238-c07", "note_id": "d-238", "section": "A", "text": "Patient has an upper respiratory infection"}
+{"id": "d-238-c08", "note_id": "d-238", "section": "A", "text": "Patient's upper respiratory infection is likely viral in nature"}
+{"id": "d-238-c09", "note_id": "d-238", "section": "P", "text": "Patient was advised to take acetaminophen 1000mg every 6 hours as needed"}
+{"id": "d-238-c10", "note_id": "d-238", "section": "P", "text": "Patient should not exceed 4000mg of acetaminophen in a 24-hour period"}
+{"id": "d-238-c11", "note_id": "d-238", "section": "P", "text": "Patient was advised to follow up for further evaluation"}
+{"id": "d-238-c12", "note_id": "d-238", "section": "P", "text": "Patient was advised to follow up for discussion of other treatment options"}
+{"id": "d-217-c00", "note_id": "d-217", "section": "S", "text": "Patient reports trouble with high blood pressure"}
+{"id": "d-217-c01", "note_id": "d-217", "section": "S", "text": "Patient experiences occasional dizziness when standing up"}
+{"id": "d-217-c02", "note_id": "d-217", "section": "S", "text": "Patient is currently taking lisinopril 40mg daily"}
+{"id": "d-217-c03", "note_id": "d-217", "section": "O", "text": "Patient's heart rate is 77"}
+{"id": "d-217-c04", "note_id": "d-217", "section": "O", "text": "Patient's blood pressure is a challenge to control"}
+{"id": "d-217-c05", "note_id": "d-217", "section": "A", "text": "Patient has hypertension"}
+{"id": "d-217-c06", "note_id": "d-217", "section": "P", "text": "Consider adjusting lisinopril dose"}
+{"id": "d-217-c07", "note_id": "d-217", "section": "P", "text": "Consider adding another medication"}
+{"id": "d-217-c08", "note_id": "d-217", "section": "P", "text": "Patient has a follow-up appointment in 2 weeks to check progress"}
+{"id": "d-201-c00", "note_id": "d-201", "section": "S", "text": "Patient reports feeling good"}
+{"id": "d-201-c01", "note_id": "d-201", "section": "S", "text": "Patient is currently taking lisinopril 5mg daily"}
+{"id": "d-201-c02", "note_id": "d-201", "section": "S", "text": "Patient has been taking lisinopril for approximately nine months"}
+{"id": "d-201-c03", "note_id": "d-201", "section": "O", "text": "Heart rate is 60 beats per minute"}
+{"id": "d-201-c04", "note_id": "d-201", "section": "O", "text": "Patient's chart indicates blood pressure is under control with current medication"}
+{"id": "d-201-c05", "note_id": "d-201", "section": "A", "text": "Hypertension is managed with current medication"}
+{"id": "d-201-c06", "note_id": "d-201", "section": "P", "text": "Patient will continue lisinopril 5mg daily"}
+{"id": "d-201-c07", "note_id": "d-201", "section": "P", "text": "A follow-up appointment is scheduled in a few months"}
+{"id": "d-145-c00", "note_id": "d-145", "section": "S", "text": "Patient presents with low back pain described as a dull ache"}
+{"id": "d-145-c01", "note_id": "d-145", "section": "S", "text": "Patient's low back pain is sometimes sharp with certain movements"}
+{"id": "d-145-c02", "note_id": "d-145", "section": "S", "text": "Patient's low back pain is constant"}
+{"id": "d-145-c03", "note_id": "d-145", "section": "S", "text": "Patient's low back pain has lasted for 8 weeks"}
+{"id": "d-145-c04", "note_id": "d-145", "section": "S", "text": "Patient's low back pain is rated 6/10 on the pain scale"}
+{"id": "d-145-c05", "note_id": "d-145", "section": "O", "text": "Patient has been taking ibuprofen 400mg as needed"}
+{"id": "d-145-c06", "note_id": "d-145", "section": "A", "text": "Patient has low back pain of uncertain etiology"}
+{"id": "d-145-c07", "note_id": "d-145", "section": "P", "text": "Patient will continue ibuprofen 400mg as needed"}
+{"id": "d-145-c08", "note_id": "d-145", "section": "P", "text": "Patient will initiate physical therapy twice a week"}
+{"id": "d-145-c09", "note_id": "d-145", "section": "P", "text": "Patient will have imaging ordered to rule out underlying issues"}
+{"id": "d-145-c10", "note_id": "d-145", "section": "P", "text": "Patient's imaging will be an MRI or CT scan"}
+{"id": "d-095-c00", "note_id": "d-095", "section": "S", "text": "Patient reports chest pressure for a few hours"}
+{"id": "d-095-c01", "note_id": "d-095", "section": "S", "text": "Chest pressure started after lifting heavy boxes at work"}
+{"id": "d-095-c02", "note_id": "d-095", "section": "S", "text": "Patient describes chest pressure as a band tightening around the chest"}
+{"id": "d-095-c03", "note_id": "d-095", "section": "S", "text": "Chest pressure sometimes radiates to the neck and left arm"}
+{"id": "d-095-c04", "note_id": "d-095", "section": "O", "text": "Heart rate is 84"}
+{"id": "d-095-c05", "note_id": "d-095", "section": "O", "text": "Patient was given 325mg aspirin"}
+{"id": "d-095-c06", "note_id": "d-095", "section": "A", "text": "Chest pain is of uncertain etiology"}
+{"id": "d-095-c07", "note_id": "d-095", "section": "A", "text": "Chest pain may have a cardiac cause"}
+{"id": "d-095-c08", "note_id": "d-095", "section": "A", "text": "Chest pain may have a pulmonary cause"}
+{"id": "d-095-c09", "note_id": "d-095", "section": "A", "text": "Chest pain may have an esophageal cause"}
+{"id": "d-095-c10", "note_id": "d-095", "section": "A", "text": "Chest pain may have a musculoskeletal cause"}
+{"id": "d-095-c11", "note_id": "d-095", "section": "P", "text": "ECG is planned"}
+{"id": "d-095-c12", "note_id": "d-095", "section": "P", "text": "Blood work is planned to check for cardiac enzymes"}
+{"id": "d-095-c13", "note_id": "d-095", "section": "P", "text": "A stress test is possible"}
+{"id": "d-095-c14", "note_id": "d-095", "section": "P", "text": "An echocardiogram is possible"}
+{"id": "d-095-c15", "note_id": "d-095", "section": "P", "text": "Patient will continue aspirin as a precautionary measure"}

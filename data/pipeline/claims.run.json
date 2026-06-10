@@ -1,0 +1,12 @@
+{
+  "model": "llama-3.3-70b-versatile",
+  "n_in": 80,
+  "n_succeeded": 80,
+  "n_failed_last_run": 0,
+  "n_claims": 904,
+  "generated_at": "2026-06-10T04:31:48.567889Z",
+  "prompt_version": "v1",
+  "temperature": 0.0,
+  "limit": null,
+  "resumed": true
+}

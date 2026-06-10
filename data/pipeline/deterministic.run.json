@@ -1,0 +1,9 @@
+{
+  "n_in": 80,
+  "n_checked": 80,
+  "n_findings": 65,
+  "generated_at": "2026-06-10T05:09:39.953082Z",
+  "prompt_version": "v1",
+  "limit": null,
+  "resumed": false
+}

@@ -1,0 +1,494 @@
+{
+  "planted_fact_recall": 0.6559633027522935,
+  "n_facts": 218,
+  "n_recalled": 143,
+  "by_method": {
+    "deterministic": 143
+  },
+  "per_dialogue": [
+    {
+      "dialogue_id": "d-339",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-142",
+      "n_facts": 4,
+      "recalled": 2,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-253",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-152",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-292",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-300",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-062",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-282",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-080",
+      "n_facts": 3,
+      "recalled": 0,
+      "recall": 0.0
+    },
+    {
+      "dialogue_id": "d-216",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-149",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-244",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-193",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-155",
+      "n_facts": 4,
+      "recalled": 1,
+      "recall": 0.25
+    },
+    {
+      "dialogue_id": "d-084",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-013",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-349",
+      "n_facts": 4,
+      "recalled": 1,
+      "recall": 0.25
+    },
+    {
+      "dialogue_id": "d-037",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-287",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-048",
+      "n_facts": 3,
+      "recalled": 0,
+      "recall": 0.0
+    },
+    {
+      "dialogue_id": "d-014",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-144",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-033",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-178",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-286",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-212",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-052",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-124",
+      "n_facts": 4,
+      "recalled": 2,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-350",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-023",
+      "n_facts": 4,
+      "recalled": 2,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-272",
+      "n_facts": 4,
+      "recalled": 4,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-211",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-070",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-108",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-243",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-325",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-252",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-147",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-223",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-107",
+      "n_facts": 4,
+      "recalled": 4,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-038",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-029",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-281",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-114",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-319",
+      "n_facts": 2,
+      "recalled": 0,
+      "recall": 0.0
+    },
+    {
+      "dialogue_id": "d-083",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-329",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-030",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-117",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-122",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-258",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-337",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-188",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-095",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-210",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-347",
+      "n_facts": 4,
+      "recalled": 4,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-336",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-206",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-007",
+      "n_facts": 4,
+      "recalled": 2,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-346",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-123",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-008",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-306",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-352",
+      "n_facts": 3,
+      "recalled": 1,
+      "recall": 0.3333333333333333
+    },
+    {
+      "dialogue_id": "d-184",
+      "n_facts": 2,
+      "recalled": 0,
+      "recall": 0.0
+    },
+    {
+      "dialogue_id": "d-217",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-186",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-016",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-273",
+      "n_facts": 4,
+      "recalled": 1,
+      "recall": 0.25
+    },
+    {
+      "dialogue_id": "d-167",
+      "n_facts": 4,
+      "recalled": 4,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-047",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-171",
+      "n_facts": 4,
+      "recalled": 1,
+      "recall": 0.25
+    },
+    {
+      "dialogue_id": "d-234",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-090",
+      "n_facts": 2,
+      "recalled": 2,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-238",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-145",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-201",
+      "n_facts": 2,
+      "recalled": 1,
+      "recall": 0.5
+    },
+    {
+      "dialogue_id": "d-173",
+      "n_facts": 3,
+      "recalled": 2,
+      "recall": 0.6666666666666666
+    },
+    {
+      "dialogue_id": "d-190",
+      "n_facts": 3,
+      "recalled": 3,
+      "recall": 1.0
+    },
+    {
+      "dialogue_id": "d-068",
+      "n_facts": 4,
+      "recalled": 2,
+      "recall": 0.5
+    }
+  ],
+  "generated_at": "2026-06-10T05:09:40.259955Z",
+  "prompt_version": "v1",
+  "llm_fallback": false,
+  "limit": null
+}

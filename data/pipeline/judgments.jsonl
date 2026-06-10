@@ -1,0 +1,287 @@
+{"claim_id": "d-300-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they've been feeling okay, just a little more tired than usual."}
+{"claim_id": "d-300-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions symptoms started about 18 months ago related to their diabetes."}
+{"claim_id": "d-300-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient was feeling thirsty all the time when symptoms first started."}
+{"claim_id": "d-300-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions going to the bathroom a lot when symptoms first started."}
+{"claim_id": "d-300-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's fasting glucose was 114 mg/dL."}
+{"claim_id": "d-300-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor describes the fasting glucose level as a bit higher than they'd like to see."}
+{"claim_id": "d-300-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the need to keep an eye on the patient's blood sugar levels."}
+{"claim_id": "d-300-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions possibly adjusting the treatment plan due to the blood sugar level."}
+{"claim_id": "d-300-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to continue monitoring the patient's blood sugar levels."}
+{"claim_id": "d-300-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to adjust the patient's medication as needed."}
+{"claim_id": "d-300-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor wants to schedule a follow-up appointment in a few months to check on the patient's progress."}
+{"claim_id": "d-253-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they are not feeling good, indicating they are unwell."}
+{"claim_id": "d-253-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly mentions having a cold."}
+{"claim_id": "d-253-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports that their body hurts, which is synonymous with body aches."}
+{"claim_id": "d-253-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient states that their throat hurts, indicating throat pain."}
+{"claim_id": "d-253-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient says their symptoms started seven days ago."}
+{"claim_id": "d-253-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms taking 325 milligrams of acetaminophen every six hours."}
+{"claim_id": "d-253-c06", "verdict": "supported", "judge": "llm", "rationale": "The patient reports their temperature as 100.5 degrees Fahrenheit."}
+{"claim_id": "d-253-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor does not provide a definitive diagnosis in the given transcript."}
+{"claim_id": "d-253-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the plan will be determined after the examination."}
+{"claim_id": "d-282-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they woke up with a scratchy throat 4 days ago and also mentions having a cough for a few days now."}
+{"claim_id": "d-282-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly mentions having a sore throat."}
+{"claim_id": "d-282-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient indicates their symptoms have gotten worse since they started 4 days ago."}
+{"claim_id": "d-282-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms having a fever when the doctor asks about it."}
+{"claim_id": "d-282-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient's temperature was indeed 101.7 this morning as they reported to the doctor."}
+{"claim_id": "d-282-c05", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript only mentions the patient's temperature this morning, not at the time of the conversation."}
+{"claim_id": "d-282-c06", "verdict": "supported", "judge": "llm", "rationale": "The patient is taking acetaminophen 325mg every 6 hours as they informed the doctor."}
+{"claim_id": "d-282-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the patient has an upper respiratory infection when discussing the prescription."}
+{"claim_id": "d-282-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to continue taking acetaminophen as directed."}
+{"claim_id": "d-282-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor prescribes an antibiotic to the patient to help clear up the infection."}
+{"claim_id": "d-282-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor asks the patient to follow up in a few days to see how they are doing."}
+{"claim_id": "d-142-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they are concerned about their blood pressure."}
+{"claim_id": "d-142-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that their high blood pressure was first noted 15 months ago during a routine check-up."}
+{"claim_id": "d-142-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms taking lisinopril 10mg daily as prescribed by the doctor."}
+{"claim_id": "d-142-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's blood pressure is 156/86 after taking the measurement."}
+{"claim_id": "d-142-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient's heart rate is 107."}
+{"claim_id": "d-142-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient's blood pressure of 156/86 and previous mentions of high blood pressure imply they have hypertension."}
+{"claim_id": "d-142-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor describes the patient's heart rate of 107 as a bit elevated."}
+{"claim_id": "d-142-c07", "verdict": "unsupported", "judge": "llm", "rationale": "While medication adjustment is discussed, the transcript does not directly state that the medication will be adjusted to help manage blood pressure at this time."}
+{"claim_id": "d-142-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests discussing diet as part of lifestyle changes to help manage blood pressure."}
+{"claim_id": "d-142-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor includes exercise as one of the lifestyle modifications to help manage blood pressure."}
+{"claim_id": "d-142-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions stress management as one of the lifestyle changes to help manage blood pressure."}
+{"claim_id": "d-292-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they feel okay when asked by the doctor how they are feeling today."}
+{"claim_id": "d-292-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions experiencing dizziness sometimes when asked about side effects of their medication."}
+{"claim_id": "d-292-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms they are taking 20mg of lisinopril every day for their blood pressure."}
+{"claim_id": "d-292-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's blood pressure is 133 over 72."}
+{"claim_id": "d-292-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the patient's heart rate is 92."}
+{"claim_id": "d-292-c05", "verdict": "unsupported", "judge": "llm", "rationale": "While the patient's blood pressure is discussed, the transcript does not explicitly state the patient has hypertension."}
+{"claim_id": "d-292-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor describes the patient's blood pressure as a bit higher than desired but still under control."}
+{"claim_id": "d-292-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to adjust the patient's medication to better control their blood pressure."}
+{"claim_id": "d-292-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the possibility of changing the dose of the patient's lisinopril."}
+{"claim_id": "d-292-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests that another medication might be added to the patient's regimen to help control their blood pressure."}
+{"claim_id": "d-292-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor asks the patient to come back in a few weeks for a follow-up appointment."}
+{"claim_id": "d-062-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions having more thirst as one of their symptoms."}
+{"claim_id": "d-062-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions being more hungry as one of their symptoms."}
+{"claim_id": "d-062-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient states they go to the bathroom a lot and this has been happening for six months."}
+{"claim_id": "d-062-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient was diagnosed with type 2 diabetes."}
+{"claim_id": "d-062-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient admits to forgetting to take their metformin 500mg twice daily sometimes."}
+{"claim_id": "d-062-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient specifies that they forget to take metformin approximately 2-3 times a week."}
+{"claim_id": "d-062-c06", "verdict": "supported", "judge": "llm", "rationale": "The patient states they take metformin 500mg twice daily."}
+{"claim_id": "d-062-c07", "verdict": "supported", "judge": "llm", "rationale": "The patient has some issues with taking their medication as prescribed, as they sometimes forget."}
+{"claim_id": "d-062-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient was diagnosed with type 2 diabetes."}
+{"claim_id": "d-062-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to schedule some blood tests for the patient."}
+{"claim_id": "d-062-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions reviewing the patient's medication regimen."}
+{"claim_id": "d-062-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to recommend some lifestyle changes to help manage the patient's diabetes."}
+{"claim_id": "d-339-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states that their back pain started two weeks ago."}
+{"claim_id": "d-339-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly rates their back pain as a 6 out of 10 when asked by the doctor."}
+{"claim_id": "d-339-c02", "verdict": "supported", "judge": "llm", "rationale": "The transcript does not mention any objective findings being reported by the doctor or patient."}
+{"claim_id": "d-339-c03", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not provide enough information to determine the etiology of the patient's back pain."}
+{"claim_id": "d-339-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to take 400mg of ibuprofen as needed for their pain."}
+{"claim_id": "d-339-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor tells the patient that they will follow up in a few days to see how they are doing."}
+{"claim_id": "d-216-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they've been feeling fine via the interpreter."}
+{"claim_id": "d-216-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient expresses concern about their blood pressure."}
+{"claim_id": "d-216-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions experiencing a little dry cough sometimes while on the medication."}
+{"claim_id": "d-216-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's blood pressure reading is 135 over 75."}
+{"claim_id": "d-216-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the patient's heart rate is 84, which is within the normal range."}
+{"claim_id": "d-216-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor confirms the patient is currently on lisinopril, 40 milligrams daily, and the patient agrees."}
+{"claim_id": "d-216-c06", "verdict": "unsupported", "judge": "llm", "rationale": "While the patient has concerns about blood pressure, the transcript does not explicitly state they have hypertension."}
+{"claim_id": "d-216-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor implies the patient's hypertension is controlled with medication as it seems to be working well and their blood pressure has improved."}
+{"claim_id": "d-216-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states they will continue with the lisinopril as it seems to be working well for the patient."}
+{"claim_id": "d-216-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor and patient agree to schedule a follow-up in a few months to check on the patient's blood pressure again."}
+{"claim_id": "d-152-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they have been feeling okay since the last visit."}
+{"claim_id": "d-152-c01", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's fasting glucose was 226 mg/dL, which is higher than the target level."}
+{"claim_id": "d-152-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions eating rice as part of their typical meal."}
+{"claim_id": "d-152-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions eating beans as part of their typical meal."}
+{"claim_id": "d-152-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions eating meat if they have it, implying it is not a staple but an occasional part of their diet."}
+{"claim_id": "d-152-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient states that exercise is hard for them, but does not specify the challenges."}
+{"claim_id": "d-152-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's fasting glucose was 226 mg/dL."}
+{"claim_id": "d-152-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's A1c was 8.0."}
+{"claim_id": "d-152-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor implies the patient has uncontrolled diabetes mellitus due to high blood sugar levels and A1c."}
+{"claim_id": "d-152-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests discussing adjusting the patient's medication."}
+{"claim_id": "d-152-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests discussing changes to the patient's diet."}
+{"claim_id": "d-152-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests discussing changes to the patient's exercise routine."}
+{"claim_id": "d-152-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests having the patient's husband join a future visit to discuss supporting the patient's diabetes management through diet."}
+{"claim_id": "d-244-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they have chest pain."}
+{"claim_id": "d-244-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient describes the chest pain as being in the middle of the chest."}
+{"claim_id": "d-244-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient states the chest pain started approximately ten hours ago."}
+{"claim_id": "d-244-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms this is the first time they are experiencing such pain."}
+{"claim_id": "d-244-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient reports the pain has decreased slightly after taking aspirin."}
+{"claim_id": "d-244-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient was given 81 milligrams of aspirin upon arrival."}
+{"claim_id": "d-244-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions an ECG is part of the planned tests."}
+{"claim_id": "d-244-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions blood tests are part of the planned tests."}
+{"claim_id": "d-244-c08", "verdict": "supported", "judge": "llm", "rationale": "The cause of the chest pain is not mentioned as being known in the transcript."}
+{"claim_id": "d-244-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the ECG is to check the heart's activity, implying it is to help determine the cause of the chest pain."}
+{"claim_id": "d-244-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor implies the blood tests are part of the process to determine the cause of the chest pain."}
+{"claim_id": "d-193-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states their symptoms started about 2 days ago, with a scratchy throat that has gotten progressively worse, including a sore throat."}
+{"claim_id": "d-193-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions they are coughing a lot as one of their symptoms."}
+{"claim_id": "d-193-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports feeling really run down as part of their condition."}
+{"claim_id": "d-193-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient's symptoms have worsened over time, starting with a scratchy throat that progressed to a sore throat and increased coughing."}
+{"claim_id": "d-193-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient reports feeling like they have had a low-grade fever on and off, even though they haven't taken their temperature."}
+{"claim_id": "d-193-c05", "verdict": "supported", "judge": "llm", "rationale": "There are no objective findings, such as test results or physical examination findings, reported in the transcript."}
+{"claim_id": "d-193-c06", "verdict": "unsupported", "judge": "llm", "rationale": "While the patient's symptoms are consistent with an acute upper respiratory infection, the transcript does not explicitly state this diagnosis."}
+{"claim_id": "d-193-c07", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not provide information about the nature of the patient's infection, whether viral or bacterial."}
+{"claim_id": "d-193-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor prescribes acetaminophen, 500 milligrams every 6 hours as needed, specifically to help with the fever."}
+{"claim_id": "d-193-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor also prescribes acetaminophen to help with the discomfort the patient is experiencing."}
+{"claim_id": "d-193-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor advises the patient to take it easy for the next few days, which implies resting."}
+{"claim_id": "d-193-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor recommends hydration as part of the patient's recovery, along with rest and medication."}
+{"claim_id": "d-193-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to re-evaluate if their symptoms worsen."}
+{"claim_id": "d-193-c13", "verdict": "supported", "judge": "llm", "rationale": "The doctor advises the patient to follow up if they are not feeling better after 5-7 days, in addition to if their symptoms worsen."}
+{"claim_id": "d-155-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they have a squeezing feeling in their chest."}
+{"claim_id": "d-155-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient says the squeezing feeling started three hours ago."}
+{"claim_id": "d-155-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports the pain is maybe a little worse after breathing deeply."}
+{"claim_id": "d-155-c03", "verdict": "contradicted", "judge": "llm", "rationale": "The patient describes the pain as hard to say, but not explicitly as a dull ache."}
+{"claim_id": "d-155-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient describes the pain as moving when they breathe."}
+{"claim_id": "d-155-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's blood pressure is 144 over 79."}
+{"claim_id": "d-155-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the patient's heart rate is 74."}
+{"claim_id": "d-155-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor says the patient was given 325 milligrams of aspirin as a precaution."}
+{"claim_id": "d-155-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states they are still trying to figure out what's causing the chest pain."}
+{"claim_id": "d-155-c09", "verdict": "unsupported", "judge": "llm", "rationale": "While the doctor mentions potential cardiac issues, they do not explicitly state the pain may have a cardiac origin."}
+{"claim_id": "d-155-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor orders an EKG to help get to the bottom of the pain, implying evaluation of cardiac function."}
+{"claim_id": "d-155-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor orders blood work to start, which can be related to evaluating cardiac function among other things."}
+{"claim_id": "d-155-c12", "verdict": "unsupported", "judge": "llm", "rationale": "There is no explicit mention of ordering an EKG to rule out myocardial infarction specifically."}
+{"claim_id": "d-155-c13", "verdict": "unsupported", "judge": "llm", "rationale": "There is no explicit mention of ordering blood work to rule out myocardial infarction specifically."}
+{"claim_id": "d-155-c14", "verdict": "supported", "judge": "llm", "rationale": "The doctor orders an EKG as part of trying to understand the cause of the chest pain, which could include other cardiac causes."}
+{"claim_id": "d-155-c15", "verdict": "supported", "judge": "llm", "rationale": "The doctor orders blood work as part of trying to understand the cause of the chest pain, which could include other cardiac causes."}
+{"claim_id": "d-084-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states the low back pain started about 7 weeks ago."}
+{"claim_id": "d-084-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient describes the pain as a sharp pain, mostly in the lower part of my back."}
+{"claim_id": "d-084-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient rates the low back pain as an 8 out of 10 in severity."}
+{"claim_id": "d-084-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient reports that the pain hurts more when standing for a long time."}
+{"claim_id": "d-084-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient reports that the pain hurts more when walking for a long time."}
+{"claim_id": "d-084-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient states that sitting down helps a bit to alleviate the pain."}
+{"claim_id": "d-084-c06", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not provide information about the presence or absence of objective findings."}
+{"claim_id": "d-084-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to do a physical exam and possibly some imaging tests to figure out what's going on, indicating the etiology is unknown."}
+{"claim_id": "d-084-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that a physical exam is needed to figure out what's going on."}
+{"claim_id": "d-084-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that possibly some imaging tests will be done to figure out what's going on."}
+{"claim_id": "d-084-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to prescribe over-the-counter pain relievers to help manage the pain."}
+{"claim_id": "d-013-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they have had a bad cough for a few days."}
+{"claim_id": "d-013-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they have had a sore throat for a few days."}
+{"claim_id": "d-013-c02", "verdict": "unsupported", "judge": "llm", "rationale": "The patient reports feeling rundown, but the duration is only mentioned in relation to the cough and sore throat, not the rundown feeling itself."}
+{"claim_id": "d-013-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states they had a fever of 102 degrees Fahrenheit at home."}
+{"claim_id": "d-013-c04", "verdict": "supported", "judge": "llm", "rationale": "There are no objective findings, such as test results or physical examination findings, reported in the transcript."}
+{"claim_id": "d-013-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor explicitly states that the patient has an upper respiratory infection."}
+{"claim_id": "d-013-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor recommends acetaminophen 500 milligrams every 6 hours to help with the fever and discomfort."}
+{"claim_id": "d-013-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor advises the patient to get plenty of rest to help them feel better."}
+{"claim_id": "d-013-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor advises the patient to drink plenty of fluids to help them feel better."}
+{"claim_id": "d-013-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to return if their fever exceeds 103 degrees Fahrenheit."}
+{"claim_id": "d-013-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to return if they experience difficulty breathing."}
+{"claim_id": "d-013-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to return if they experience chest pain."}
+{"claim_id": "d-013-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor instructs the patient to return if they experience a severe headache."}
+{"claim_id": "d-349-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states that the chest pain started about 5 hours ago."}
+{"claim_id": "d-349-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient describes the chest pain as a pressure in the center of the chest."}
+{"claim_id": "d-349-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that the pain sometimes feels like it's moving to the arm."}
+{"claim_id": "d-349-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's heart rate is 84, which is within normal limits."}
+{"claim_id": "d-349-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient's blood pressure is 137/72, which is also relatively normal."}
+{"claim_id": "d-349-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor informs the patient that they have been given 81mg of aspirin as a precautionary measure."}
+{"claim_id": "d-349-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to run tests to figure out the cause of the chest pain, indicating uncertainty about its etiology."}
+{"claim_id": "d-349-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that an EKG will be performed as part of the diagnostic process."}
+{"claim_id": "d-349-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that some blood work will be done to help determine the cause of the symptoms."}
+{"claim_id": "d-349-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the possibility of a chest X-ray as part of the diagnostic tests."}
+{"claim_id": "d-349-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to review the patient's medical history to see if there are any other factors contributing to the symptoms."}
+{"claim_id": "d-037-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient stated that their high blood pressure started about three months ago."}
+{"claim_id": "d-037-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient reported not experiencing symptoms like headaches or dizziness since their blood pressure became high."}
+{"claim_id": "d-037-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient confirmed taking lisinopril 10mg daily as directed, specifically every morning with breakfast."}
+{"claim_id": "d-037-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor stated that the patient's heart rate is 100 after checking their vitals."}
+{"claim_id": "d-037-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor described the heart rate of 100 as 'a bit elevated'."}
+{"claim_id": "d-037-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient confirmed they are taking lisinopril 10mg daily, which is also listed as their current medication."}
+{"claim_id": "d-037-c06", "verdict": "supported", "judge": "llm", "rationale": "The patient mentioned having issues with high blood pressure, which is another term for hypertension."}
+{"claim_id": "d-037-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor expressed a desire to adjust the patient's medication, implying a change to their current treatment."}
+{"claim_id": "d-037-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor planned to have the patient come back in a few weeks to check their blood pressure again."}
+{"claim_id": "d-272-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient confirms they have been managing their diabetes for about 6 months."}
+{"claim_id": "d-272-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions still getting used to managing their diabetes and their lab results indicate room for improvement."}
+{"claim_id": "d-272-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports having some occasional stomach upset while taking metformin 850mg twice daily."}
+{"claim_id": "d-272-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's A1c is at 6.5."}
+{"claim_id": "d-272-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the patient's fasting glucose was 117 mg/dL."}
+{"claim_id": "d-272-c05", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not explicitly state the type of diabetes the patient has."}
+{"claim_id": "d-272-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor indicates the patient's A1c is a bit higher than they would like to see, suggesting the diabetes is not well controlled."}
+{"claim_id": "d-272-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor and patient discuss tweaking the patient's diet and exercise routine to improve their numbers."}
+{"claim_id": "d-272-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions they can look into adjusting the patient's metformin dosage if needed."}
+{"claim_id": "d-272-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests another medication may be added if necessary."}
+{"claim_id": "d-272-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor schedules a follow-up appointment for 3 months from the current time."}
+{"claim_id": "d-272-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to check the patient's A1c again at the follow-up appointment in 3 months."}
+{"claim_id": "d-272-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor also plans to check the patient's fasting glucose again at the follow-up appointment in 3 months."}
+{"claim_id": "d-287-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they are feeling okay when the doctor asks how they are feeling today."}
+{"claim_id": "d-287-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that their sugar levels are still high, indicating concern about their blood sugar levels."}
+{"claim_id": "d-287-c02", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's fasting glucose was 260 mg/dL."}
+{"claim_id": "d-287-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's A1c is 7.7."}
+{"claim_id": "d-287-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient is currently taking metformin 1000mg twice daily."}
+{"claim_id": "d-287-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's diabetes is not as well managed as they would like."}
+{"claim_id": "d-287-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests increasing the metformin dose to see how the patient responds."}
+{"claim_id": "d-287-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions discussing changes to the patient's diet to help lower their blood sugar levels."}
+{"claim_id": "d-287-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions discussing changes to the patient's exercise routine to help lower their blood sugar levels."}
+{"claim_id": "d-048-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states that the chest pain started about 4 hours ago."}
+{"claim_id": "d-048-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient describes the pain as more of a dull ache."}
+{"claim_id": "d-048-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports that the pain has been pretty constant since it started."}
+{"claim_id": "d-048-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that the pain gets a bit worse when taking a deep breath."}
+{"claim_id": "d-048-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions feeling a bit anxious, which may be contributing to the elevated heart rate."}
+{"claim_id": "d-048-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's heart rate is a bit elevated at 97."}
+{"claim_id": "d-048-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor reports the patient's blood pressure as 118 over 81, which is within a normal range."}
+{"claim_id": "d-048-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor implies uncertainty about the cause of the chest pain by stating they will try to figure out what's going on."}
+{"claim_id": "d-048-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests that anxiety can definitely contribute to an elevated heart rate, implying a possible link to the chest pain."}
+{"claim_id": "d-048-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that an ECG will be ordered to take a look at the patient's heart rhythm."}
+{"claim_id": "d-048-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that additional tests may be done depending on what they find from the initial tests."}
+{"claim_id": "d-080-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they started feeling pressure in their chest about 6 hours ago, which is described as a tightness."}
+{"claim_id": "d-080-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that the chest tightness sometimes feels like it's moving to their arm."}
+{"claim_id": "d-080-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient responds that this is the first time they've had chest pain like this, indicating no prior similar episodes."}
+{"claim_id": "d-080-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's heart rate is a bit low at 58 beats per minute."}
+{"claim_id": "d-080-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient's blood pressure is elevated at 152 over 107."}
+{"claim_id": "d-080-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor notes that there are several possibilities for the cause of the chest pain, indicating uncertainty."}
+{"claim_id": "d-080-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor lists cardiac issues as one of the possible causes of the chest pain."}
+{"claim_id": "d-080-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions pulmonary problems as one of the possible causes of the chest pain."}
+{"claim_id": "d-080-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor includes musculoskeletal causes as one of the possible reasons for the chest pain."}
+{"claim_id": "d-080-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that an ECG will be part of the tests to determine the cause of the chest pain."}
+{"claim_id": "d-080-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that some blood work will be part of the tests to determine the cause of the chest pain."}
+{"claim_id": "d-080-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor says a chest X-ray may be ordered as part of the diagnostic process."}
+{"claim_id": "d-080-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor assures the patient that they will keep a close eye on their condition."}
+{"claim_id": "d-080-c13", "verdict": "supported", "judge": "llm", "rationale": "The doctor indicates that the plan will be adjusted as needed based on the test results."}
+{"claim_id": "d-014-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they've had a cold for the past six days, which directly supports the claim."}
+{"claim_id": "d-014-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions having a fever, which is further confirmed by the doctor's measurement of their temperature."}
+{"claim_id": "d-014-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient explicitly states that it's been hard to breathe through their nose, supporting this claim."}
+{"claim_id": "d-014-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions having a sore throat, directly supporting this claim."}
+{"claim_id": "d-014-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient reports having a pretty bad cough, which supports this claim."}
+{"claim_id": "d-014-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions feeling really run down and having difficulty getting out of bed, indicating fatigue."}
+{"claim_id": "d-014-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor measures and states the patient's temperature as 101.5 degrees Fahrenheit, directly supporting this claim."}
+{"claim_id": "d-014-c07", "verdict": "unsupported", "judge": "llm", "rationale": "While the patient's symptoms suggest a respiratory infection, the transcript does not explicitly state this diagnosis."}
+{"claim_id": "d-014-c08", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not provide information about the nature of the infection, whether viral or bacterial."}
+{"claim_id": "d-014-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions prescribing something to help with the fever, directly supporting this claim."}
+{"claim_id": "d-014-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor also mentions prescribing something to help with the cough, supporting this claim."}
+{"claim_id": "d-014-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that they will order a chest X-ray for further evaluation, directly supporting this claim."}
+{"claim_id": "d-014-c12", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions ordering blood work for further evaluation, which supports this claim."}
+{"claim_id": "d-033-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states that the chest pain started about an hour ago."}
+{"claim_id": "d-033-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient replies no when asked if they have had any similar episodes before."}
+{"claim_id": "d-033-c02", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's heart rate is a bit elevated at 98 beats per minute."}
+{"claim_id": "d-033-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that they are going to run some tests to determine the cause of the chest pain, indicating it is currently undetermined."}
+{"claim_id": "d-033-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor informs the patient that they have already been given 81 milligrams of aspirin as a precaution."}
+{"claim_id": "d-033-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that they will likely start with an ECG to determine the cause of the chest pain."}
+{"claim_id": "d-033-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that they will do some blood work to determine the cause of the chest pain."}
+{"claim_id": "d-033-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that they will need to get a more detailed medical history from the patient to determine the cause of the chest pain."}
+{"claim_id": "d-286-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they started feeling tired about ten months ago."}
+{"claim_id": "d-286-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions they felt very thirsty around the time their symptoms started."}
+{"claim_id": "d-286-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient says their symptoms began approximately ten months ago."}
+{"claim_id": "d-286-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's latest fasting glucose was 165 mg/dL."}
+{"claim_id": "d-286-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor refers to the patient's condition as diabetes."}
+{"claim_id": "d-286-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor explains the patient's fasting glucose level is higher than normal, indicating elevated blood sugar levels."}
+{"claim_id": "d-286-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests adjusting the patient's medication to help lower their blood sugar."}
+{"claim_id": "d-286-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the possibility of making changes to the patient's diet as part of the treatment plan."}
+{"claim_id": "d-286-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor includes exercise routine changes as a potential part of the patient's treatment plan."}
+{"claim_id": "d-144-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they have been having some lower back pain that just won't go away, which implies constant pain."}
+{"claim_id": "d-144-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions that the pain gets worse when they've been on their feet for a while, indicating prolonged standing worsens the pain."}
+{"claim_id": "d-144-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient describes their pain level as about a 6 out of 10 in terms of how bad it is."}
+{"claim_id": "d-144-c03", "verdict": "supported", "judge": "llm", "rationale": "The patient states that the lower back pain started about 6 weeks ago, indicating the duration of the pain."}
+{"claim_id": "d-144-c04", "verdict": "unsupported", "judge": "llm", "rationale": "The transcript does not provide information about the presence or absence of objective findings."}
+{"claim_id": "d-144-c05", "verdict": "supported", "judge": "llm", "rationale": "The patient and doctor discuss figuring out what's causing the pain, indicating the etiology is unknown."}
+{"claim_id": "d-144-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor recommends ibuprofen, 200mg as needed, to help with the discomfort."}
+{"claim_id": "d-144-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient can take the ibuprofen up to every 4-6 hours as needed."}
+{"claim_id": "d-144-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor plans to start with a physical exam to see how the patient's back is moving."}
+{"claim_id": "d-144-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that they might consider an X-ray or an MRI, depending on what the exam shows, to determine the underlying cause of the pain."}
+{"claim_id": "d-052-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states they've been having issues with high blood pressure for 13 months."}
+{"claim_id": "d-052-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient mentions trying to manage high blood pressure with diet and exercise."}
+{"claim_id": "d-052-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient reports occasionally getting headaches."}
+{"claim_id": "d-052-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states the patient's blood pressure is 142/79."}
+{"claim_id": "d-052-c04", "verdict": "supported", "judge": "llm", "rationale": "The patient's blood pressure of 142/79 and discussion of managing high blood pressure imply they have hypertension."}
+{"claim_id": "d-052-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor recommends reducing sodium intake as part of a plan to lower the patient's blood pressure."}
+{"claim_id": "d-052-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor suggests increasing physical activity to help manage the patient's blood pressure."}
+{"claim_id": "d-052-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor includes managing stress as part of the plan to help lower the patient's blood pressure."}
+{"claim_id": "d-052-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor schedules a follow-up appointment in a few weeks to check the patient's blood pressure again."}
+{"claim_id": "d-124-c00", "verdict": "supported", "judge": "llm", "rationale": "The patient states that the chest pain started suddenly about 3 hours ago."}
+{"claim_id": "d-124-c01", "verdict": "supported", "judge": "llm", "rationale": "The patient reports that the chest pain has been getting worse over time."}
+{"claim_id": "d-124-c02", "verdict": "supported", "judge": "llm", "rationale": "The patient indicates that this is the first time they have experienced such pain, stating it's scary and they have not had similar pain before."}
+{"claim_id": "d-124-c03", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that the patient's blood pressure is a bit high at 142/108."}
+{"claim_id": "d-124-c04", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that the patient's heart rate is 82."}
+{"claim_id": "d-124-c05", "verdict": "supported", "judge": "llm", "rationale": "The doctor informs the patient that they have already been given 162mg of aspirin to help with the potential cause of the pain."}
+{"claim_id": "d-124-c06", "verdict": "supported", "judge": "llm", "rationale": "The doctor indicates that they are going to run tests to find out what's causing the chest pain, implying the etiology is currently uncertain."}
+{"claim_id": "d-124-c07", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions that they will likely do an ECG as part of the evaluation for the chest pain."}
+{"claim_id": "d-124-c08", "verdict": "supported", "judge": "llm", "rationale": "The doctor states that some blood work is planned to evaluate the chest pain."}
+{"claim_id": "d-124-c09", "verdict": "supported", "judge": "llm", "rationale": "The doctor mentions the possibility of an imaging test to get a better look at the patient's heart in relation to the chest pain."}
+{"claim_id": "d-124-c10", "verdict": "supported", "judge": "llm", "rationale": "The doctor says they will keep monitoring the patient's blood pressure."}
+{"claim_id": "d-124-c11", "verdict": "supported", "judge": "llm", "rationale": "The doctor also mentions that they will keep monitoring the patient's heart rate."}
