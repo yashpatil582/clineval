@@ -1,11 +1,12 @@
 {
   "model": "llama-3.3-70b-versatile",
-  "n_dialogues_total": 80,
-  "n_dialogues_judged": 26,
-  "n_judgments": 287,
-  "generated_at": "2026-06-10T05:10:52.876244Z",
+  "n_dialogues": 80,
+  "n_succeeded": 80,
+  "n_failed_last_run": 0,
+  "n_judgments": 904,
+  "generated_at": "2026-06-10T07:52:48.420407Z",
   "prompt_version": "v1",
   "temperature": 0.0,
-  "partial": true,
-  "note": "Grounding judged 26/80 dialogues before the Groq on-demand 100k tokens/day cap was reached. Resume with: python -m clineval.judges.grounding_judge --out data/pipeline/ --resume (count-based resume continues the remaining 54)."
+  "limit": null,
+  "resumed": true
 }

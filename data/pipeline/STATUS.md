@@ -1,52 +1,49 @@
-# Phase 2 pipeline — partial run status
+# Phase 2/3 pipeline — complete run status
 
-Generated from the v2 synthetic dialogues (seed=42). This is a **partial** run:
-the Groq on-demand tier caps at 100k tokens/day, which was exhausted partway
-through grounding.
+Generated from the v2 synthetic dialogues (seed=42). This is the **complete
+N=80 run**. Grounding originally stalled at 26/80 when the first Groq org hit
+its 100k tokens/day (TPD) cap; it was finished to full coverage on a fresh-org
+key. All metric stages are now computed over the full 80 dialogues.
 
-| stage          | coverage      | notes                                        |
-|----------------|---------------|----------------------------------------------|
-| notes          | 80 / 80       | SOAP + ICD-10 per dialogue                   |
-| claims         | 80 / 80 (904) | atomic SOAP-tagged claims                    |
-| grounding      | **26 / 80**   | stopped at the daily token cap               |
-| deterministic  | 80 / 80       | rule-based, no LLM                           |
-| recall         | 80 / 80       | **deterministic-only** (LLM fallback off)    |
-| hallucination  | over 26       | computed on the grounded dialogues           |
+| stage          | coverage       | notes                                        |
+|----------------|----------------|----------------------------------------------|
+| notes          | 80 / 80        | SOAP + ICD-10 per dialogue                    |
+| claims         | 80 / 80 (904)  | atomic SOAP-tagged claims                     |
+| grounding      | **80 / 80**    | 904 / 904 claims judged                       |
+| deterministic  | 80 / 80        | rule-based, no LLM                            |
+| recall         | 80 / 80        | **hybrid** (deterministic + LLM fallback)     |
+| taxonomy       | 52 / 52        | every flagged claim classified                |
+| hallucination  | over 80        | computed on all grounded dialogues            |
 
-## Headline (partial)
+## Headline (full N=80)
 
-- unsupported_claim_rate = **0.059** (16 unsupported + 1 contradicted / 287 claims, 26 dialogues)
-- contradiction_rate = **0.003**
-- planted_fact_recall = **0.656** (143 / 218 facts) — a *lower bound*; this is
-  deterministic-only, so paraphrased facts the LLM fallback would catch are
-  counted as misses.
+- unsupported_claim_rate = **0.0575** (51 unsupported + 1 contradicted / 904 claims)
+- contradiction_rate = **0.0011** (1 / 904)
+- planted_fact_recall = **0.986** (215 / 218 facts) — hybrid; see note below
 - deterministic findings = **65** on 80 notes
-  (wrong_code 27, dosage_error 19, temporal_confusion 19)
+  (wrong_code 27, temporal_confusion 19, dosage_error 19)
+- failure taxonomy (52 flagged claims): fabrication 39, omission_context 10,
+  wrong_code 2, temporal_confusion 1
 
-## Finishing the full N=80 run
+## Recall: deterministic lower bound vs hybrid validation
 
-Grounding resume is count-based and self-correcting:
+The deterministic-only pass recalled **143 / 218 = 0.656** — a *lower bound*,
+because it scores paraphrased facts (different wording / units) as misses. The
+hybrid pass adds an LLM entailment check on each of the 75 deterministic misses:
+**72 were genuine paraphrases**, lifting recall to **215 / 218 = 0.986**
+(by method: 143 deterministic + 72 LLM). The 0.656 → 0.986 move is the LLM
+fallback *validating* facts the deterministic matcher couldn't see — not a change
+of metric or target.
+
+## Regenerating
+
+`results.json` is a pure offline recompute from the committed pipeline artifacts
+(no LLM):
 
 ```
-python -m clineval.judges.grounding_judge --out data/pipeline/ --resume   # ~54 left
-python -m clineval.metrics.recall          --out data/pipeline/ --resume   # add LLM fallback
-python -m clineval.metrics.hallucination   --out data/pipeline/
+python -m clineval.report --models llama-3.3-70b-versatile   # -> data/results/ + dashboard/public/
 ```
 
-Needs Groq quota beyond the 100k/day on-demand cap (Dev tier or multi-day resume).
-
-## Phase 3 — equity / taxonomy / report
-
-Run after grounding reaches the full N=80:
-
-```
-python -m clineval.metrics.equity   --out data/pipeline/                 # per-slice + bootstrap CIs (offline)
-python -m clineval.metrics.taxonomy --out data/pipeline/                 # classify flagged claims (LLM)
-python -m clineval.report --models llama-3.3-70b-versatile               # -> data/results/ + dashboard/public/
-```
-
-`report.py` enforces a **coverage gate**: while grounding is partial (26/80) it
-prints the coverage and **refuses** (exit 2) rather than emit equity slices from
-partial data. `--allow-partial` writes a marked preview to `data/results/` only
-(never `dashboard/public/`) for local dashboard work. Only `taxonomy` needs live
-tokens; `equity` and `report` are pure offline recomputes.
+Re-running the LLM stages (grounding / recall fallback / taxonomy) needs Groq
+quota; all are resumable (count-based) — see each module's `--resume`. TPD is a
+per-organization daily cap, so a new key on the *same* org does not reset it.

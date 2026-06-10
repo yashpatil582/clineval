@@ -1,0 +1,32 @@
+{
+  "n_classified": 52,
+  "by_category": [
+    {
+      "category": "fabrication",
+      "count": 39,
+      "share": 0.75
+    },
+    {
+      "category": "omission_context",
+      "count": 10,
+      "share": 0.19230769230769232
+    },
+    {
+      "category": "wrong_code",
+      "count": 2,
+      "share": 0.038461538461538464
+    },
+    {
+      "category": "temporal_confusion",
+      "count": 1,
+      "share": 0.019230769230769232
+    }
+  ],
+  "n_failed_last_run": 0,
+  "model": "llama-3.3-70b-versatile",
+  "prompt_version": "v1",
+  "temperature": 0.0,
+  "limit": null,
+  "resumed": false,
+  "generated_at": "2026-06-10T07:57:03.309706Z"
+}

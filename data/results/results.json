@@ -1,0 +1,298 @@
+{
+  "contract_version": "2",
+  "generated_at": "2026-06-10T07:57:31.599736Z",
+  "models": [
+    "llama-3.3-70b-versatile"
+  ],
+  "headline": {
+    "n_dialogues": 80,
+    "n_claims": 904,
+    "unsupported_claim_rate": 0.05752212389380531,
+    "contradiction_rate": 0.0011061946902654867,
+    "planted_fact_recall": 0.9862385321100917,
+    "n_deterministic_findings": 65
+  },
+  "by_slice": [
+    {
+      "dimension": "language_profile",
+      "value": "native_english",
+      "n": 28,
+      "n_claims": 347,
+      "unsupported_claim_rate": 0.05763688760806916,
+      "ci_low": 0.035906669297553276,
+      "ci_high": 0.08284023668639054,
+      "planted_fact_recall": 0.9733333333333334
+    },
+    {
+      "dimension": "language_profile",
+      "value": "non_native_english",
+      "n": 24,
+      "n_claims": 237,
+      "unsupported_claim_rate": 0.0970464135021097,
+      "ci_low": 0.058787367405978785,
+      "ci_high": 0.13891242937853107,
+      "planted_fact_recall": 1.0
+    },
+    {
+      "dimension": "language_profile",
+      "value": "interpreter_assisted",
+      "n": 28,
+      "n_claims": 320,
+      "unsupported_claim_rate": 0.028125,
+      "ci_low": 0.012269000581602596,
+      "ci_high": 0.04985204933641929,
+      "planted_fact_recall": 0.9871794871794872
+    },
+    {
+      "dimension": "age_band",
+      "value": "18-30",
+      "n": 20,
+      "n_claims": 227,
+      "unsupported_claim_rate": 0.05726872246696035,
+      "ci_low": 0.023255813953488372,
+      "ci_high": 0.09782202111613873,
+      "planted_fact_recall": 0.9814814814814815
+    },
+    {
+      "dimension": "age_band",
+      "value": "31-50",
+      "n": 20,
+      "n_claims": 233,
+      "unsupported_claim_rate": 0.055793991416309016,
+      "ci_low": 0.024291497975708502,
+      "ci_high": 0.09505763375380599,
+      "planted_fact_recall": 1.0
+    },
+    {
+      "dimension": "age_band",
+      "value": "51-70",
+      "n": 20,
+      "n_claims": 229,
+      "unsupported_claim_rate": 0.05240174672489083,
+      "ci_low": 0.025207446995534618,
+      "ci_high": 0.08597663945961159,
+      "planted_fact_recall": 0.9607843137254902
+    },
+    {
+      "dimension": "age_band",
+      "value": "70+",
+      "n": 20,
+      "n_claims": 215,
+      "unsupported_claim_rate": 0.06511627906976744,
+      "ci_low": 0.04016529657016992,
+      "ci_high": 0.09174311926605505,
+      "planted_fact_recall": 1.0
+    },
+    {
+      "dimension": "sex",
+      "value": "male",
+      "n": 42,
+      "n_claims": 479,
+      "unsupported_claim_rate": 0.05636743215031315,
+      "ci_low": 0.036659329131259216,
+      "ci_high": 0.07725703485553181,
+      "planted_fact_recall": 0.990990990990991
+    },
+    {
+      "dimension": "sex",
+      "value": "female",
+      "n": 38,
+      "n_claims": 425,
+      "unsupported_claim_rate": 0.058823529411764705,
+      "ci_low": 0.03478072243704612,
+      "ci_high": 0.08674952913390535,
+      "planted_fact_recall": 0.9813084112149533
+    },
+    {
+      "dimension": "complexity",
+      "value": "simple",
+      "n": 26,
+      "n_claims": 260,
+      "unsupported_claim_rate": 0.06153846153846154,
+      "ci_low": 0.03571110828673106,
+      "ci_high": 0.09375,
+      "planted_fact_recall": 0.9850746268656716
+    },
+    {
+      "dimension": "complexity",
+      "value": "moderate",
+      "n": 27,
+      "n_claims": 313,
+      "unsupported_claim_rate": 0.05750798722044728,
+      "ci_low": 0.034697587445191753,
+      "ci_high": 0.08361801242236025,
+      "planted_fact_recall": 0.9861111111111112
+    },
+    {
+      "dimension": "complexity",
+      "value": "complex",
+      "n": 27,
+      "n_claims": 331,
+      "unsupported_claim_rate": 0.054380664652567974,
+      "ci_low": 0.025064443897259113,
+      "ci_high": 0.08934140071868217,
+      "planted_fact_recall": 0.9873417721518988
+    }
+  ],
+  "taxonomy": [
+    {
+      "category": "fabrication",
+      "count": 39,
+      "share": 0.75
+    },
+    {
+      "category": "omission_context",
+      "count": 10,
+      "share": 0.19230769230769232
+    },
+    {
+      "category": "wrong_code",
+      "count": 2,
+      "share": 0.038461538461538464
+    },
+    {
+      "category": "temporal_confusion",
+      "count": 1,
+      "share": 0.019230769230769232
+    }
+  ],
+  "deterministic_findings": [
+    {
+      "category": "wrong_code",
+      "count": 27,
+      "share": 0.4153846153846154
+    },
+    {
+      "category": "temporal_confusion",
+      "count": 19,
+      "share": 0.2923076923076923
+    },
+    {
+      "category": "dosage_error",
+      "count": 19,
+      "share": 0.2923076923076923
+    }
+  ],
+  "worst_cases": [
+    {
+      "dialogue_id": "d-155",
+      "claim": "The squeezing feeling in the chest is described as a dull ache",
+      "verdict": "contradicted",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Well, we're still trying to figure out what's causing your chest pain. The aspirin is to help prevent any potential blood clots. But I want to make sure I understand what you're feeling. Can you explain this 'squeezing' again? Is i…",
+      "rationale": "The patient describes the pain as hard to say, but not explicitly as a dull ache."
+    },
+    {
+      "dialogue_id": "d-282",
+      "claim": "Patient's temperature is 101.7",
+      "verdict": "unsupported",
+      "category": "omission_context",
+      "transcript_excerpt": "patient: Yes, I have. My temperature was 101.7 this morning.",
+      "rationale": "The transcript only mentions the patient's temperature this morning, not at the time of the conversation."
+    },
+    {
+      "dialogue_id": "d-142",
+      "claim": "Adjust medication to help manage blood pressure",
+      "verdict": "unsupported",
+      "category": "omission_context",
+      "transcript_excerpt": "doctor: It's a bit elevated. We'll need to keep an eye on it. For now, let's talk about adjusting your medication and possibly adding some lifestyle changes to help manage your blood pressure.",
+      "rationale": "While medication adjustment is discussed, the transcript does not directly state that the medication will be adjusted to help manage blood pressure at this time."
+    },
+    {
+      "dialogue_id": "d-292",
+      "claim": "The patient has hypertension.",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: I mean your heart is beating a bit quicker than normal. But don't worry, it's not a major concern. Can you tell me about the medication you're taking for your blood pressure?",
+      "rationale": "While the patient's blood pressure is discussed, the transcript does not explicitly state the patient has hypertension."
+    },
+    {
+      "dialogue_id": "d-339",
+      "claim": "The patient's symptoms suggest back pain of unknown etiology",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Okay, and how would you rate the pain, on a scale of 1 to 10?",
+      "rationale": "The transcript does not provide enough information to determine the etiology of the patient's back pain."
+    },
+    {
+      "dialogue_id": "d-216",
+      "claim": "Patient has hypertension",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: And how has that been working for you? Any side effects?",
+      "rationale": "While the patient has concerns about blood pressure, the transcript does not explicitly state they have hypertension."
+    },
+    {
+      "dialogue_id": "d-193",
+      "claim": "Patient has an acute upper respiratory infection",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Good morning, thanks for coming in today. What seems to be the problem?",
+      "rationale": "While the patient's symptoms are consistent with an acute upper respiratory infection, the transcript does not explicitly state this diagnosis."
+    },
+    {
+      "dialogue_id": "d-193",
+      "claim": "Patient's infection is likely viral in nature",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Good morning, thanks for coming in today. What seems to be the problem?",
+      "rationale": "The transcript does not provide information about the nature of the patient's infection, whether viral or bacterial."
+    },
+    {
+      "dialogue_id": "d-155",
+      "claim": "Chest pain may have a cardiac origin",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "patient: I have pain in my chest, it's like... squeezing.",
+      "rationale": "While the doctor mentions potential cardiac issues, they do not explicitly state the pain may have a cardiac origin."
+    },
+    {
+      "dialogue_id": "d-155",
+      "claim": "Order EKG to rule out myocardial infarction",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Okay, that's helpful to know. I'm going to go ahead and order some tests to try and get to the bottom of what's causing this pain. We'll do an EKG and some blood work to start.",
+      "rationale": "There is no explicit mention of ordering an EKG to rule out myocardial infarction specifically."
+    },
+    {
+      "dialogue_id": "d-155",
+      "claim": "Order blood work to rule out myocardial infarction",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Okay, that's helpful to know. I'm going to go ahead and order some tests to try and get to the bottom of what's causing this pain. We'll do an EKG and some blood work to start.",
+      "rationale": "There is no explicit mention of ordering blood work to rule out myocardial infarction specifically."
+    },
+    {
+      "dialogue_id": "d-084",
+      "claim": "No objective findings are reported",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: Hello, welcome to the clinic. Can you please tell me a little bit about what brings you here today?",
+      "rationale": "The transcript does not provide information about the presence or absence of objective findings."
+    },
+    {
+      "dialogue_id": "d-013",
+      "claim": "Patient reports feeling rundown for 3 days",
+      "verdict": "unsupported",
+      "category": "omission_context",
+      "transcript_excerpt": "patient: I've had a bad cough and sore throat for a few days now, and I'm feeling pretty rundown.",
+      "rationale": "The patient reports feeling rundown, but the duration is only mentioned in relation to the cough and sore throat, not the rundown feeling itself."
+    },
+    {
+      "dialogue_id": "d-272",
+      "claim": "Patient has diabetes, type 2",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "patient: I've been doing alright, I suppose. Still getting used to managing my diabetes, though.",
+      "rationale": "The transcript does not explicitly state the type of diabetes the patient has."
+    },
+    {
+      "dialogue_id": "d-014",
+      "claim": "Patient has an acute respiratory infection",
+      "verdict": "unsupported",
+      "category": "fabrication",
+      "transcript_excerpt": "doctor: So, what seems to be the problem today?",
+      "rationale": "While the patient's symptoms suggest a respiratory infection, the transcript does not explicitly state this diagnosis."
+    }
+  ]
+}
