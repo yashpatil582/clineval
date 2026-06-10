@@ -5,3 +5,10 @@ __pycache__/
 .venv/
 .env
 .env.*
+
+# --- ClinEval dashboard data hygiene (Phase 4 constraint) ---
+# The partial `report.py --allow-partial` preview must NEVER be committed into
+# the dashboard's public/. When the full N=80 run lands, publish results.json
+# once with: git add -f dashboard/public/results.json. The marker stays ignored.
+dashboard/public/results.json
+dashboard/public/results.partial.json

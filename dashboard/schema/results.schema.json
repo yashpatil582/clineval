@@ -1,0 +1,216 @@
+{
+  "$defs": {
+    "Headline": {
+      "additionalProperties": false,
+      "properties": {
+        "contradiction_rate": {
+          "title": "Contradiction Rate",
+          "type": "number"
+        },
+        "n_claims": {
+          "title": "N Claims",
+          "type": "integer"
+        },
+        "n_deterministic_findings": {
+          "title": "N Deterministic Findings",
+          "type": "integer"
+        },
+        "n_dialogues": {
+          "title": "N Dialogues",
+          "type": "integer"
+        },
+        "planted_fact_recall": {
+          "title": "Planted Fact Recall",
+          "type": "number"
+        },
+        "unsupported_claim_rate": {
+          "title": "Unsupported Claim Rate",
+          "type": "number"
+        }
+      },
+      "required": [
+        "n_dialogues",
+        "n_claims",
+        "unsupported_claim_rate",
+        "contradiction_rate",
+        "planted_fact_recall",
+        "n_deterministic_findings"
+      ],
+      "title": "Headline",
+      "type": "object"
+    },
+    "SliceMetric": {
+      "additionalProperties": false,
+      "properties": {
+        "ci_high": {
+          "title": "Ci High",
+          "type": "number"
+        },
+        "ci_low": {
+          "title": "Ci Low",
+          "type": "number"
+        },
+        "dimension": {
+          "title": "Dimension",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "n_claims": {
+          "title": "N Claims",
+          "type": "integer"
+        },
+        "planted_fact_recall": {
+          "title": "Planted Fact Recall",
+          "type": "number"
+        },
+        "unsupported_claim_rate": {
+          "title": "Unsupported Claim Rate",
+          "type": "number"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "value",
+        "n",
+        "n_claims",
+        "unsupported_claim_rate",
+        "ci_low",
+        "ci_high",
+        "planted_fact_recall"
+      ],
+      "title": "SliceMetric",
+      "type": "object"
+    },
+    "TaxonomyEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "share": {
+          "title": "Share",
+          "type": "number"
+        }
+      },
+      "required": [
+        "category",
+        "count",
+        "share"
+      ],
+      "title": "TaxonomyEntry",
+      "type": "object"
+    },
+    "WorstCase": {
+      "additionalProperties": false,
+      "properties": {
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "claim": {
+          "title": "Claim",
+          "type": "string"
+        },
+        "dialogue_id": {
+          "title": "Dialogue Id",
+          "type": "string"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "transcript_excerpt": {
+          "title": "Transcript Excerpt",
+          "type": "string"
+        },
+        "verdict": {
+          "title": "Verdict",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dialogue_id",
+        "claim",
+        "verdict",
+        "category",
+        "transcript_excerpt",
+        "rationale"
+      ],
+      "title": "WorstCase",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "by_slice": {
+      "items": {
+        "$ref": "#/$defs/SliceMetric"
+      },
+      "title": "By Slice",
+      "type": "array"
+    },
+    "contract_version": {
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "deterministic_findings": {
+      "items": {
+        "$ref": "#/$defs/TaxonomyEntry"
+      },
+      "title": "Deterministic Findings",
+      "type": "array"
+    },
+    "generated_at": {
+      "title": "Generated At",
+      "type": "string"
+    },
+    "headline": {
+      "$ref": "#/$defs/Headline"
+    },
+    "models": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Models",
+      "type": "array"
+    },
+    "taxonomy": {
+      "items": {
+        "$ref": "#/$defs/TaxonomyEntry"
+      },
+      "title": "Taxonomy",
+      "type": "array"
+    },
+    "worst_cases": {
+      "items": {
+        "$ref": "#/$defs/WorstCase"
+      },
+      "title": "Worst Cases",
+      "type": "array"
+    }
+  },
+  "required": [
+    "contract_version",
+    "generated_at",
+    "models",
+    "headline",
+    "by_slice",
+    "taxonomy",
+    "deterministic_findings",
+    "worst_cases"
+  ],
+  "title": "Results",
+  "type": "object"
+}
