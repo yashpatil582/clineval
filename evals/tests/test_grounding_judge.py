@@ -146,6 +146,37 @@ def test_run_judges_all(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None
     assert len(judgments) == 8  # 4 dialogues x 2 claims
 
 
+def test_resume_is_count_based_and_rejudges_partial(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    # Pre-seed a PARTIAL d-000 (1 of 2 claims judged) plus a corrupt line. The
+    # old any-judgment-present logic would skip d-000 and lose a claim; the
+    # count-based logic must re-judge it, and compaction must drop the partial
+    # and corrupt remnants so there are no duplicates.
+    from collections import Counter
+
+    monkeypatch.setattr(
+        grounding_judge, "make_client",
+        lambda **_: _ScriptedClient([_verdicts_payload(2)] * 1000),
+    )
+    claims_path, dialogues_path = _write_inputs(tmp_path, ["d-000", "d-001"])
+    jpath = tmp_path / "judgments.jsonl"
+    jpath.write_text(
+        json.dumps({"claim_id": "d-000-c00", "verdict": "supported",
+                    "judge": "llm", "rationale": "x"}) + "\n"
+        + "{ corrupt line\n"
+    )
+
+    run(claims_path, dialogues_path, tmp_path, model="fake", workers=1,
+        max_retries=3, resume=True)
+
+    counts = Counter(
+        grounding_judge.dialogue_id_of(json.loads(line)["claim_id"])
+        for line in jpath.read_text().splitlines()
+    )
+    assert counts == {"d-000": 2, "d-001": 2}  # re-judged, no dupes, no corrupt
+
+
 def test_run_limit_and_resume(
     monkeypatch: pytest.MonkeyPatch, tmp_path: Path
 ) -> None:

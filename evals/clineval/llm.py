@@ -17,6 +17,7 @@ from typing import Protocol, TypedDict
 
 import dotenv
 import groq
+import httpx  # transitive dependency of groq; used to bound transport timeouts
 
 dotenv.load_dotenv(override=True)
 
@@ -49,14 +50,30 @@ class ChatClient(Protocol):
 
 
 class GroqClient:
-    def __init__(self, model: str = DEFAULT_MODEL, api_key: str | None = None) -> None:
+    def __init__(
+        self,
+        model: str = DEFAULT_MODEL,
+        api_key: str | None = None,
+        timeout: float = DEFAULT_TIMEOUT,
+    ) -> None:
         key = api_key or os.environ.get("GROQ_API_KEY")
         if not key:
             raise RuntimeError(
                 "GROQ_API_KEY is not set. Put it in evals/../.env or export it."
             )
         self.model = model
-        self._client = groq.Groq(api_key=key)
+        self._timeout = timeout
+        # Bound EVERY transport phase — connect, read, write, and pool
+        # acquisition. A single float only set the read timeout reliably; an
+        # exhausted/stalled connection pool could otherwise block a worker
+        # thread forever (the freeze we hit). With this, a stall surfaces as
+        # groq.APITimeoutError, which our retry loop handles. ``max_retries=0``
+        # disables the SDK's own retries so they don't compound ours.
+        self._client = groq.Groq(
+            api_key=key,
+            timeout=httpx.Timeout(timeout, connect=min(10.0, timeout)),
+            max_retries=0,
+        )
 
     def complete(
         self,

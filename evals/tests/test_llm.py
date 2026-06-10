@@ -7,6 +7,7 @@ from typing import Any
 from unittest.mock import MagicMock
 
 import groq
+import httpx
 import pytest
 
 from clineval import llm
@@ -43,13 +44,23 @@ class _FakeGroq:
 def _patch_groq(monkeypatch: pytest.MonkeyPatch, fake: _FakeGroq) -> None:
     monkeypatch.setenv("GROQ_API_KEY", "test-key")
     monkeypatch.setattr(llm, "groq", groq)
-    monkeypatch.setattr(groq, "Groq", lambda **_: fake)
+    fake.ctor_kwargs = {}
+
+    def _ctor(**kwargs: Any) -> _FakeGroq:
+        fake.ctor_kwargs = kwargs
+        return fake
+
+    monkeypatch.setattr(groq, "Groq", _ctor)
     # speed up retry sleeps
     monkeypatch.setattr(llm.time, "sleep", lambda _s: None)
 
 
 def _rate_limit() -> groq.RateLimitError:
     return groq.RateLimitError("rate limit", response=MagicMock(), body=None)
+
+
+def _timeout_err() -> groq.APITimeoutError:
+    return groq.APITimeoutError(request=MagicMock())
 
 
 def _bad_request() -> groq.BadRequestError:
@@ -68,6 +79,32 @@ def test_json_mode_passes_response_format(monkeypatch: pytest.MonkeyPatch) -> No
     assert fake.calls[0]["response_format"] == {"type": "json_object"}
     assert fake.calls[0]["model"] == "m"
     assert fake.calls[0]["temperature"] == 0.1
+
+
+def test_timeout_reaches_sdk(monkeypatch: pytest.MonkeyPatch) -> None:
+    fake = _FakeGroq(['{"ok": true}'])
+    _patch_groq(monkeypatch, fake)
+
+    client = llm.GroqClient(model="m", timeout=12.5)
+    # Client is constructed with a bounded httpx.Timeout (all transport phases)
+    # and the SDK's own retries disabled.
+    assert isinstance(fake.ctor_kwargs["timeout"], httpx.Timeout)
+    assert fake.ctor_kwargs["timeout"].read == 12.5
+    assert fake.ctor_kwargs["max_retries"] == 0
+
+    # The per-request timeout also reaches the transport call.
+    client.complete([{"role": "user", "content": "hi"}], timeout=7.0)
+    assert fake.calls[0]["timeout"] == 7.0
+
+
+def test_timeout_error_is_retried(monkeypatch: pytest.MonkeyPatch) -> None:
+    # A connection stall surfaces as APITimeoutError and is retried (not fatal).
+    fake = _FakeGroq([_timeout_err(), "done"])
+    _patch_groq(monkeypatch, fake)
+
+    client = llm.GroqClient(model="m")
+    assert client.complete([{"role": "user", "content": "x"}]) == "done"
+    assert len(fake.calls) == 2
 
 
 def test_no_json_mode_omits_response_format(monkeypatch: pytest.MonkeyPatch) -> None:

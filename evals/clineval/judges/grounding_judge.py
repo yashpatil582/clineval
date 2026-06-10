@@ -129,6 +129,43 @@ def _group_claims(claims: list[Claim]) -> OrderedDict[str, list[Claim]]:
     return batches
 
 
+def _read_judgments_tolerant(path: Path) -> dict[str, list[dict]]:
+    """Group existing judgments by dialogue, skipping any unparseable line."""
+    by_dialogue: dict[str, list[dict]] = {}
+    if not path.exists():
+        return by_dialogue
+    with path.open() as fh:
+        for line in fh:
+            s = line.strip()
+            if not s:
+                continue
+            try:
+                rec = json.loads(s)
+                did = dialogue_id_of(rec["claim_id"])
+            except (json.JSONDecodeError, KeyError, TypeError):
+                continue
+            by_dialogue.setdefault(did, []).append(rec)
+    return by_dialogue
+
+
+def _compact_complete(path: Path, claim_counts: dict[str, int]) -> set[str]:
+    """Count-based resume: a dialogue is done only when its judgment count
+    equals its claim count. Rewrite the file to keep just those complete
+    dialogues — dropping any partial or duplicated remnant from an interrupted
+    run — and return the completed dialogue ids. This makes resume correct and
+    self-correcting on its own (no external sanitizer needed)."""
+    by_dialogue = _read_judgments_tolerant(path)
+    complete = {
+        did: recs
+        for did, recs in by_dialogue.items()
+        if len(recs) == claim_counts.get(did)
+    }
+    with path.open("w") as fh:
+        for recs in complete.values():
+            runio.append_jsonl(fh, recs)
+    return set(complete)
+
+
 def run(
     claims_path: Path,
     dialogues_path: Path,
@@ -152,15 +189,14 @@ def run(
         )
     }
     batches = list(_group_claims(claims).items())  # [(dialogue_id, [claims])]
+    claim_counts = {did: len(cs) for did, cs in batches}
 
     if resume:
-        judged = {
-            dialogue_id_of(rec["claim_id"]) for rec in runio.read_jsonl(judgments_path)
-        }
+        done = _compact_complete(judgments_path, claim_counts)
     else:
-        judged = set()
+        done = set()
     remaining = runio.select_remaining(
-        batches, key=lambda b: b[0], done=judged, limit=limit, resume=resume
+        batches, key=lambda b: b[0], done=done, limit=limit, resume=resume
     )
     logger.info("grounding: %d dialogues, %d to judge", len(batches), len(remaining))
 
