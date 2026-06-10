@@ -51,6 +51,12 @@ export class GroqError extends Error {
   }
 }
 
+// Client-facing message for any upstream/model failure. Raw Groq error bodies
+// and internal validation detail are logged server-side (console.error) and
+// NEVER returned to the caller — they can carry org ids, quota state, and other
+// internals that should not reach a public client.
+const UPSTREAM_GENERIC = "Live check failed upstream — try again shortly.";
+
 // Per-request call budget. Shared across both stages so a single request can
 // never exceed MAX_GROQ_CALLS completions regardless of retries.
 export class LlmBudget {
@@ -102,17 +108,21 @@ async function groqJSON(
     });
   } catch (e) {
     if (e instanceof Error && e.name === "AbortError") {
-      throw new GroqError("Groq request timed out.", 504);
+      console.error("[api/check] Groq request timed out");
+      throw new GroqError(UPSTREAM_GENERIC, 504);
     }
-    throw new GroqError("Could not reach Groq.", 502);
+    console.error("[api/check] could not reach Groq:", e);
+    throw new GroqError(UPSTREAM_GENERIC, 502);
   } finally {
     clearTimeout(timer);
   }
 
   if (!res.ok) {
+    // Log the raw upstream body server-side only; never surface it to the client.
     const body = await res.text().catch(() => "");
+    console.error(`[api/check] Groq API error ${res.status}: ${body.slice(0, 500)}`);
     const status = res.status === 429 ? 429 : 502;
-    throw new GroqError(`Groq API error ${res.status}: ${body.slice(0, 200)}`, status);
+    throw new GroqError(UPSTREAM_GENERIC, status);
   }
 
   const data = (await res.json()) as {
@@ -122,14 +132,13 @@ async function groqJSON(
   // A truncated completion can't be valid JSON and would only waste another
   // call — fail immediately rather than retry.
   if (choice?.finish_reason === "length") {
-    throw new GroqError(
-      "Model response hit the token cap and was truncated; not retrying.",
-      502,
-    );
+    console.error("[api/check] Groq response truncated (finish_reason=length)");
+    throw new GroqError(UPSTREAM_GENERIC, 502);
   }
   const content = choice?.message?.content;
   if (typeof content !== "string" || content.length === 0) {
-    throw new GroqError("Groq returned empty content.");
+    console.error("[api/check] Groq returned empty content");
+    throw new GroqError(UPSTREAM_GENERIC, 502);
   }
   return content;
 }
@@ -259,7 +268,8 @@ export async function extractClaims(
       lastErr = oneLine(e);
     }
   }
-  throw new GroqError(`Claim extraction failed after retries: ${lastErr}`);
+  console.error(`[api/check] claim extraction failed after retries: ${lastErr}`);
+  throw new GroqError(UPSTREAM_GENERIC, 502);
 }
 
 // --- grounding judge --------------------------------------------------------
@@ -352,5 +362,6 @@ export async function judgeClaims(
       lastErr = oneLine(e);
     }
   }
-  throw new GroqError(`Grounding judge failed after retries: ${lastErr}`);
+  console.error(`[api/check] grounding judge failed after retries: ${lastErr}`);
+  throw new GroqError(UPSTREAM_GENERIC, 502);
 }

@@ -96,8 +96,11 @@ export async function POST(req: NextRequest) {
     });
   } catch (e) {
     if (e instanceof GroqError) {
+      // GroqError messages are already client-safe (generic upstream message or
+      // the no-key 503); raw detail was logged server-side at the throw site.
       return NextResponse.json({ error: e.message }, { status: e.status });
     }
+    console.error("[api/check] unexpected error:", e);
     return NextResponse.json(
       { error: "Unexpected error while running the check." },
       { status: 500 },

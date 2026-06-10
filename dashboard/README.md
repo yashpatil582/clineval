@@ -76,3 +76,13 @@ is hardened beyond the offline pipeline:
    is the real ceiling. Returns **503** when `GROQ_API_KEY` is unset.
 
 Set `GROQ_API_KEY` in `.env.local` (or the Vercel project env) to enable it.
+
+> **Env precedence gotcha.** Next.js does *not* let `.env.local` override a
+> `GROQ_API_KEY` already exported in your shell (e.g. from `~/.zshrc`). A stale
+> shell value silently shadows `.env.local`, so the route calls Groq with the
+> wrong key and every request fails generically (401 → "failed upstream",
+> logged server-side). To avoid this, `npm run dev` runs
+> `env -u GROQ_API_KEY next dev`, stripping any inherited value so `.env.local`
+> is authoritative in local dev. The cleaner permanent fix is to remove the
+> stale `export GROQ_API_KEY=...` line from your shell profile. (`build`/`start`
+> and Vercel are unaffected — there is no `.env.local` there.)
