@@ -1,12 +1,12 @@
 {
-  "n_dialogues": 26,
+  "n_dialogues": 80,
   "overall": {
-    "n_claims": 287,
-    "supported": 270,
-    "unsupported": 16,
+    "n_claims": 904,
+    "supported": 852,
+    "unsupported": 51,
     "contradicted": 1,
-    "unsupported_claim_rate": 0.059233449477351915,
-    "contradiction_rate": 0.003484320557491289
+    "unsupported_claim_rate": 0.05752212389380531,
+    "contradiction_rate": 0.0011061946902654867
   },
   "per_dialogue": [
     {
@@ -242,6 +242,492 @@
       "contradicted": 0,
       "unsupported_claim_rate": 0.0,
       "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-178",
+      "n_claims": 13,
+      "supported": 12,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.07692307692307693,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-149",
+      "n_claims": 20,
+      "supported": 20,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-023",
+      "n_claims": 8,
+      "supported": 7,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.125,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-173",
+      "n_claims": 9,
+      "supported": 9,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-211",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-350",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-108",
+      "n_claims": 7,
+      "supported": 6,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.14285714285714285,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-243",
+      "n_claims": 7,
+      "supported": 7,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-252",
+      "n_claims": 11,
+      "supported": 10,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.09090909090909091,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-325",
+      "n_claims": 11,
+      "supported": 10,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.09090909090909091,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-147",
+      "n_claims": 10,
+      "supported": 9,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-070",
+      "n_claims": 10,
+      "supported": 7,
+      "unsupported": 3,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.3,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-107",
+      "n_claims": 9,
+      "supported": 8,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1111111111111111,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-337",
+      "n_claims": 9,
+      "supported": 8,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1111111111111111,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-184",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-038",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-029",
+      "n_claims": 10,
+      "supported": 7,
+      "unsupported": 3,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.3,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-212",
+      "n_claims": 15,
+      "supported": 14,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.06666666666666667,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-281",
+      "n_claims": 12,
+      "supported": 10,
+      "unsupported": 2,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.16666666666666666,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-319",
+      "n_claims": 12,
+      "supported": 11,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.08333333333333333,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-114",
+      "n_claims": 9,
+      "supported": 7,
+      "unsupported": 2,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.2222222222222222,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-329",
+      "n_claims": 12,
+      "supported": 11,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.08333333333333333,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-083",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-030",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-117",
+      "n_claims": 10,
+      "supported": 10,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-258",
+      "n_claims": 10,
+      "supported": 9,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-190",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-188",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-122",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-210",
+      "n_claims": 15,
+      "supported": 15,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-336",
+      "n_claims": 9,
+      "supported": 9,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-347",
+      "n_claims": 11,
+      "supported": 10,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.09090909090909091,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-206",
+      "n_claims": 10,
+      "supported": 9,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-223",
+      "n_claims": 15,
+      "supported": 15,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-123",
+      "n_claims": 8,
+      "supported": 8,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-346",
+      "n_claims": 16,
+      "supported": 16,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-007",
+      "n_claims": 14,
+      "supported": 13,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.07142857142857142,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-352",
+      "n_claims": 10,
+      "supported": 8,
+      "unsupported": 2,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.2,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-068",
+      "n_claims": 11,
+      "supported": 11,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-306",
+      "n_claims": 8,
+      "supported": 8,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-008",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-186",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-273",
+      "n_claims": 12,
+      "supported": 11,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.08333333333333333,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-167",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-016",
+      "n_claims": 13,
+      "supported": 12,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.07692307692307693,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-047",
+      "n_claims": 12,
+      "supported": 12,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-234",
+      "n_claims": 8,
+      "supported": 6,
+      "unsupported": 2,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.25,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-090",
+      "n_claims": 16,
+      "supported": 16,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-171",
+      "n_claims": 9,
+      "supported": 9,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-217",
+      "n_claims": 9,
+      "supported": 8,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.1111111111111111,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-201",
+      "n_claims": 8,
+      "supported": 6,
+      "unsupported": 2,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.25,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-238",
+      "n_claims": 13,
+      "supported": 13,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-095",
+      "n_claims": 16,
+      "supported": 16,
+      "unsupported": 0,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.0,
+      "contradiction_rate": 0.0
+    },
+    {
+      "dialogue_id": "d-145",
+      "n_claims": 11,
+      "supported": 10,
+      "unsupported": 1,
+      "contradicted": 0,
+      "unsupported_claim_rate": 0.09090909090909091,
+      "contradiction_rate": 0.0
     }
   ],
   "deterministic": {
@@ -252,6 +738,6 @@
       "dosage_error": 19
     }
   },
-  "generated_at": "2026-06-10T05:09:40.541902Z",
+  "generated_at": "2026-07-13T19:36:28.142053Z",
   "limit": null
 }
